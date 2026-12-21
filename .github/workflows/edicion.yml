@@ -1,0 +1,88 @@
+name: Generar edición de El remate
+
+on:
+  schedule:
+    # Los Mochis (UTC-7 fijo, sin horario de verano)
+    # 7:40 AM local Lun-Sáb -> 14:40 UTC
+    - cron: '40 14 * * 1-6'
+    # 5:40 PM local Lun-Sáb -> 00:40 UTC del día siguiente (Dom y Mar-Sáb)
+    - cron: '40 0 * * 0,2-6'
+    # 7:40 AM local Domingo -> 14:40 UTC
+    - cron: '40 14 * * 0'
+  workflow_dispatch:
+    inputs:
+      tipo_edicion:
+        description: 'Qué edición generar manualmente'
+        required: true
+        type: choice
+        default: 'auto'
+        options:
+          - auto
+          - matutina
+          - vespertina
+          - dominical
+
+permissions:
+  contents: write
+
+concurrency:
+  group: el-remate-edicion
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt
+
+      - name: Determinar tipo de edición
+        id: modo
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "tipo=${{ github.event.inputs.tipo_edicion }}" >> "$GITHUB_OUTPUT"
+          else
+            case "${{ github.event.schedule }}" in
+              '40 14 * * 1-6') echo "tipo=matutina" >> "$GITHUB_OUTPUT" ;;
+              '40 0 * * 0,2-6') echo "tipo=vespertina" >> "$GITHUB_OUTPUT" ;;
+              '40 14 * * 0') echo "tipo=dominical" >> "$GITHUB_OUTPUT" ;;
+              *) echo "tipo=auto" >> "$GITHUB_OUTPUT" ;;
+            esac
+          fi
+
+      - name: Generar edición
+        env:
+          TIPO_EDICION: ${{ steps.modo.outputs.tipo }}
+          AI_API_KEY_PRIMARY: ${{ secrets.AI_API_KEY_PRIMARY }}
+          AI_BASE_URL_PRIMARY: ${{ vars.AI_BASE_URL_PRIMARY }}
+          AI_MODEL_PRIMARY: ${{ vars.AI_MODEL_PRIMARY }}
+          AI_API_KEY_FALLBACK: ${{ secrets.AI_API_KEY_FALLBACK }}
+          AI_BASE_URL_FALLBACK: ${{ vars.AI_BASE_URL_FALLBACK }}
+          AI_MODEL_FALLBACK: ${{ vars.AI_MODEL_FALLBACK }}
+          AI_API_KEY_FALLBACK_2: ${{ secrets.AI_API_KEY_FALLBACK_2 }}
+          AI_BASE_URL_FALLBACK_2: ${{ vars.AI_BASE_URL_FALLBACK_2 }}
+          AI_MODEL_FALLBACK_2: ${{ vars.AI_MODEL_FALLBACK_2 }}
+        run: python generar_edicion.py
+
+      - name: Guardar cambios en el repositorio
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "Sin cambios nuevos en data/."
+            exit 0
+          fi
+          git commit -m "chore: actualizar edición (${{ steps.modo.outputs.tipo }})"
+          git pull --rebase origin main
+          git push origin main
