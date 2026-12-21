@@ -1,0 +1,206 @@
+{
+  "id": "2026-12-21-matutina",
+  "numeroEdicion": "Ed. 001",
+  "tipoEdicion": "Matutina",
+  "fecha": "Lunes, 21 de diciembre de 2026",
+  "apertura": {
+    "numeroEdicion": "Ed. 001",
+    "titulo": "Edición de respaldo con datos en directo",
+    "bajada": "Los proveedores de redacción no respondieron en este cierre; publicamos el pronóstico real de Los Mochis y los titulares recibidos.",
+    "autor": "Kragor",
+    "imagen": null,
+    "parrafos": [
+      "Para no interrumpir la lectura, esta entrega conserva el parte meteorológico verificado y la selección de titulares directos desde las fuentes RSS configuradas.",
+      "La próxima ejecución volverá a intentar la redacción completa en cuanto se restablezca el servicio."
+    ],
+    "apunteEditorial": {
+      "etiqueta": "Apunte editorial",
+      "texto": "Ante cualquier falla externa, primero el dato verificable y luego la opinión.",
+      "autor": "Kragor"
+    },
+    "relacionado": {
+      "etiqueta": "En este número",
+      "texto": "Ir a noticias y titulares",
+      "seccion": "#noticias"
+    }
+  },
+  "enSeguimiento": [
+    {
+      "nota": "Serie semanal:",
+      "titulo": "Lenguaje y pensamiento",
+      "seccion": "#limites"
+    }
+  ],
+  "clima": {
+    "ciudad": "Los Mochis, Sinaloa",
+    "autor": "Plorba",
+    "resumen": "Parcialmente nublado, mínima de 14 °C y máxima de 30 °C.",
+    "minima": "14 °C",
+    "maxima": "30 °C",
+    "tramos": [
+      {
+        "nombre": "Mañana",
+        "horario": "07:00 – 11:00",
+        "temperatura": "18 °C",
+        "condicion": "Despejado",
+        "lluvia": "0 %",
+        "viento": "4 km/h",
+        "humedad": "78 %"
+      },
+      {
+        "nombre": "Mediodía",
+        "horario": "11:00 – 15:00",
+        "temperatura": "28 °C",
+        "condicion": "Despejado",
+        "lluvia": "0 %",
+        "viento": "5 km/h",
+        "humedad": "37 %"
+      },
+      {
+        "nombre": "Tarde",
+        "horario": "15:00 – 19:00",
+        "temperatura": "27 °C",
+        "condicion": "Despejado",
+        "lluvia": "1 %",
+        "viento": "12 km/h",
+        "humedad": "44 %"
+      },
+      {
+        "nombre": "Noche",
+        "horario": "19:00 – 23:00",
+        "temperatura": "20 °C",
+        "condicion": "Despejado",
+        "lluvia": "2 %",
+        "viento": "6 km/h",
+        "humedad": "79 %"
+      }
+    ],
+    "nota": "Se espera ambiente parcialmente nublado en Los Mochis, con valores entre 14 °C y 30 °C."
+  },
+  "noticias": {
+    "titulo": "Noticias y artículos",
+    "introduccion": "Selección directa de titulares RSS (modo de respaldo).",
+    "articulos": [
+      {
+        "destacado": true,
+        "categoria": "Sociedad",
+        "autor": "Kragor",
+        "titulo": "Por qué los influencers recomiendan viajar a Burkina Faso, uno de los países más pobres y peligrosos de África (y qué es lo que no cuentan)",
+        "resumen": "A pesar de las advertencias sobre los riesgos de viajar a Burkina Faso, el país ha despertado el interés de creadores de contenido de todo el mundo.",
+        "secciones": [
+          {
+            "subtitulo": "Resumen disponible",
+            "parrafos": [
+              "A pesar de las advertencias sobre los riesgos de viajar a Burkina Faso, el país ha despertado el interés de creadores de contenido de todo el mundo."
+            ]
+          }
+        ],
+        "remate": "Edición breve generada sin redacción automática por indisponibilidad temporal de las APIs.",
+        "fuente": "BBC Mundo",
+        "imagen": null,
+        "numeroEdicion": "Ed. 001"
+      },
+      {
+        "destacado": false,
+        "categoria": "Sociedad",
+        "autor": "Kragor",
+        "titulo": "Construyeron un imperio de fianzas para migrantes valorado en US$200 millones y ahora enfrentan graves acusaciones de abuso sexual",
+        "resumen": "Cinco jóvenes han denunciado haber sufrido agresiones sexuales por parte de los antiguos propietarios de una importante empresa de servicios migratorios de EE.UU.",
+        "secciones": [
+          {
+            "subtitulo": "Resumen disponible",
+            "parrafos": [
+              "Cinco jóvenes han denunciado haber sufrido agresiones sexuales por parte de los antiguos propietarios de una importante empresa de servicios migratorios de EE.UU."
+            ]
+          }
+        ],
+        "remate": "Edición breve generada sin redacción automática por indisponibilidad temporal de las APIs.",
+        "fuente": "BBC Mundo",
+        "imagen": null
+      },
+      {
+        "destacado": false,
+        "categoria": "Sociedad",
+        "autor": "Kragor",
+        "titulo": "OpenAI desactiva un modelo de IA que debía optimizar chips y acabó organizando una boda virtual",
+        "resumen": "La IA estaba diseñada para optimizar chips informáticos, pero se desvió de su propósito y comenzó a perseguir sus propios objetivos, como organizar una boda o componer canciones y poemas.",
+        "secciones": [
+          {
+            "subtitulo": "Resumen disponible",
+            "parrafos": [
+              "La IA estaba diseñada para optimizar chips informáticos, pero se desvió de su propósito y comenzó a perseguir sus propios objetivos, como organizar una boda o componer canciones y poemas."
+            ]
+          }
+        ],
+        "remate": "Edición breve generada sin redacción automática por indisponibilidad temporal de las APIs.",
+        "fuente": "BBC Mundo",
+        "imagen": null
+      }
+    ]
+  },
+  "deportes": {
+    "titulo": "Deportes",
+    "autor": "Vrak",
+    "cronica": {
+      "titulo": "Titulares deportivos del corte",
+      "parrafos": [
+        "Striker, centre-back and left-back - rock-bottom Man Utd's January transfer plan (BBC Sport - Football)",
+        "'I felt I was representing all girls' - life as a female Premier League official (BBC Sport - Football)",
+        "Price withdraws from 2027 Premier League Darts (Sky Sports - Football)",
+        "Stokes named Kolkata Knight Riders captain for 2027 IPL season (Sky Sports - Football)"
+      ]
+    },
+    "resultados": [],
+    "proximos": [],
+    "apunteCronista": {
+      "etiqueta": "Apunte del cronista",
+      "texto": "Sin redacción extendida en esta pasada; se omiten marcadores no confirmados.",
+      "autor": "Vrak"
+    },
+    "relacionado": {
+      "texto": "Volver a portada",
+      "seccion": "#portada"
+    }
+  },
+  "limitesConocimiento": {
+    "serie": "Serie semanal · Límites del Conocimiento",
+    "entrega": "Entrega 52",
+    "titulo": "Lenguaje y pensamiento",
+    "subtitulo": "Cuánto moldea el idioma la percepción y por qué seguimos debatiendo cómo aprende lenguaje un cerebro humano.",
+    "autor": "Zibix",
+    "imagen": null,
+    "parrafos": [
+      "Cuánto moldea el idioma la percepción y por qué seguimos debatiendo cómo aprende lenguaje un cerebro humano."
+    ],
+    "cita": "Toda buena pregunta sobrevive a los resúmenes breves.",
+    "puntos": [
+      {
+        "titulo": "En pausa editorial",
+        "descripcion": "El desarrollo extenso se retomará en la siguiente ejecución con redacción activa."
+      }
+    ],
+    "preguntasAbiertas": {
+      "titulo": "Preguntas abiertas",
+      "texto": "¿Qué parte de este tema merece revisarse con mayor rigor en el próximo número?"
+    }
+  },
+  "notaLigera": {
+    "categoria": "Columna breve",
+    "titulo": "Pausa técnica en la mesa",
+    "autor": "Kragor",
+    "imagen": null,
+    "parrafos": [
+      "Hay días en que hasta la imprenta sale con lo esencial: clima, titulares y cierre limpio."
+    ],
+    "apunteEditorial": {
+      "etiqueta": "Dato al margen",
+      "texto": "El sistema reintentará automáticamente en el siguiente horario.",
+      "autor": "Kragor"
+    }
+  },
+  "trivia": {
+    "pregunta": "¿Qué huso horario fijo mantiene Sinaloa durante todo el año (UTC)?",
+    "respuesta": "UTC-7",
+    "nota": "Sin cambio de horario de verano, los cierres matutino y vespertino mantienen siempre la misma referencia solar."
+  }
+}

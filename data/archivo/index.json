@@ -1,0 +1,10 @@
+[
+  {
+    "id": "2026-12-21-matutina",
+    "numeroEdicion": "Ed. 001",
+    "fecha": "21 de diciembre de 2026",
+    "tipoEdicion": "Matutina",
+    "titulo": "Edición de respaldo con datos en directo",
+    "archivo": "./data/latest.json"
+  }
+]
