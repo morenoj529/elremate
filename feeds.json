@@ -1,0 +1,44 @@
+[
+  {
+    "nombre": "BBC Mundo",
+    "categoria": "sociedad",
+    "url": "https://feeds.bbci.co.uk/mundo/rss.xml",
+    "activo": true
+  },
+  {
+    "nombre": "El País - Ciencia",
+    "categoria": "ciencia",
+    "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/ciencia/portada",
+    "activo": true
+  },
+  {
+    "nombre": "El País - Tecnología",
+    "categoria": "tecnologia",
+    "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/tecnologia/portada",
+    "activo": true
+  },
+  {
+    "nombre": "Xataka",
+    "categoria": "tecnologia",
+    "url": "https://www.xataka.com/feedburner.xml",
+    "activo": true
+  },
+  {
+    "nombre": "BBC Sport - Football",
+    "categoria": "deportes_europa",
+    "url": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "activo": true
+  },
+  {
+    "nombre": "Sky Sports - Football",
+    "categoria": "deportes_europa",
+    "url": "https://www.skysports.com/rss/12040",
+    "activo": true
+  },
+  {
+    "nombre": "ESPN México",
+    "categoria": "deportes_mx",
+    "url": "https://espndeportes.espn.com/espn/rss/news",
+    "activo": true
+  }
+]
