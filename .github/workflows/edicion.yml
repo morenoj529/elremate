@@ -62,18 +62,18 @@ jobs:
 
       - name: Generar edición
         env:
-          TIPO_EDICION: ${{ steps.modo.outputs.tipo }}
+          TIPO_EDICION: ${{ github.event.inputs.tipo_edicion || 'auto' }}
           AI_API_KEY_PRIMARY: ${{ secrets.AI_API_KEY_PRIMARY }}
           AI_BASE_URL_PRIMARY: ${{ vars.AI_BASE_URL_PRIMARY }}
           AI_MODEL_PRIMARY: ${{ vars.AI_MODEL_PRIMARY }}
+          AI_API_KEY_OPENROUTER: ${{ secrets.AI_API_KEY_OPENROUTER }}
+          AI_BASE_URL_OPENROUTER: ${{ vars.AI_BASE_URL_OPENROUTER }}
+          AI_MODEL_OPENROUTER: ${{ vars.AI_MODEL_OPENROUTER }}
           AI_API_KEY_FALLBACK: ${{ secrets.AI_API_KEY_FALLBACK }}
           AI_BASE_URL_FALLBACK: ${{ vars.AI_BASE_URL_FALLBACK }}
           AI_MODEL_FALLBACK: ${{ vars.AI_MODEL_FALLBACK }}
-          AI_API_KEY_FALLBACK_2: ${{ secrets.AI_API_KEY_FALLBACK_2 }}
-          AI_BASE_URL_FALLBACK_2: ${{ vars.AI_BASE_URL_FALLBACK_2 }}
-          AI_MODEL_FALLBACK_2: ${{ vars.AI_MODEL_FALLBACK_2 }}
         run: python generar_edicion.py
-
+        
       - name: Guardar cambios en el repositorio
         run: |
           git config user.name "github-actions[bot]"
