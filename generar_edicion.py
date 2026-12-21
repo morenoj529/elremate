@@ -249,7 +249,13 @@ def _obtener_clima_open_meteo(now_local: dt.datetime, tipo_edicion: str) -> dict
 
     tmin = round(daily["temperature_2m_min"][dia_minmax_idx])
     tmax = round(daily["temperature_2m_max"][dia_minmax_idx])
-    cond_general = WMO_CODIGO.get(daily["weather_code"][dia_minmax_idx], "Condición variable")
+    tramos_ref = tramos[1:] if (tipo_edicion == "vespertina" and len(tramos) > 1) else tramos
+    conds_tramos = [t["condicion"] for t in tramos_ref if t.get("condicion")]
+    cond_general = (
+        max(conds_tramos, key=conds_tramos.count)
+        if conds_tramos
+        else WMO_CODIGO.get(daily["weather_code"][dia_minmax_idx], "Condición variable")
+    )
     sufijo = " (referencia para mañana)" if tipo_edicion == "vespertina" else ""
     return {
         "ciudad": "Los Mochis, Sinaloa",
@@ -805,17 +811,18 @@ def construir_prompts(
         "REGLAS:\n"
         "1. Redacta como artículos, crónicas y columnas reales de lectura profunda; prohibido diálogo/guion ('Nombre: texto') y acotaciones ([pausa], [música]).\n"
         "2. Prohibido mencionar ciencia ficción, aliens, espacio, laboratorios o que los nombres son inusuales.\n"
-        "3. Firmas únicas: Kragor (portada, sociedad, nota ligera), Plorba (clima), Vrak (deportes; América, Real Madrid y Brighton), Zibix (ciencia, tecnología, Límites).\n"
+        "3. Firmas únicas: Kragor (portada, sociedad, consumo, nota ligera), Plorba (clima), Vrak (deportes; América, Real Madrid y Brighton), Zibix (ciencia, tecnología, Límites).\n"
         "4. RIGOR FACTUAL: usa solo hechos del titular/resumen; prohibido inventar marcadores, horarios, comunicados, citas textuales, disculpas, sanciones o cifras no dadas. "
         "Para redactar artículos amplios sin inventar datos del hecho, profundiza en el contexto general (histórico, técnico o social), implicaciones y análisis editorial. "
         "Deja deportes.resultados y deportes.proximos en [] si no hay marcador/hora exacta.\n"
         "5. En 'fuente' escribe SOLO el nombre exacto del medio (sin corchetes ni categoría) y procura variar los medios entre artículos. "
         "En clima.nota escribe 'Los Mochis' y no contradigas los tramos.\n"
-        "6. En 'notaLigera' haz un ensayo breve o reflexión cultural cotidiana sin inventar noticias con familias/edades/estadísticas. "
-        "En 'limitesConocimiento.cita' usa una idea conceptual sin años ni títulos dudosos. En 'trivia' usa hechos comprobables (evita mitos).\n"
+        "6. En 'notaLigera' haz un ensayo breve o reflexión cultural cotidiana sobre un tema DISTINTO al de las noticias del día (sin repetir conceptos de 'noticias' ni inventar noticias con familias/edades/estadísticas). "
+        "En 'limitesConocimiento.cita' usa una idea conceptual sin años ni títulos dudosos. En 'trivia' usa hechos comprobables e independientes de las noticias de esta edición (evita mitos).\n"
         "7. Evita publirreportajes, ofertas o guías de compra. En 'deportes' no des por hechos los rumores ni dupliques un partido (Rayadas = Monterrey Femenil).\n"
-        "8. Enfoca la portada en temas que sí tengan desarrollo dentro de esta edición. Para 'archivo' usa solo rutas exactas de ARCHIVOS_DISPONIBLES; "
-        "si no, 'seccion' en {#portada,#clima,#noticias,#deportes,#limites,#nota-ligera,#trivia}. "
+        "8. En 'apertura' menciona ÚNICAMENTE temas que tengan artículo propio en 'noticias.articulos' o párrafo en 'deportes.cronica'. "
+        "Usa español de México (coma para millares: 25,000, no 25.000) y evita repetir conectores como 'Sin embargo' o 'Mientras tanto'. "
+        "Para 'archivo' usa solo rutas exactas de ARCHIVOS_DISPONIBLES; si no, 'seccion' en {#portada,#clima,#noticias,#deportes,#limites,#nota-ligera,#trivia}. "
         "Deja todo 'imagen' en null y cierra cada lista antes de abrir la siguiente clave."
     )
 
@@ -871,7 +878,7 @@ def construir_prompts(
             "articulos": [
                 {
                     "destacado": True,
-                    "categoria": "Tecnología|Ciencia|Sociedad",
+                    "categoria": "Tecnología|Ciencia|Sociedad|Consumo",
                     "autor": "Zibix|Kragor",
                     "titulo": "str",
                     "resumen": "str (45-60 palabras)",
