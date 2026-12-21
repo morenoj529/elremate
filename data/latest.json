@@ -5,36 +5,30 @@
   "fecha": "Lunes, 21 de diciembre de 2026",
   "apertura": {
     "numeroEdicion": "Ed. 001",
-    "titulo": "Despertar de ideas en la edición matutina",
-    "bajada": "Inteligencia artificial, salud preventiva, influencias viajeras y la pasión del fútbol mexicano marcan la agenda del día.",
+    "titulo": "Edición de respaldo con datos en directo",
+    "bajada": "Los proveedores de redacción no respondieron en este cierre; publicamos el pronóstico real de Los Mochis y los titulares recibidos.",
     "autor": "Kragor",
     "imagen": null,
     "parrafos": [
-      "La comunidad tecnológica se agita tras la noticia de OpenAI, que encarga a un modelo de IA la mejora de un chip, una iniciativa que ha suscitado tanto entusiasmo como dudas éticas. El proyecto, aunque ambicioso, revela la rapidez con la que la inteligencia artificial se inserta en la fabricación de hardware, un tema que analizaremos con detalle.",
-      "En el ámbito de la salud, la Unión Europea propone adelantar la prevención cardiovascular, invitando a iniciar chequeos desde los 18 años. La medida busca detectar la aterosclerosis antes de que se manifieste clínicamente, una estrategia que podría redefinir la gestión del riesgo cardíaco en poblaciones jóvenes.",
-      "Mientras tanto, los influencers continúan impulsando destinos inesperados: Burkina Faso aparece en sus recomendaciones de viaje, pese a los riesgos y la precariedad del país. Al mismo tiempo, un imperio de fianzas para migrantes de 200 millones de dólares enfrenta graves acusaciones, evidenciando la complejidad de la migración contemporánea."
+      "Para no interrumpir la lectura, esta entrega conserva el parte meteorológico verificado y la selección de titulares directos desde las fuentes RSS configuradas.",
+      "La próxima ejecución volverá a intentar la redacción completa en cuanto se restablezca el servicio."
     ],
     "apunteEditorial": {
       "etiqueta": "Apunte editorial",
-      "texto": "Los titulares de hoy revelan la intersección entre tecnología, salud y movilidad humana, recordándonos que la información es una herramienta de poder. Reflexionemos sobre cómo cada noticia moldea nuestras decisiones cotidianas.",
+      "texto": "Ante cualquier falla externa, primero el dato verificable y luego la opinión.",
       "autor": "Kragor"
     },
     "relacionado": {
       "etiqueta": "En este número",
-      "texto": "Explora la columna de límites del conocimiento y la nota ligera que acompañan a la portada.",
+      "texto": "Ir a noticias y titulares",
       "seccion": "#noticias"
     }
   },
   "enSeguimiento": [
     {
       "nota": "Serie semanal:",
-      "titulo": "Límites del Conocimiento – Semana 52",
+      "titulo": "Lenguaje y pensamiento",
       "seccion": "#limites"
-    },
-    {
-      "nota": "Profundiza en los temas de hoy",
-      "titulo": "Tecnología, salud y sociedad bajo la lupa",
-      "seccion": "#noticias"
     }
   ],
   "clima": {
@@ -47,7 +41,7 @@
       {
         "nombre": "Mañana",
         "horario": "07:00 – 11:00",
-        "temperatura": "18 °C",
+        "temperatura": "19 °C",
         "condicion": "Despejado",
         "lluvia": "0 %",
         "viento": "4 km/h",
@@ -60,7 +54,7 @@
         "condicion": "Despejado",
         "lluvia": "0 %",
         "viento": "5 km/h",
-        "humedad": "37 %"
+        "humedad": "38 %"
       },
       {
         "nombre": "Tarde",
@@ -78,155 +72,69 @@
         "condicion": "Despejado",
         "lluvia": "2 %",
         "viento": "6 km/h",
-        "humedad": "79 %"
+        "humedad": "78 %"
       }
     ],
-    "nota": "En Los Mochos la mañana arranca despejada con 18 °C y una humedad del 78 %, viento leve de 4 km/h. Al mediodía el sol se mantiene sin nubes, la temperatura sube a 28 °C y la humedad baja al 37 %, con brisas de 5 km/h. La tarde sigue sin nubes, 27 °C, humedad del 44 % y vientos de 12 km/h. Por la noche, la temperatura desciende a 20 °C, la humedad vuelve a subir al 79 % y el viento se mantiene suave a 6 km/h, manteniendo condiciones ideales para actividades al aire libre."
+    "nota": "Se espera ambiente parcialmente nublado en Los Mochis, con valores entre 14 °C y 30 °C."
   },
   "noticias": {
     "titulo": "Noticias y artículos",
-    "introduccion": "Los avances de la IA, la prevención cardiovascular, y la controversia de los influencers viajan al centro de nuestra cobertura.",
+    "introduccion": "Selección directa de titulares RSS (modo de respaldo).",
     "articulos": [
       {
         "destacado": true,
-        "categoria": "Tecnología",
-        "autor": "Zibix",
-        "titulo": "OpenAI encarga a una IA optimizar chips y genera dilemas éticos",
-        "resumen": "OpenAI ha asignado a un modelo de inteligencia artificial la tarea de mejorar un chip, un proyecto que ha despertado tanto admiración como preocupación. La iniciativa plantea preguntas sobre la autonomía de los sistemas y la responsabilidad humana.",
+        "categoria": "Sociedad",
+        "autor": "Kragor",
+        "titulo": "Por qué los influencers recomiendan viajar a Burkina Faso, uno de los países más pobres y peligrosos de África (y qué…",
+        "resumen": "A pesar de las advertencias sobre los riesgos de viajar a Burkina Faso, el país ha despertado el interés de creadores…",
         "secciones": [
           {
-            "subtitulo": "Objetivos y alcance del proyecto",
+            "subtitulo": "Resumen disponible",
             "parrafos": [
-              "La compañía busca que la IA descubra arquitecturas más eficientes, reduciendo consumo energético y aumentando velocidad de procesamiento. Según los responsables, el modelo está entrenado con datos de diseño de microelectrónica y puede generar propuestas que superen los límites actuales.",
-              "Sin embargo, la falta de transparencia en los algoritmos y la ausencia de supervisión humana directa generan inquietud entre expertos en ética tecnológica. La comunidad demanda protocolos claros que garanticen que la IA no tome decisiones que comprometan la seguridad o la equidad."
-            ]
-          },
-          {
-            "subtitulo": "Repercusiones en la industria y la sociedad",
-            "parrafos": [
-              "Si el modelo logra optimizar chips de forma significativa, la industria podría experimentar una revolución en costos y rendimiento, beneficiando desde centros de datos hasta dispositivos móviles. Este salto tecnológico también podría acortar la brecha entre grandes corporaciones y startups.",
-              "Por otro lado, la delegación de decisiones de diseño a máquinas plantea riesgos de concentración de poder y vulnerabilidades en la cadena de suministro. La discusión sobre regulación y control de IA se vuelve urgente para evitar consecuencias no deseadas."
+              "A pesar de las advertencias sobre los riesgos de viajar a Burkina Faso, el país ha despertado el interés de creadores…"
             ]
           }
         ],
-        "remate": "El futuro de la fabricación de chips depende ahora de cómo equilibremos la innovación con la responsabilidad.",
-        "fuente": "El País - Tecnología",
+        "remate": "Edición breve generada sin redacción automática por indisponibilidad temporal de las APIs.",
+        "fuente": "BBC Mundo",
         "imagen": null,
-        "numeroEdicion": "Ed. 001",
-        "apunteEditorial": {
-          "etiqueta": "Opinión",
-          "texto": "La IA puede ser una herramienta poderosa, pero su uso sin supervisión clara es una apuesta arriesgada. Es momento de establecer marcos éticos sólidos antes de que la tecnología nos supere.",
-          "autor": "Zibix"
-        },
-        "relacionado": {
-          "texto": "Ver más sobre IA en la portada",
-          "seccion": "#portada"
-        }
+        "numeroEdicion": "Ed. 001"
       },
       {
         "destacado": false,
         "categoria": "Ciencia",
         "autor": "Zibix",
-        "titulo": "La UE impulsa la prevención cardiovascular desde los 18 años",
-        "resumen": "La Unión Europea propone iniciar chequeos cardiológicos a partir de los 18 años, con pruebas más exhaustivas para detectar aterosclerosis temprana. La medida busca reducir la mortalidad por enfermedades del corazón en la población joven.",
+        "titulo": "La UE llama a adelantar la prevención cardiovascular: chequeos a partir de los 18 años y pruebas más completas y…",
+        "resumen": "Un estudio ha demostrado que la aterosclerosis puede detectarse en personas adultas jóvenes aparentemente sanas y que…",
         "secciones": [
           {
-            "subtitulo": "Nuevas directrices sanitarias",
+            "subtitulo": "Resumen disponible",
             "parrafos": [
-              "El programa europeo sugiere que los jóvenes se sometan a pruebas de colesterol, presión arterial y ecocardiogramas de alta resolución. La detección precoz permitiría intervenir antes de que la placa aterosclerótica cause complicaciones graves.",
-              "Los expertos señalan que, aunque la iniciativa implica costos adicionales, el ahorro a largo plazo en tratamientos de enfermedad cardiovascular podría ser sustancial, al evitar intervenciones invasivas y hospitalizaciones."
-            ]
-          },
-          {
-            "subtitulo": "Impacto en la práctica clínica",
-            "parrafos": [
-              "Los centros de salud deberán adaptar sus protocolos, capacitar al personal y asegurar la disponibilidad de equipos de diagnóstico. La coordinación entre gobiernos y aseguradoras será clave para garantizar el acceso universal a los chequeos.",
-              "Algunos críticos advierten sobre la posible medicalización de la juventud, pero los defensores argumentan que la información temprana empodera a los ciudadanos para adoptar estilos de vida más saludables."
+              "Un estudio ha demostrado que la aterosclerosis puede detectarse en personas adultas jóvenes aparentemente sanas y que…"
             ]
           }
         ],
-        "remate": "Prevenir es vivir: la detección temprana podría transformar la salud cardiovascular de toda una generación.",
+        "remate": "Edición breve generada sin redacción automática por indisponibilidad temporal de las APIs.",
         "fuente": "El País - Ciencia",
-        "imagen": null,
-        "apunteEditorial": {
-          "etiqueta": "Opinión",
-          "texto": "Invertir en prevención es una estrategia inteligente que beneficia a la sociedad y al sistema de salud. La UE muestra el camino; resta esperar que los gobiernos adopten la medida.",
-          "autor": "Zibix"
-        },
-        "relacionado": {
-          "texto": "Más sobre salud en la portada",
-          "seccion": "#portada"
-        }
+        "imagen": null
       },
       {
         "destacado": false,
-        "categoria": "Sociedad",
-        "autor": "Kragor",
-        "titulo": "Influencers promueven viajar a Burkina Faso pese a los riesgos",
-        "resumen": "Varios creadores de contenido recomiendan visitar Burkina Faso, uno de los países más pobres y peligrosos de África, atrayendo la atención de una audiencia curiosa. Las advertencias oficiales sobre seguridad y salud se ven opacadas por la moda del turismo extremo.",
+        "categoria": "Tecnologia",
+        "autor": "Zibix",
+        "titulo": "OpenAI encarga a un modelo de IA que mejore un chip y los agentes acaban organizando una boda entre ellos y criando…",
+        "resumen": "La compañía responsabiliza a un empleado de este fallo en el que sus máquinas se deslizaron otra vez hacia…",
         "secciones": [
           {
-            "subtitulo": "Motivaciones detrás del fenómeno",
+            "subtitulo": "Resumen disponible",
             "parrafos": [
-              "Los influencers destacan la autenticidad y la oportunidad de vivir experiencias fuera de lo común, presentando imágenes vibrantes y relatos de aventura. Este enfoque genera un sentido de exclusividad que atrae a seguidores deseosos de romper la rutina.",
-              "Sin embargo, la falta de información sobre infraestructura, servicios médicos y riesgos de violencia genera una brecha entre la expectativa romántica y la realidad del terreno."
-            ]
-          },
-          {
-            "subtitulo": "Repercusiones y responsabilidades",
-            "parrafos": [
-              "Organizaciones de turismo responsable alertan que la promoción irresponsable puede poner en peligro a viajeros y a comunidades locales, que aún luchan por recursos básicos. La presión turística también puede agravar problemas sociales y ambientales.",
-              "Se plantea la necesidad de que los creadores de contenido asuman una mayor responsabilidad, ofreciendo información verificada y advertencias claras antes de alentar visitas a zonas de alto riesgo."
+              "La compañía responsabiliza a un empleado de este fallo en el que sus máquinas se deslizaron otra vez hacia…"
             ]
           }
         ],
-        "remate": "Viajar con conciencia es la única forma de que la curiosidad no se convierta en una amenaza para los más vulnerables.",
-        "fuente": "BBC Mundo",
-        "imagen": null,
-        "apunteEditorial": {
-          "etiqueta": "Opinión",
-          "texto": "Los destinos exóticos pueden ser atractivos, pero la seguridad y el respeto a las comunidades deben prevalecer. Los influencers deben equilibrar la inspiración con la información veraz.",
-          "autor": "Kragor"
-        },
-        "relacionado": {
-          "texto": "Más historias de impacto social en la portada",
-          "seccion": "#portada"
-        }
-      },
-      {
-        "destacado": false,
-        "categoria": "Sociedad",
-        "autor": "Kragor",
-        "titulo": "Imperio de fianzas para migrantes bajo acusación de abusos",
-        "resumen": "Una red de fianzas valorada en US$200 millones para migrantes enfrenta graves acusaciones de agresiones sexuales y explotación. Cinco jóvenes denuncian haber sido víctimas de los antiguos propietarios del negocio.",
-        "secciones": [
-          {
-            "subtitulo": "Estructura del negocio de fianzas",
-            "parrafos": [
-              "El modelo de fianzas ofrecía garantías financieras a migrantes para facilitar su tránsito, cobrando comisiones elevadas a cambio de supuesta seguridad. La empresa se expandió rápidamente, generando ingresos multimillonarios en pocos años.",
-              "A pesar de su éxito económico, la falta de regulación y supervisión dejó espacio para prácticas abusivas, según los testimonios de los denunciantes."
-            ]
-          },
-          {
-            "subtitulo": "Denuncias y respuesta judicial",
-            "parrafos": [
-              "Los cinco jóvenes presentaron denuncias por agresiones sexuales y coacción, señalando que los propietarios utilizaban la vulnerabilidad de los migrantes para ejercer control. Las autoridades han iniciado investigaciones preliminares y prometen proteger a las víctimas.",
-              "El caso pone de relieve la necesidad de mayor vigilancia en los servicios de apoyo a migrantes, garantizando que la ayuda no se convierta en una vía de explotación."
-            ]
-          }
-        ],
-        "remate": "La justicia debe actuar con celeridad para que la protección de los migrantes sea una realidad y no una fachada.",
-        "fuente": "BBC Mundo",
-        "imagen": null,
-        "apunteEditorial": {
-          "etiqueta": "Opinión",
-          "texto": "Los mecanismos de ayuda a migrantes deben estar sujetos a controles estrictos. La impunidad solo alimenta la violencia y la injusticia.",
-          "autor": "Kragor"
-        },
-        "relacionado": {
-          "texto": "Historia de derechos humanos en la portada",
-          "seccion": "#portada"
-        }
+        "remate": "Edición breve generada sin redacción automática por indisponibilidad temporal de las APIs.",
+        "fuente": "El País - Tecnología",
+        "imagen": null
       }
     ]
   },
@@ -234,22 +142,23 @@
     "titulo": "Deportes",
     "autor": "Vrak",
     "cronica": {
-      "titulo": "Liga MX y la Femenil en la mira",
+      "titulo": "Titulares deportivos del corte",
       "parrafos": [
-        "El futuro de Víctor Dávila se dibuja incierto tras su salida del Club América, y los rumores apuntan a un posible traspaso a otro equipo de la Liga BBVA MX. La decisión del delantero será decisiva para sus aspiraciones y para el equilibrio ofensivo de su próximo club.",
-        "En la rama femenina, la final de vuelta entre América y Monterrey promete un duelo vibrante que definirá la campeona de la Liga MX Femenil. Ambas escuadras han mostrado un fútbol de alto nivel, y la expectativa de los aficionados se mantiene en su punto máximo.",
-        "Mientras tanto, la temporada regular avanza con partidos que ponen a prueba la profundidad de los planteles. Los seguidores de América y Monterrey siguen de cerca cada movimiento, conscientes de que la lucha por el título se intensifica con cada jornada."
+        "Striker, centre-back and left-back - rock-bottom Man Utd's January transfer plan (BBC Sport - Football)",
+        "World Darts Championship: Teenager Self and Humphries in evening action LIVE! (Sky Sports - Football)",
+        "Víctor Dávila tendría nuevo equipo en la Liga BBVA MX: a dónde se iría tras dejar el Club América - TV Azteca (Google News - Liga MX)",
+        "'I felt I was representing all girls' - life as a female Premier League official (BBC Sport - Football)"
       ]
     },
     "resultados": [],
     "proximos": [],
     "apunteCronista": {
       "etiqueta": "Apunte del cronista",
-      "texto": "El fútbol sigue siendo el pulso de la cultura mexicana; cada transferencia y cada final alimentan la pasión de millones. Mantengámonos atentos a los próximos encuentros que definirán la temporada.",
+      "texto": "Sin redacción extendida en esta pasada; se omiten marcadores no confirmados.",
       "autor": "Vrak"
     },
     "relacionado": {
-      "texto": "Más análisis deportivo en la portada",
+      "texto": "Volver a portada",
       "seccion": "#portada"
     }
   },
@@ -257,54 +166,41 @@
     "serie": "Serie semanal · Límites del Conocimiento",
     "entrega": "Entrega 52",
     "titulo": "Lenguaje y pensamiento",
-    "subtitulo": "Cómo las palabras moldean la percepción y el aprendizaje",
+    "subtitulo": "Cuánto moldea el idioma la percepción y por qué seguimos debatiendo cómo aprende lenguaje un cerebro humano.",
     "autor": "Zibix",
     "imagen": null,
     "parrafos": [
-      "El lenguaje no solo comunica ideas, sino que también estructura la manera en que percibimos el mundo. Estudios en psicología cognitiva demuestran que las categorías léxicas influyen en la atención y la memoria, orientando la interpretación de estímulos sensoriales.",
-      "En el cerebro, las áreas relacionadas con la comprensión verbal interactúan con regiones responsables de la lógica y la emoción. Esta interconexión sugiere que el idioma puede modular procesos de razonamiento, facilitando o limitando la capacidad de abstraer conceptos complejos.",
-      "El debate sobre cómo aprende el lenguaje el cerebro humano persiste porque la evidencia proviene de metodologías diversas, desde neuroimagen hasta análisis lingüísticos comparados. Cada enfoque aporta piezas al rompecabezas, pero aún falta una teoría integradora que explique la adquisición del lenguaje en todas sus facetas.",
-      "Comprender la influencia del lenguaje sobre el pensamiento abre puertas a aplicaciones prácticas, como la educación personalizada y la comunicación intercultural. Sin embargo, también plantea preguntas éticas sobre la manipulación del discurso y la forma en que los marcos narrativos pueden condicionar decisiones colectivas."
+      "Cuánto moldea el idioma la percepción y por qué seguimos debatiendo cómo aprende lenguaje un cerebro humano."
     ],
-    "cita": "El lenguaje es la herramienta que el cerebro usa para dar forma a la realidad que percibe.",
+    "cita": "Toda buena pregunta sobrevive a los resúmenes breves.",
     "puntos": [
       {
-        "titulo": "Etiquetas semánticas y percepción",
-        "descripcion": "Las palabras que usamos para describir fenómenos pueden acentuar o minimizar su importancia, guiando la atención del observador. Por ejemplo, describir una protesta como \"manifestación\" o \"disturbio\" altera la valoración social del evento."
-      },
-      {
-        "titulo": "Bilingüismo y flexibilidad cognitiva",
-        "descripcion": "Los hablantes de varios idiomas tienden a desarrollar mayor capacidad para cambiar de perspectiva, pues cada lengua ofrece marcos conceptuales diferentes. Este fenómeno sugiere que la diversidad lingüística enriquece la plasticidad cerebral."
-      },
-      {
-        "titulo": "Metáforas y razonamiento abstracto",
-        "descripcion": "Las metáforas permiten trasladar conocimientos de un dominio a otro, facilitando la comprensión de conceptos abstractos. Sin embargo, metáforas inadecuadas pueden generar malentendidos y limitar la precisión del pensamiento."
+        "titulo": "En pausa editorial",
+        "descripcion": "El desarrollo extenso se retomará en la siguiente ejecución con redacción activa."
       }
     ],
     "preguntasAbiertas": {
       "titulo": "Preguntas abiertas",
-      "texto": "¿De qué manera podría una reforma educativa basada en la diversidad lingüística mejorar la capacidad crítica de los estudiantes? ¿Qué riesgos implica la manipulación del lenguaje en la esfera política y mediática?"
-    },
-    "relacionado": {
-      "texto": "Explora la columna de límites del conocimiento en la portada",
-      "seccion": "#noticias"
+      "texto": "¿Qué parte de este tema merece revisarse con mayor rigor en el próximo número?"
     }
   },
   "notaLigera": {
-    "categoria": "Columna cultural",
-    "titulo": "Apunte al cierre",
+    "categoria": "Columna breve",
+    "titulo": "Pausa técnica en la mesa",
     "autor": "Kragor",
     "imagen": null,
-    "parrafos": [],
+    "parrafos": [
+      "Hay días en que hasta la imprenta sale con lo esencial: clima, titulares y cierre limpio."
+    ],
     "apunteEditorial": {
       "etiqueta": "Dato al margen",
-      "texto": "",
+      "texto": "El sistema reintentará automáticamente en el siguiente horario.",
       "autor": "Kragor"
     }
   },
   "trivia": {
-    "pregunta": "",
-    "respuesta": "",
-    "nota": ""
+    "pregunta": "¿Qué huso horario fijo mantiene Sinaloa durante todo el año (UTC)?",
+    "respuesta": "UTC-7",
+    "nota": "Sin cambio de horario de verano, los cierres matutino y vespertino mantienen siempre la misma referencia solar."
   }
 }
