@@ -1,0 +1,48 @@
+name: Vigilante de El remate
+
+on:
+  schedule:
+    # Cron en UTC (Los Mochis = UTC-7 fijo todo el año)
+    # Matutina / Dominical: 07:15–09:45 MST = 14:15–16:45 UTC
+    - cron: '15,30,45 14 * * *'
+    - cron: '0,15,30,45 15,16 * * *'
+    # Vespertina (lun-sáb): 18:15–20:45 MST = mar-dom 01:15–03:45 UTC
+    - cron: '15,30,45 1 * * 0,2-6'
+    - cron: '0,15,30,45 2,3 * * 0,2-6'
+  workflow_dispatch:
+    inputs:
+      tipo_edicion:
+        description: "Edición a verificar"
+        required: false
+        default: "auto"
+        type: choice
+        options:
+          - auto
+          - matutina
+          - vespertina
+          - dominical
+
+permissions:
+  actions: write
+  contents: read
+
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Verificar edición y relanzar si falla
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TIPO_EDICION: ${{ github.event.inputs.tipo_edicion || 'auto' }}
+          MAX_INTENTOS_VENTANA: "6"
+          WORKFLOW_GENERADOR: "generar-edicion.yml"
+        run: python verificar_edicion.py
