@@ -40,5 +40,11 @@
     "categoria": "deportes_mx",
     "url": "https://espndeportes.espn.com/espn/rss/news",
     "activo": false
+  },
+  {
+    "nombre": "Google News - Liga MX",
+    "categoria": "deportes_mx",
+    "url": "https://news.google.com/rss/search?q=Liga+MX+OR+futbol+mexicano+OR+Club+America&hl=es-419&gl=MX&ceid=MX:es-419",
+    "activo": true
   }
 ]
