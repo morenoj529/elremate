@@ -1,0 +1,70 @@
+name: Generar edición de El remate
+
+on:
+  schedule:
+    # Cron en UTC (Los Mochis = UTC-7 fijo todo el año)
+    # Matutina / Dominical: 07:00 MST = 14:00 UTC
+    - cron: '0 14 * * *'
+    # Vespertina (lun-sáb): 18:00 MST = 01:00 UTC (mar-dom)
+    - cron: '0 1 * * 0,2-6'
+  workflow_dispatch:
+    inputs:
+      tipo_edicion:
+        description: "Tipo de edición"
+        required: false
+        default: "auto"
+        type: choice
+        options:
+          - auto
+          - matutina
+          - vespertina
+          - dominical
+
+permissions:
+  contents: write
+
+concurrency:
+  group: generar-edicion
+  cancel-in-progress: false
+
+jobs:
+  generar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Instalar dependencias
+        run: pip install feedparser requests
+
+      - name: Generar edición
+        env:
+          TIPO_EDICION: ${{ github.event.inputs.tipo_edicion || 'auto' }}
+          AI_API_KEY_PRIMARY: ${{ secrets.AI_API_KEY_PRIMARY }}
+          AI_BASE_URL_PRIMARY: ${{ vars.AI_BASE_URL_PRIMARY }}
+          AI_MODEL_PRIMARY: ${{ vars.AI_MODEL_PRIMARY }}
+          AI_API_KEY_OPENROUTER: ${{ secrets.AI_API_KEY_OPENROUTER }}
+          AI_BASE_URL_OPENROUTER: ${{ vars.AI_BASE_URL_OPENROUTER }}
+          AI_MODEL_OPENROUTER: ${{ vars.AI_MODEL_OPENROUTER }}
+          AI_API_KEY_SAMBANOVA: ${{ secrets.AI_API_KEY_SAMBANOVA }}
+          AI_BASE_URL_SAMBANOVA: ${{ vars.AI_BASE_URL_SAMBANOVA }}
+          AI_MODEL_SAMBANOVA: ${{ vars.AI_MODEL_SAMBANOVA }}
+        run: python generar_edicion.py
+
+      - name: Publicar cambios
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/latest.json data/archivo
+          if git diff --staged --quiet; then
+            echo "Sin cambios en data/."
+          else
+            git commit -m "Actualiza edición de El remate"
+            git push
+          fi
