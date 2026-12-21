@@ -4,6 +4,7 @@ import json
 import os
 import re
 import sys
+import time
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -20,6 +21,9 @@ FEEDS_PATH = ROOT / "feeds.json"
 
 LAT_MOCHIS = 25.7905
 LON_MOCHIS = -108.9901
+
+MAX_SEGUNDOS_PROVEEDOR = 75
+PRESUPUESTO_IA_TOTAL = 420
 
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (compatible; ElRemateBot/1.0)"
@@ -239,7 +243,7 @@ def recolectar_feeds() -> dict:
         categoria = f.get("categoria", "sociedad")
         url = f["url"]
         try:
-            r = requests.get(url, headers=HEADERS, timeout=15)
+            r = requests.get(url, headers=HEADERS, timeout=10)
             if r.status_code != 200:
                 print(f"[RSS {r.status_code}] Omitiendo {nombre}")
                 continue
@@ -391,7 +395,28 @@ def extraer_json(texto: str) -> dict:
     return json.loads(s[inicio : fin + 1])
 
 
-def llamar_ia(proveedor: dict, system_prompt: str, user_prompt: str, max_tokens: int) -> dict:
+def post_con_limite(url: str, headers: dict, payload: dict, limite_seg: int) -> tuple[int, str]:
+    """Ejecuta POST con timeout real de reloj para evitar bloqueos por keep-alive."""
+    t0 = time.monotonic()
+    read_timeout = min(45, max(10, limite_seg))
+    with requests.post(url, headers=headers, json=payload, timeout=(10, read_timeout), stream=True) as r:
+        partes = []
+        for chunk in r.iter_content(chunk_size=None):
+            if chunk:
+                partes.append(chunk)
+            if time.monotonic() - t0 > limite_seg:
+                raise TimeoutError(f"Superó el límite total de {limite_seg}s esperando respuesta completa.")
+        cuerpo = b"".join(partes).decode("utf-8", errors="replace")
+        return r.status_code, cuerpo
+
+
+def llamar_ia(
+    proveedor: dict,
+    system_prompt: str,
+    user_prompt: str,
+    max_tokens: int,
+    limite_seg: int,
+) -> dict:
     headers = {
         "Authorization": f"Bearer {proveedor['api_key']}",
         "Content-Type": "application/json",
@@ -413,7 +438,6 @@ def llamar_ia(proveedor: dict, system_prompt: str, user_prompt: str, max_tokens:
         "max_tokens": max_tokens,
     }
 
-
     if es_groq or es_google:
         intentos = [
             (True, "low"),
@@ -427,24 +451,29 @@ def llamar_ia(proveedor: dict, system_prompt: str, user_prompt: str, max_tokens:
             (False, None),
         ]
 
+    t_inicio_prov = time.monotonic()
     ultimo_error = "No se obtuvo respuesta utilizable del proveedor."
     for usar_json_mode, esfuerzo in intentos:
+        restante = limite_seg - (time.monotonic() - t_inicio_prov)
+        if restante < 10:
+            raise TimeoutError(f"Se agotaron los {limite_seg}s asignados al proveedor.")
+
         payload = dict(payload_base)
         if usar_json_mode:
             payload["response_format"] = {"type": "json_object"}
         if esfuerzo is not None:
             payload["reasoning_effort"] = esfuerzo
 
-        r = requests.post(proveedor["url"], headers=headers, json=payload, timeout=120)
-        if r.status_code >= 400:
-            detalle = r.text.strip().replace("\n", " ")[:400]
-            ultimo_error = f"HTTP {r.status_code}: {detalle}"
-            if r.status_code == 400:
+        status_code, cuerpo = post_con_limite(proveedor["url"], headers, payload, int(restante))
+        if status_code >= 400:
+            detalle = cuerpo.strip().replace("\n", " ")[:400]
+            ultimo_error = f"HTTP {status_code}: {detalle}"
+            if status_code == 400:
                 print(f"[REINTENTO {proveedor['nombre']}] json_mode={usar_json_mode}, effort={esfuerzo} -> {ultimo_error}")
                 continue
             raise RuntimeError(ultimo_error)
 
-        data = r.json()
+        data = json.loads(cuerpo)
         if isinstance(data, dict) and data.get("error") and not data.get("choices"):
             raise RuntimeError(f"Error en respuesta: {str(data['error'])[:400]}")
 
@@ -919,6 +948,9 @@ def ensamblar_edicion(
 
 
 def main() -> None:
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(line_buffering=True)
+
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     ARCHIVE_DIR.mkdir(parents=True, exist_ok=True)
 
@@ -948,21 +980,26 @@ def main() -> None:
     )
 
     raw_edicion = None
+    t_inicio_ia = time.monotonic()
     for p in proveedores:
+        restante = PRESUPUESTO_IA_TOTAL - (time.monotonic() - t_inicio_ia)
+        if restante < 20:
+            print(f"[PRESUPUESTO AGOTADO] Quedan {restante:.0f}s del presupuesto IA; pasando a respaldo.")
+            break
+        limite_p = min(MAX_SEGUNDOS_PROVEEDOR, int(restante))
+        t_prov = time.monotonic()
         try:
             url_p = p["url"].lower()
             if "api.groq.com" in url_p:
                 max_tokens_p = 5000
-            elif "generativelanguage.googleapis.com" in url_p:
-                max_tokens_p = 24000
             else:
                 max_tokens_p = 12000
-            print(f"Intentando proveedor {p['nombre']} ({p['model']}, max_tokens={max_tokens_p})...")
-            raw_edicion = llamar_ia(p, system_prompt, user_prompt, max_tokens_p)
-            print(f"Éxito con {p['nombre']}.")
+            print(f"Intentando proveedor {p['nombre']} ({p['model']}, max_tokens={max_tokens_p}, limite={limite_p}s)...")
+            raw_edicion = llamar_ia(p, system_prompt, user_prompt, max_tokens_p, limite_p)
+            print(f"Éxito con {p['nombre']} en {time.monotonic() - t_prov:.1f}s.")
             break
         except Exception as exc:
-            print(f"[FALLO {p['nombre']}] {exc}")
+            print(f"[FALLO {p['nombre']} tras {time.monotonic() - t_prov:.1f}s] {exc}")
 
     if raw_edicion is None:
         print("Ningún proveedor respondió. Generando edición de respaldo sin IA.")
