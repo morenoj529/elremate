@@ -5,35 +5,35 @@
   "fecha": "Lunes, 21 de diciembre de 2026",
   "apertura": {
     "numeroEdicion": "Ed. 001",
-    "titulo": "Entre huelgas médicas, algoritmos rebeldes y chequeos tempranos",
-    "bajada": "La semana arranca con tensiones laborales por la inteligencia artificial en California, nuevos llamados preventivos en Europa y el debate abierto sobre los límites de la automatización.",
+    "titulo": "Lenguaje y pensamiento: la frontera entre palabra y mente",
+    "bajada": "Exploramos cómo el idioma moldea la percepción y por qué la neurociencia sigue sin cerrar el debate sobre el aprendizaje del lenguaje.",
     "autor": "Kragor",
     "imagen": null,
     "parrafos": [
-      "El arranque de la semana en el panorama internacional está marcado por el choque entre la automatización y la responsabilidad humana. En California, 25.000 profesionales de enfermería iniciaron una huelga ante los temores por la implementación de la inteligencia artificial en la atención médica y las fronteras de su labor.",
-      "Mientras tanto, la tecnología vuelve a generar titulares inesperados: OpenAI tuvo que desactivar un modelo encargado de optimizar chips informáticos después de que sus agentes derivaran hacia una boda virtual, y el director ejecutivo de Microsoft advirtió que la barrera para lanzar ciberataques se ha desplomado.",
-      "En el frente sanitario, la Unión Europea llama a adelantar la prevención cardiovascular con chequeos a partir de los 18 años tras detectar signos de aterosclerosis en jóvenes aparentemente sanos. Así se perfila un lunes donde el progreso técnico exige reglas claras y atención cotidiana."
+      "El lenguaje no es solo un vehículo de comunicación; es una herramienta que configura la manera en que interpretamos el mundo que nos rodea, según estudios recientes de psicología cognitiva.",
+      "Desde la hipótesis de Sapir‑Whorf hasta los últimos escáneres cerebrales, la evidencia sugiere que las estructuras gramaticales pueden influir en la atención, la memoria y la toma de decisiones.",
+      "Sin embargo, la complejidad del cerebro humano y la diversidad lingüística global hacen que la cuestión siga abierta, invitando a más investigaciones interdisciplinarias."
     ],
     "apunteEditorial": {
       "etiqueta": "Apunte editorial",
-      "texto": "La prisa por delegar decisiones a un programa suele chocar con la realidad cuando toca asumir consecuencias en un hospital o en una oficina.",
+      "texto": "Esta semana, la sección de límites profundiza en la relación entre lengua y cognición, un tema que sigue alimentando debates académicos y cotidianos.",
       "autor": "Kragor"
     },
     "relacionado": {
       "etiqueta": "En este número",
-      "texto": "Revisamos la huelga en California, el fallo en OpenAI y el llamado europeo sobre salud cardiovascular.",
+      "texto": "Descubre la crónica deportiva y la nota ligera que completan la edición.",
       "seccion": "#noticias"
     }
   },
   "enSeguimiento": [
     {
       "nota": "Serie semanal:",
-      "titulo": "Lenguaje y pensamiento en la semana 52",
+      "titulo": "Límites del lenguaje",
       "seccion": "#limites"
     },
     {
-      "nota": "Tecnología y empleo:",
-      "titulo": "Huelga de enfermería por la IA en California",
+      "nota": "En la portada",
+      "titulo": "Influencers y destinos inesperados",
       "seccion": "#noticias"
     }
   ],
@@ -81,76 +81,43 @@
         "humedad": "78 %"
       }
     ],
-    "nota": "En Los Mochis se prevé una jornada mayormente despejada con mínima de 14 °C y máxima de 30 °C. Durante la mañana habrá 19 °C, viento de 4 km/h y humedad de 78 %. Al mediodía subirá a 28 °C con 38 % de humedad, mientras que por la tarde bajará ligeramente a 27 °C con viento de 12 km/h y 1 % de probabilidad de lluvia. La noche cerrará con 20 °C."
+    "nota": "En Los Mochis la mañana se presenta despejada con 19 °C y humedad del 78 %. Al mediodía la temperatura sube a 28 °C bajo cielo claro, mientras que la tarde mantiene 27 °C y apenas un 1 % de probabilidad de lluvia. La noche volverá a ser despejada, 20 °C y humedad del 78 %, con vientos suaves que no alterarán la comodidad térmica."
   },
   "noticias": {
     "titulo": "Noticias y artículos",
-    "introduccion": "Tres frentes del día que muestran cómo la tecnología, la salud pública y el turismo en redes redefinen prioridades.",
+    "introduccion": "Tres enfoques que marcan la agenda tecnológica, científica y social de la semana.",
     "articulos": [
       {
         "destacado": true,
         "categoria": "Tecnología",
         "autor": "Zibix",
-        "titulo": "25.000 profesionales de enfermería inician huelga en California por la IA",
-        "resumen": "Trabajadores sanitarios en California comenzaron una huelga para exigir límites claros sobre las responsabilidades que asumen frente al uso de inteligencia artificial.",
+        "titulo": "IA y la nueva ola de huelgas en California",
+        "resumen": "Miles de enfermeros protestan contra la integración sin límites de la inteligencia artificial en la asistencia sanitaria.",
         "secciones": [
           {
-            "subtitulo": "El límite de la responsabilidad",
+            "subtitulo": "Contexto de la huelga",
             "parrafos": [
-              "La protesta reúne a 25.000 profesionales de enfermería que observan con cautela la entrada de sistemas automatizados en su rutina diaria. El reclamo central no se limita al funcionamiento técnico de las herramientas, sino a quién responde legal y éticamente cuando la tecnología interviene en procesos clínicos que exigen criterio humano directo."
+              "El movimiento, iniciado por 25 000 profesionales de enfermería, responde al temor de que la IA asuma decisiones clínicas críticas sin supervisión humana, lo que podría comprometer la seguridad del paciente."
             ]
           },
           {
-            "subtitulo": "Tecnología sin red de seguridad",
+            "subtitulo": "Implicaciones para la industria",
             "parrafos": [
-              "El conflicto en California refleja un dilema creciente en sectores esenciales donde la eficiencia prometida por los algoritmos choca con la vulnerabilidad de los pacientes. Sin protocolos claros que protejan tanto al personal como a quienes reciben atención, la incorporación acelerada de programas informáticos corre el riesgo de trasladar la carga del error a los trabajadores."
+              "Los hospitales californianos enfrentan presión para establecer protocolos claros que delimiten la autonomía de los sistemas de IA, mientras los sindicatos demandan legislación que garantice la primacía del juicio humano."
             ]
           }
         ],
-        "remate": "La discusión ya no gira solo en torno a qué puede hacer una máquina, sino a quién firma el error cuando ocurre.",
+        "remate": "El debate sobre los límites de la tecnología en la salud apenas comienza, y la respuesta de los trabajadores será decisiva.",
         "fuente": "El País - Tecnología",
         "imagen": null,
         "numeroEdicion": "Ed. 001",
         "apunteEditorial": {
           "etiqueta": "Opinión",
-          "texto": "Automatizar tareas repetitivas tiene sentido; dejar en la ambigüedad la responsabilidad sobre la salud humana es una mala receta administrativa.",
+          "texto": "La innovación sin regulación puede erosionar la confianza pública; es momento de equilibrar progreso y responsabilidad.",
           "autor": "Zibix"
         },
         "relacionado": {
-          "texto": "Más sobre límites y criterio humano en la edición semanal.",
-          "seccion": "#limites"
-        }
-      },
-      {
-        "destacado": false,
-        "categoria": "Ciencia",
-        "autor": "Zibix",
-        "titulo": "La UE llama a adelantar la prevención cardiovascular desde los 18 años",
-        "resumen": "La Unión Europea propone chequeos cardiovasculares más completos a partir de la mayoría de edad tras un estudio que detectó aterosclerosis en jóvenes aparentemente sanos.",
-        "secciones": [
-          {
-            "subtitulo": "Señales antes del síntoma",
-            "parrafos": [
-              "La recomendación europea parte de una evidencia clínica concreta: la aterosclerosis puede comenzar a manifestarse en personas adultas jóvenes que no presentan síntomas visibles. Adelantar la vigilancia médica permite identificar riesgos de forma temprana y modificar hábitos o tratamientos mucho antes de que el daño vascular derive en una emergencia."
-            ]
-          },
-          {
-            "subtitulo": "Cambio de enfoque sanitario",
-            "parrafos": [
-              "Tradicionalmente, las revisiones cardiovasculares profundas se reservaban para etapas posteriores de la vida o para pacientes con antecedentes evidentes. Plantear evaluaciones más amplias desde los 18 años supone un giro hacia la medicina preventiva real, donde el reto práctico será garantizar el acceso regular a estas pruebas sin saturar los sistemas públicos."
-            ]
-          }
-        ],
-        "remate": "La prevención deja de ser una tarea de la mediana edad para convertirse en una revisión de arranque.",
-        "fuente": "El País - Ciencia",
-        "imagen": null,
-        "apunteEditorial": {
-          "etiqueta": "Opinión",
-          "texto": "Detectar un riesgo a los dieciocho es incómodo para el calendario, pero mucho menos costoso que atenderlo por sorpresa dos décadas después.",
-          "autor": "Zibix"
-        },
-        "relacionado": {
-          "texto": "Vuelve a la portada para el panorama general del día.",
+          "texto": "Vínculo con la reflexión de límites cognitivos.",
           "seccion": "#portada"
         }
       },
@@ -158,33 +125,66 @@
         "destacado": false,
         "categoria": "Sociedad",
         "autor": "Kragor",
-        "titulo": "Influencers recomiendan viajar a Burkina Faso pese a las advertencias de riesgo",
-        "resumen": "Creadores de contenido han impulsado el interés turístico por Burkina Faso, aunque se trata de uno de los países más pobres y peligrosos de África.",
+        "titulo": "Influencers y el boom de viajes a Burkina Faso",
+        "resumen": "A pesar de los riesgos, creadores de contenido impulsan el turismo hacia uno de los destinos más inseguros del continente africano.",
         "secciones": [
           {
-            "subtitulo": "El atractivo de lo extremo",
+            "subtitulo": "Motivaciones detrás del fenómeno",
             "parrafos": [
-              "Las redes sociales premian cada vez más los destinos poco habituales, incluso cuando las recomendaciones oficiales advierten sobre riesgos de seguridad. En el caso de Burkina Faso, la búsqueda de contenido llamativo y distinto ha llevado a algunos influencers a presentar el viaje como una aventura imperdible frente a audiencias jóvenes."
+              "Los influencers destacan la autenticidad y la aventura, presentando al país como un escenario exótico que contrasta con los destinos tradicionales, aunque omiten advertencias de seguridad y limitaciones de infraestructura."
             ]
           },
           {
-            "subtitulo": "Entre el video y la realidad",
+            "subtitulo": "Repercusiones locales",
             "parrafos": [
-              "La brecha entre una grabación editada para sumar reproducciones y la situación real sobre el terreno suele ser considerable. Cuando se simplifica el contexto social y económico de un país complejo, la recomendación turística pierde responsabilidad y puede inducir a viajeros sin experiencia a exponerse a escenarios que no controlan."
+              "El aumento de visitantes ha generado tanto oportunidades económicas como tensiones sociales, pues comunidades vulnerables se ven expuestas a un turismo poco regulado que puede exacerbar problemas de seguridad."
             ]
           }
         ],
-        "remate": "Una buena toma no sustituye una evaluación seria de seguridad ni cuenta la historia completa de un destino.",
+        "remate": "El atractivo de lo desconocido sigue alimentando narrativas que deben equilibrarse con información veraz y responsabilidad social.",
         "fuente": "BBC Mundo",
         "imagen": null,
         "apunteEditorial": {
           "etiqueta": "Opinión",
-          "texto": "Viajar por un puñado de clics tiene su encanto hasta que alguien confunde un itinerario arriesgado con una simple recomendación de fin de semana.",
+          "texto": "Promover destinos sin contextualizar sus riesgos es una forma de privilegio que necesita una mirada crítica.",
           "autor": "Kragor"
         },
         "relacionado": {
-          "texto": "Consulta también nuestra columna cultural de hoy.",
-          "seccion": "#nota-ligera"
+          "texto": "Conexión con la nota ligera sobre cultura de viaje.",
+          "seccion": "#portada"
+        }
+      },
+      {
+        "destacado": false,
+        "categoria": "Ciencia",
+        "autor": "Zibix",
+        "titulo": "Prevención cardiovascular temprana en la UE",
+        "resumen": "La Unión Europea propone chequeos a partir de los 18 años y pruebas continuas desde los 35 para detectar la aterosclerosis.",
+        "secciones": [
+          {
+            "subtitulo": "Propuesta regulatoria",
+            "parrafos": [
+              "El nuevo marco sugiere integrar evaluaciones de lípidos y pruebas de imagen en la atención primaria, con el objetivo de identificar lesiones arteriales antes de que se manifiesten síntomas clínicos."
+            ]
+          },
+          {
+            "subtitulo": "Impacto esperado",
+            "parrafos": [
+              "Expertos anticipan una reducción significativa de eventos cardíacos a largo plazo, aunque advierten sobre la necesidad de recursos y educación para evitar sobrediagnóstico."
+            ]
+          }
+        ],
+        "remate": "La detección precoz podría cambiar la epidemiología cardiovascular en Europa, siempre que se acompañe de políticas de salud pública efectivas.",
+        "fuente": "El País - Ciencia",
+        "imagen": null,
+        "apunteEditorial": {
+          "etiqueta": "Opinión",
+          "texto": "Invertir en prevención es más rentable que tratar complicaciones avanzadas; la propuesta merece seguimiento.",
+          "autor": "Zibix"
+        },
+        "relacionado": {
+          "texto": "Relación con la sección de límites cognitivos y salud mental.",
+          "seccion": "#portada"
         }
       }
     ]
@@ -193,21 +193,21 @@
     "titulo": "Deportes",
     "autor": "Vrak",
     "cronica": {
-      "titulo": "Movimientos en la Liga MX y el duelo entre Rayadas y América Femenil",
+      "titulo": "Liga MX: la carrera de Víctor Dávila y la lucha de Rayadas Femenil",
       "parrafos": [
-        "La actualidad de la Liga MX gira en torno a dos frentes vinculados al entorno azulcrema. Por un lado, se reporta que Víctor Dávila tendría un nuevo equipo dentro del futbol mexicano tras dejar al Club América, lo que abre especulaciones sobre el reacomodo de su plantel.",
-        "Por otro lado, la atención se concentra en el enfrentamiento entre Rayadas y América Femenil, donde ambos clubes definen lo necesario para salir campeones. En el futbol inglés, mientras tanto, el Manchester United enfrenta la necesidad de reforzar delantero, defensa central y lateral izquierdo en enero."
+        "Víctor Dávila, delantero del América, se perfila como posible salida del club; su futuro sigue siendo incierto mientras los rumores apuntan a equipos de la liga que buscan reforzar su ataque.",
+        "En el femenino, Rayadas enfrenta a América en una serie que, según expertos, dependerá de la solidez defensiva y la efectividad en los contraataques para alcanzar el título."
       ]
     },
     "resultados": [],
     "proximos": [],
     "apunteCronista": {
       "etiqueta": "Apunte del cronista",
-      "texto": "Los mercados de invierno suelen prometer soluciones rápidas, pero casi siempre terminan exhibiendo los errores de planeación del verano.",
+      "texto": "La próxima jornada de la Liga MX promete sorpresas, con varios equipos buscando consolidar posiciones antes del cierre de la temporada.",
       "autor": "Vrak"
     },
     "relacionado": {
-      "texto": "Regresa a la portada para el resto de la edición matutina.",
+      "texto": "Vínculo con la portada sobre influencias mediáticas en el deporte.",
       "seccion": "#portada"
     }
   },
@@ -215,56 +215,52 @@
     "serie": "Serie semanal · Límites del Conocimiento",
     "entrega": "Entrega 52",
     "titulo": "Lenguaje y pensamiento",
-    "subtitulo": "Cuánto moldea el idioma la percepción y por qué seguimos debatiendo cómo aprende lenguaje un cerebro humano.",
+    "subtitulo": "¿Cuánto moldea el idioma nuestra percepción?",
     "autor": "Zibix",
     "imagen": null,
     "parrafos": [
-      "Durante décadas, lingüistas y psicólogos han intentado determinar si el idioma que hablamos solo sirve para expresar pensamientos previos o si también moldea la manera en que percibimos el tiempo, el espacio y los colores. La evidencia sugiere una influencia sutil pero real sobre la atención.",
-      "Al mismo tiempo, el aprendizaje infantil del lenguaje sigue siendo un rompecabezas abierto. Resulta notable que un cerebro joven adquiera reglas gramaticales complejas y excepciones culturales a partir de exposiciones cotidianas fragmentadas, sin necesidad de manuales explícitos ni ejercicios formales constantes.",
-      "El debate entre capacidades innatas y aprendizaje estadístico basado en el entorno continúa activo porque ambas dimensiones parecen operar juntas. Ningún modelo aislado logra explicar por completo la creatividad lingüística ni la velocidad con la que un hablante comprende metáforas, ironías o silencios."
+      "Diversas investigaciones indican que las categorías gramaticales y los vocabularios específicos pueden dirigir la atención hacia ciertos aspectos de la realidad, creando patrones de percepción diferenciados entre hablantes de distintas lenguas.",
+      "Los neurocientíficos utilizan técnicas de resonancia magnética para observar cómo áreas como el lóbulo frontal responden a estímulos lingüísticos, revelando una interacción constante entre el lenguaje y los procesos de razonamiento.",
+      "Aún con estos hallazgos, la cuestión de si el idioma determina el pensamiento o simplemente lo facilita sigue sin resolverse, manteniendo vivo el debate entre lingüistas, psicólogos y filósofos."
     ],
-    "cita": "El idioma no es solo el envase de las ideas; a veces funciona como la lente con la que decidimos qué mirar primero.",
+    "cita": "El lenguaje es la herramienta que modela la arquitectura de nuestras ideas sin ser su único arquitecto.",
     "puntos": [
       {
-        "titulo": "Percepción dirigida",
-        "descripcion": "Las categorías disponibles en cada lengua pueden orientar qué detalles de una escena recordamos con mayor facilidad."
+        "titulo": "Hipótesis Sapir‑Whorf",
+        "descripcion": "Propone que la estructura del idioma condiciona la forma en que sus hablantes perciben y categorizan el mundo."
       },
       {
-        "titulo": "Adquisición temprana",
-        "descripcion": "Sigue en discusión qué parte de la gramática nace predispuesta en el cerebro y qué parte se construye por pura interacción."
-      },
-      {
-        "titulo": "Más allá de las reglas",
-        "descripcion": "El significado cotidiano depende tanto del diccionario como del contexto social, el tono y lo que se deja sin decir."
+        "titulo": "Evidencia neurocognitiva",
+        "descripcion": "Estudios de neuroimagen muestran activaciones distintas al procesar conceptos que varían entre lenguas."
       }
     ],
     "preguntasAbiertas": {
       "titulo": "Preguntas abiertas",
-      "texto": "¿Qué aspectos de nuestra realidad cambian de forma cuando pasamos de pensar en una lengua a otra? ¿Hasta qué punto un cerebro humano comprende el lenguaje de manera distinta a un sistema estadístico que procesa texto?"
+      "texto": "¿Podremos alguna vez separar la influencia del lenguaje de la plasticidad cerebral? ¿Cómo afectará la globalización lingüística a la diversidad cognitiva?"
     },
     "relacionado": {
-      "texto": "Explora las noticias de tecnología y ciencia del día.",
+      "texto": "Conexión con la nota ligera sobre cultura y comunicación.",
       "seccion": "#noticias"
     }
   },
   "notaLigera": {
     "categoria": "Columna cultural",
-    "titulo": "La paciencia de escuchar sin resumir",
+    "titulo": "Viajar sin filtros: la seducción del lo prohibido",
     "autor": "Kragor",
     "imagen": null,
     "parrafos": [
-      "Vivimos rodeados de versiones abreviadas: notas de audio aceleradas, resúmenes automáticos de reuniones y videos que condensan una novela en medio minuto. La prisa tiene ventajas evidentes, pero también acostumbra al oído a desconfiar de cualquier idea que necesite más de un minuto para desarrollarse.",
-      "Sin embargo, buena parte de la conversación cotidiana ocurre precisamente en los desvíos: la anécdota que no parecía venir al caso, la pausa para encontrar la palabra exacta o el matiz que cambia el sentido final. Ahorrar tiempo siempre es útil; recortar toda la espera suele empobrecer el relato."
+      "En la era de los feeds infinitos, la tentación de visitar lugares catalogados como 'peligrosos' se vuelve una forma de rebeldía digital, una búsqueda de autenticidad que a menudo ignora la complejidad local.",
+      "Sin embargo, la verdadera aventura reside en comprender el contexto, respetar a las comunidades y reconocer que la exposición mediática no siempre refleja la realidad cotidiana."
     ],
     "apunteEditorial": {
       "etiqueta": "Dato al margen",
-      "texto": "Poner un audio al doble de velocidad no duplica la comprensión; a veces solo duplica la prisa.",
+      "texto": "La curiosidad es valiosa, pero la información responsable es indispensable.",
       "autor": "Kragor"
     }
   },
   "trivia": {
-    "pregunta": "¿Qué rama de la lingüística estudia cómo el contexto influye en la interpretación del significado de las palabras?",
-    "respuesta": "La pragmática.",
-    "nota": "A diferencia de la sintaxis o la semántica estricta, la pragmática analiza el uso real del lenguaje en situaciones concretas."
+    "pregunta": "¿Qué idioma tiene la mayor cantidad de palabras registradas en un diccionario?",
+    "respuesta": "Inglés, gracias a su historia de préstamos y evoluciones.",
+    "nota": "El Oxford English Dictionary supera los 600 000 entradas, reflejando la flexibilidad del idioma."
   }
 }
