@@ -395,10 +395,12 @@ def llamar_ia(proveedor: dict, system_prompt: str, user_prompt: str, max_tokens:
         "Authorization": f"Bearer {proveedor['api_key']}",
         "Content-Type": "application/json",
     }
-    if "openrouter" in proveedor["url"].lower():
+    url_lower = proveedor["url"].lower()
+    if "openrouter" in url_lower:
         headers["HTTP-Referer"] = "[https://el-remate.local](https://el-remate.local)"
         headers["X-Title"] = "El remate"
 
+    es_groq = "api.groq.com" in url_lower
     payload_base = {
         "model": proveedor["model"],
         "messages": [
@@ -409,14 +411,36 @@ def llamar_ia(proveedor: dict, system_prompt: str, user_prompt: str, max_tokens:
         "max_tokens": max_tokens,
     }
 
-    for usar_json_mode in (True, False):
+    if es_groq:
+        intentos = [
+            (True, "low"),
+            (False, "low"),
+            (True, None),
+            (False, None),
+        ]
+    else:
+        intentos = [
+            (True, None),
+            (False, None),
+        ]
+
+    ultimo_error = "No se obtuvo respuesta utilizable del proveedor."
+    for usar_json_mode, esfuerzo in intentos:
         payload = dict(payload_base)
         if usar_json_mode:
             payload["response_format"] = {"type": "json_object"}
+        if esfuerzo is not None:
+            payload["reasoning_effort"] = esfuerzo
+
         r = requests.post(proveedor["url"], headers=headers, json=payload, timeout=120)
-        if r.status_code == 400 and usar_json_mode:
-            continue
-        r.raise_for_status()
+        if r.status_code >= 400:
+            detalle = r.text.strip().replace("\n", " ")[:400]
+            ultimo_error = f"HTTP {r.status_code}: {detalle}"
+            if r.status_code == 400:
+                print(f"[REINTENTO {proveedor['nombre']}] json_mode={usar_json_mode}, effort={esfuerzo} -> {ultimo_error}")
+                continue
+            raise RuntimeError(ultimo_error)
+
         data = r.json()
         choice = data["choices"][0]
         finish_reason = choice.get("finish_reason")
@@ -428,19 +452,20 @@ def llamar_ia(proveedor: dict, system_prompt: str, user_prompt: str, max_tokens:
                 if isinstance(det, dict) and det.get("reasoning_tokens") is not None
                 else ""
             )
+            extra_e = f", effort: {esfuerzo}" if esfuerzo is not None else ""
             print(
                 f"Tokens {proveedor['nombre']} -> "
                 f"entrada: {usage.get('prompt_tokens')}, "
-                f"salida: {usage.get('completion_tokens')}{extra_r}, "
+                f"salida: {usage.get('completion_tokens')}{extra_r}{extra_e}, "
                 f"total: {usage.get('total_tokens')}, "
                 f"fin: {finish_reason}"
             )
         if finish_reason == "length":
             print(f"[AVISO {proveedor['nombre']}] La respuesta alcanzó max_tokens y pudo quedar cortada.")
-        contenido = choice["message"]["content"]
+        contenido = choice["message"].get("content") or ""
         return extraer_json(contenido)
 
-    raise RuntimeError("No se obtuvo respuesta utilizable del proveedor.")
+    raise RuntimeError(ultimo_error)
 
 
 def construir_prompts(
