@@ -32,7 +32,7 @@ concurrency:
 jobs:
   publicar:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 70
     steps:
       - name: Descargar repositorio
         uses: actions/checkout@v4
@@ -59,7 +59,6 @@ jobs:
               *) echo "tipo=auto" >> "$GITHUB_OUTPUT" ;;
             esac
           fi
-
       - name: Generar edición
         env:
           TIPO_EDICION: ${{ github.event.inputs.tipo_edicion || 'auto' }}
@@ -69,10 +68,12 @@ jobs:
           AI_API_KEY_OPENROUTER: ${{ secrets.AI_API_KEY_OPENROUTER }}
           AI_BASE_URL_OPENROUTER: ${{ vars.AI_BASE_URL_OPENROUTER }}
           AI_MODEL_OPENROUTER: ${{ vars.AI_MODEL_OPENROUTER }}
-          AI_API_KEY_FALLBACK: ${{ secrets.AI_API_KEY_FALLBACK }}
-          AI_BASE_URL_FALLBACK: ${{ vars.AI_BASE_URL_FALLBACK }}
-          AI_MODEL_FALLBACK: ${{ vars.AI_MODEL_FALLBACK }}
+          AI_API_KEY_SAMBANOVA: ${{ secrets.AI_API_KEY_SAMBANOVA }}
+          AI_BASE_URL_SAMBANOVA: ${{ vars.AI_BASE_URL_SAMBANOVA }}
+          AI_MODEL_SAMBANOVA: ${{ vars.AI_MODEL_SAMBANOVA }}
         run: python generar_edicion.py
+
+
         
       - name: Guardar cambios en el repositorio
         run: |
