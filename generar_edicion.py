@@ -203,6 +203,16 @@ def obtener_clima(now_local: dt.datetime, tipo_edicion: str) -> dict:
     }
 
 
+def formatear_clima(clima: dict) -> str:
+    lineas = [f"Mínima: {clima['minima']} | Máxima: {clima['maxima']} | Resumen: {clima['resumen']}"]
+    for t in clima.get("tramos") or []:
+        lineas.append(
+            f"- {t['nombre']} ({t['horario']}): {t['temperatura']}, {t['condicion']}, "
+            f"lluvia {t['lluvia']}, viento {t['viento']}, humedad {t['humedad']}"
+        )
+    return "\n".join(lineas)
+
+
 def intercalar(grupos: list[list[dict]], limite: int) -> list[dict]:
     resultado = []
     max_len = max((len(g) for g in grupos), default=0)
@@ -277,7 +287,7 @@ def formatear_titulares(items: list[dict]) -> str:
     lineas = []
     for it in items:
         resumen = f" — {it['resumen']}" if it.get("resumen") else ""
-        lineas.append(f"- [{it['fuente']} | {it['categoria']}] {it['titulo']}{resumen}")
+        lineas.append(f"- {it['fuente']} ({it['categoria']}): {it['titulo']}{resumen}")
     return "\n".join(lineas)
 
 
@@ -395,7 +405,7 @@ def llamar_ia(proveedor: dict, system_prompt: str, user_prompt: str, max_tokens:
             {"role": "system", "content": system_prompt},
             {"role": "user", "content": user_prompt},
         ],
-        "temperature": 0.65,
+        "temperature": 0.6,
         "max_tokens": max_tokens,
     }
 
@@ -408,15 +418,26 @@ def llamar_ia(proveedor: dict, system_prompt: str, user_prompt: str, max_tokens:
             continue
         r.raise_for_status()
         data = r.json()
+        choice = data["choices"][0]
+        finish_reason = choice.get("finish_reason")
         usage = data.get("usage")
         if isinstance(usage, dict):
+            det = usage.get("completion_tokens_details") or {}
+            extra_r = (
+                f", razonamiento: {det.get('reasoning_tokens')}"
+                if isinstance(det, dict) and det.get("reasoning_tokens") is not None
+                else ""
+            )
             print(
                 f"Tokens {proveedor['nombre']} -> "
                 f"entrada: {usage.get('prompt_tokens')}, "
-                f"salida: {usage.get('completion_tokens')}, "
-                f"total: {usage.get('total_tokens')}"
+                f"salida: {usage.get('completion_tokens')}{extra_r}, "
+                f"total: {usage.get('total_tokens')}, "
+                f"fin: {finish_reason}"
             )
-        contenido = data["choices"][0]["message"]["content"]
+        if finish_reason == "length":
+            print(f"[AVISO {proveedor['nombre']}] La respuesta alcanzó max_tokens y pudo quedar cortada.")
+        contenido = choice["message"]["content"]
         return extraer_json(contenido)
 
     raise RuntimeError("No se obtuvo respuesta utilizable del proveedor.")
@@ -435,65 +456,42 @@ def construir_prompts(
     area_limites, enfoque_limites = tema_limites
 
     system_prompt = (
-        "Eres la mesa editorial de 'El remate', un periódico en línea en español con tono sobrio, "
-        "cercano, analítico y ocasionalmente de humor seco. "
-        "DEVUELVES ÚNICAMENTE un objeto JSON válido, sin texto fuera del JSON.\n"
-        "REGLAS ESTRICTAS:\n"
-        "1. PROHIBIDO usar formato de guion, diálogo o radio (nada de 'Nombre: texto' ni 'Conversación de apertura'). "
-        "Todo va redactado como artículos, crónicas, columnas y apuntes editoriales reales.\n"
-        "2. PROHIBIDO usar acotaciones escénicas entre corchetes como [pausa], [música] o [cortinilla].\n"
-        "3. PROHIBIDO mencionar ciencia ficción, aliens, espacio, laboratorios, experimentos o comentar que los nombres son inusuales.\n"
-        "4. Únicas firmas permitidas: Kragor (editorial/portada/sociedad/nota ligera), Plorba (clima), "
-        "Vrak (deportes; aficionado del América, Real Madrid y Brighton), Zibix (ciencia, tecnología y Límites del Conocimiento).\n"
-        "5. PROHIBIDO inventar marcadores, goles, horarios de partidos o hechos noticiosos que NO aparezcan explícitamente en los datos recibidos. "
-        "Si no hay marcador final exacto en los titulares, deja deportes.resultados como [] y deportes.proximos como [].\n"
-        "6. No inventes enlaces de archivo: para campos 'archivo' usa ÚNICAMENTE rutas exactas de ARCHIVOS_DISPONIBLES; "
-        "si no hay, usa 'seccion' con uno de: #portada, #clima, #noticias, #deportes, #limites, #nota-ligera, #trivia.\n"
-        "7. Mantén todos los campos 'imagen' en null.\n"
-        "8. EXTENSIÓN REAL: redacta con sustancia periodística, no resúmenes de una frase. Desarrolla contexto, implicaciones y cierre propio.\n"
-        "9. FUENTES Y CLIMA EXACTOS: en cada artículo, 'fuente' debe copiar EXACTAMENTE el nombre entre corchetes del titular usado "
-        "(prohibido cambiar de medio o mezclar dos fuentes). En clima.nota escribe exactamente 'Los Mochis' y no contradigas "
-        "los datos recibidos (si los tramos dicen 'Despejado' y '0 %', no inventes nubosidad ni lluvia).\n"
-        "10. SIN DATOS INVENTADOS EN COLUMNAS NI TRIVIA: en 'notaLigera' escribe una reflexión cultural o estampa cotidiana conectada "
-        "con la temporada o los temas del día, sin inventar noticias con familias, edades o estadísticas sin fuente. "
-        "En 'limitesConocimiento.cita' no pongas años ni títulos bibliográficos si no estás totalmente seguro; prefiere una idea conceptual clara. "
-        "En 'trivia' usa únicamente hechos comprobables y evita mitos populares falsos.\n"
-        "11. FILTRO EDITORIAL: en 'noticias.articulos' evita publirreportajes, ofertas, guías de compra o FAQ de productos/marcas. "
-        "En 'deportes' no trates rumores como salidas confirmadas ni repitas un mismo partido con nombres distintos "
-        "(por ejemplo, Rayadas y Monterrey Femenil son el mismo equipo).\n"
-        "12. JSON LIMPIO: cierra cada lista antes de abrir la siguiente clave; nunca metas 'apunteEditorial' dentro de 'parrafos'."
+        "Eres la mesa editorial de 'El remate', periódico digital en español (tono sobrio, cercano y de humor seco ocasional). "
+        "DEVUELVES SOLO un objeto JSON válido, sin texto adicional.\n"
+        "REGLAS:\n"
+        "1. Redacta como artículos, crónicas y columnas reales; prohibido diálogo/guion ('Nombre: texto') y acotaciones ([pausa], [música]).\n"
+        "2. Prohibido mencionar ciencia ficción, aliens, espacio, laboratorios o que los nombres son inusuales.\n"
+        "3. Firmas únicas: Kragor (portada, sociedad, nota ligera), Plorba (clima), Vrak (deportes; América, Real Madrid y Brighton), Zibix (ciencia, tecnología, Límites).\n"
+        "4. RIGOR FACTUAL: usa solo hechos del titular/resumen; prohibido inventar marcadores, horarios, comunicados, disculpas, sanciones o cifras económicas. "
+        "Si el titular es breve, analiza el contexto general sin fabricar detalles. Deja deportes.resultados y deportes.proximos en [] si no hay marcador/hora exacta.\n"
+        "5. En 'fuente' escribe SOLO el nombre exacto del medio (sin corchetes ni categoría). En clima.nota escribe 'Los Mochis' y no contradigas los tramos.\n"
+        "6. En 'notaLigera' haz una reflexión cultural cotidiana sin inventar noticias con familias/edades/estadísticas. "
+        "En 'limitesConocimiento.cita' usa una idea conceptual sin años ni títulos dudosos. En 'trivia' usa hechos comprobables (evita mitos).\n"
+        "7. Evita publirreportajes, ofertas o guías de compra. En 'deportes' no des por hechos los rumores ni dupliques un partido (Rayadas = Monterrey Femenil).\n"
+        "8. Para 'archivo' usa solo rutas exactas de ARCHIVOS_DISPONIBLES; si no, 'seccion' en {#portada,#clima,#noticias,#deportes,#limites,#nota-ligera,#trivia}. "
+        "Deja todo 'imagen' en null y cierra cada lista antes de abrir la siguiente clave."
     )
 
     if tipo_edicion == "dominical":
         instruccion_tipo = (
-            "EDICIÓN DOMINICAL (extensa en ensayo, sobria en diaria):\n"
-            "- apertura.parrafos: 3 párrafos (45–70 palabras c/u) con los temas reales del día.\n"
-            "- noticias.articulos: 2 artículos bien desarrollados (2 subsecciones por artículo, 2 párrafos de 45–65 palabras por subsección).\n"
-            "- deportes.cronica.parrafos: 3 párrafos (45–70 palabras c/u) basados solo en titulares reales.\n"
-            "- limitesConocimiento: 5 a 6 párrafos profundos (55–75 palabras c/u), 3 puntos en 'puntos' (2 oraciones c/u) y 2 preguntas abiertas concretas.\n"
-            "- notaLigera.parrafos: 3 párrafos (45–65 palabras c/u)."
-        )
-    elif tipo_edicion == "vespertina":
-        instruccion_tipo = (
-            "EDICIÓN VESPERTINA (cierre del día completo y desarrollado):\n"
-            "- apertura.parrafos: 3 párrafos (45–70 palabras c/u) nombrando temas reales de los titulares del día.\n"
-            "- noticias.articulos: exactamente 4 artículos variando medios y categorías (Tecnología, Ciencia, Sociedad si hay titulares). "
-            "Cada artículo lleva 'resumen' de 2 oraciones, 2 subsecciones distintas con 2 párrafos de 45–65 palabras cada una, 'remate' y 'apunteEditorial' de 2 oraciones.\n"
-            "- deportes.cronica.parrafos: 3 párrafos (45–70 palabras c/u) priorizando Liga MX y clubes seguidos si aparecen en los titulares.\n"
-            "- limitesConocimiento: 3 a 4 párrafos (50–70 palabras c/u), 3 puntos en 'puntos' (2 oraciones c/u) y 2 preguntas abiertas concretas.\n"
-            "- notaLigera.parrafos: 3 párrafos (45–65 palabras c/u).\n"
-            "- clima.nota: enfócate en esta noche y mañana en Los Mochis."
+            "EDICIÓN DOMINICAL:\n"
+            "- apertura: 3 párrafos (35–50 palabras c/u).\n"
+            "- noticias.articulos: 2 notas (2 subsecciones, 1 párrafo de 45–60 palabras por subsección).\n"
+            "- deportes.cronica: 2–3 párrafos (35–55 palabras c/u).\n"
+            "- limitesConocimiento: 4 párrafos profundos (45–60 palabras c/u), 3 puntos (1–2 oraciones c/u) y 2 preguntas abiertas.\n"
+            "- notaLigera: 2–3 párrafos (35–50 palabras c/u)."
         )
     else:
+        foco_clima = "esta noche y mañana" if tipo_edicion == "vespertina" else "las próximas horas de hoy"
         instruccion_tipo = (
-            "EDICIÓN MATUTINA (apertura del día completa y desarrollada):\n"
-            "- apertura.parrafos: 3 párrafos (45–70 palabras c/u) nombrando temas reales de los titulares del día.\n"
-            "- noticias.articulos: exactamente 4 artículos variando medios y categorías (Tecnología, Ciencia, Sociedad si hay titulares). "
-            "Cada artículo lleva 'resumen' de 2 oraciones, 2 subsecciones distintas con 2 párrafos de 45–65 palabras cada una, 'remate' y 'apunteEditorial' de 2 oraciones.\n"
-            "- deportes.cronica.parrafos: 3 párrafos (45–70 palabras c/u) priorizando Liga MX y clubes seguidos si aparecen en los titulares.\n"
-            "- limitesConocimiento: 3 a 4 párrafos (50–70 palabras c/u), 3 puntos en 'puntos' (2 oraciones c/u) y 2 preguntas abiertas concretas.\n"
-            "- notaLigera.parrafos: 3 párrafos (45–65 palabras c/u).\n"
-            "- clima.nota: enfócate en las próximas horas de hoy en Los Mochis."
+            f"EDICIÓN {tipo_edicion.upper()}:\n"
+            "- apertura: 3 párrafos (35–50 palabras c/u) con temas reales del día.\n"
+            "- noticias.articulos: exactamente 3 notas variando medios/categorías. Cada una: resumen (1–2 oraciones), "
+            "2 subsecciones con 1 párrafo sólido (45–60 palabras c/u), remate (1 oración) y opinión (1–2 oraciones).\n"
+            "- deportes.cronica: 2–3 párrafos (35–55 palabras c/u) priorizando Liga MX y clubes seguidos.\n"
+            "- limitesConocimiento: 3 párrafos (40–55 palabras c/u), 2–3 puntos (1–2 oraciones c/u) y 2 preguntas abiertas.\n"
+            "- notaLigera: 2–3 párrafos (35–50 palabras c/u).\n"
+            f"- clima.nota: 50–70 palabras enfocado en {foco_clima} en Los Mochis."
         )
 
     esquema = {
@@ -505,82 +503,68 @@ def construir_prompts(
             "relacionado": {"etiqueta": "En este número", "texto": "str", "seccion": "#noticias"},
         },
         "enSeguimiento": [
-            {"nota": "Serie semanal:", "titulo": "str", "seccion": "#limites"},
-            {"nota": "str", "titulo": "str", "seccion": "#noticias"},
+            {"nota": "Serie semanal:", "titulo": "título corto (máx. 8 palabras)", "seccion": "#limites"},
+            {"nota": "str", "titulo": "título corto", "seccion": "#noticias"},
         ],
-        "clima": {
-            "nota": "1 párrafo práctico de 60–85 palabras para Los Mochis fiel a los tramos",
-        },
+        "clima": {"nota": "str"},
         "noticias": {
             "titulo": "Noticias y artículos",
-            "introduccion": "1 oración concreta sobre los temas incluidos",
+            "introduccion": "1 oración",
             "articulos": [
                 {
                     "destacado": True,
                     "categoria": "Tecnología|Ciencia|Sociedad",
                     "autor": "Zibix|Kragor",
                     "titulo": "str",
-                    "resumen": "2 oraciones",
+                    "resumen": "str",
                     "secciones": [
-                        {"subtitulo": "str", "parrafos": ["str", "str"]},
-                        {"subtitulo": "str", "parrafos": ["str", "str"]},
+                        {"subtitulo": "str", "parrafos": ["str"]},
+                        {"subtitulo": "str", "parrafos": ["str"]},
                     ],
                     "remate": "str",
-                    "apunteEditorial": {"etiqueta": "Opinión", "texto": "2 oraciones", "autor": "Zibix|Kragor"},
-                    "fuente": "nombre exacto entre corchetes",
+                    "apunteEditorial": {"etiqueta": "Opinión", "texto": "str", "autor": "Zibix|Kragor"},
+                    "fuente": "nombre exacto del medio",
                     "relacionado": {"texto": "str", "seccion": "#portada"},
                     "imagen": None,
                 }
             ],
         },
         "deportes": {
-            "cronica": {"titulo": "str", "parrafos": ["str", "str", "str"]},
+            "cronica": {"titulo": "str", "parrafos": ["str", "str"]},
             "resultados": [],
             "proximos": [],
-            "apunteCronista": {"etiqueta": "Apunte del cronista", "texto": "2 oraciones", "autor": "Vrak"},
+            "apunteCronista": {"etiqueta": "Apunte del cronista", "texto": "str", "autor": "Vrak"},
             "relacionado": {"texto": "str", "seccion": "#portada"},
         },
         "limitesConocimiento": {
             "titulo": "str",
             "subtitulo": "str",
-            "parrafos": ["str", "str", "str", "str"],
-            "cita": "frase o concepto veraz sin inventar años ni fuentes",
-            "puntos": [
-                {"titulo": "str", "descripcion": "2 oraciones"},
-                {"titulo": "str", "descripcion": "2 oraciones"},
-                {"titulo": "str", "descripcion": "2 oraciones"},
-            ],
-            "preguntasAbiertas": {"titulo": "Preguntas abiertas", "texto": "2 preguntas concretas"},
+            "parrafos": ["str", "str", "str"],
+            "cita": "str",
+            "puntos": [{"titulo": "str", "descripcion": "str"}],
+            "preguntasAbiertas": {"titulo": "Preguntas abiertas", "texto": "str"},
             "relacionado": {"texto": "str", "seccion": "#noticias"},
         },
         "notaLigera": {
             "categoria": "Columna cultural",
             "titulo": "str",
-            "parrafos": ["str", "str", "str"],
-            "apunteEditorial": {"etiqueta": "Dato al margen", "texto": "1–2 oraciones", "autor": "Kragor"},
+            "parrafos": ["str", "str"],
+            "apunteEditorial": {"etiqueta": "Dato al margen", "texto": "str", "autor": "Kragor"},
         },
-        "trivia": {
-            "pregunta": "str",
-            "respuesta": "str",
-            "nota": "1–2 oraciones comprobables",
-        },
+        "trivia": {"pregunta": "str", "respuesta": "str", "nota": "str"},
     }
 
     archivos_txt = json.dumps(referenciables, ensure_ascii=False) if referenciables else "[]"
 
     user_prompt = (
-        f"FECHA: {fecha_larga}\n"
-        f"EDICIÓN: {tipo_edicion.capitalize()} ({numero_edicion})\n\n"
+        f"FECHA: {fecha_larga} | {tipo_edicion.capitalize()} ({numero_edicion})\n"
         f"{instruccion_tipo}\n\n"
-        f"TEMA SEMANAL DE LÍMITES (Semana {iso_week}): {area_limites} — {enfoque_limites}\n\n"
-        f"CLIMA REAL OPEN-METEO (NO alterar números ni condiciones):\n{json.dumps(clima['tramos'], ensure_ascii=False)}\n"
-        f"Mínima: {clima['minima']} | Máxima: {clima['maxima']} | Resumen oficial: {clima['resumen']}\n\n"
-        f"ARCHIVOS_DISPONIBLES (únicos válidos para 'archivo'): {archivos_txt}\n\n"
-        f"TITULARES RSS GENERALES [Fuente | categoría] (copia el nombre exacto de Fuente):\n"
-        f"{formatear_titulares(noticias_raw['general'])}\n\n"
-        f"TITULARES RSS DEPORTES [Fuente | categoría]:\n"
-        f"{formatear_titulares(noticias_raw['deportes'])}\n\n"
-        f"Devuelve un JSON con exactamente esta estructura (si hay marcador final exacto en titulares deportivos, puedes llenar resultados/proximos; si no, déjalos en []):\n"
+        f"TEMA LÍMITES (Semana {iso_week}): {area_limites} — {enfoque_limites}\n\n"
+        f"CLIMA OPEN-METEO:\n{formatear_clima(clima)}\n\n"
+        f"ARCHIVOS_DISPONIBLES: {archivos_txt}\n\n"
+        f"RSS GENERALES (Formato -> Fuente (categoría): Titular — Resumen):\n{formatear_titulares(noticias_raw['general'])}\n\n"
+        f"RSS DEPORTES:\n{formatear_titulares(noticias_raw['deportes'])}\n\n"
+        f"Completa todas las secciones del JSON (incluyendo puntos, preguntasAbiertas, notaLigera y trivia):\n"
         f"{json.dumps(esquema, ensure_ascii=False)}"
     )
     return system_prompt, user_prompt
@@ -614,7 +598,7 @@ def construir_edicion_sin_ia(
 ) -> dict:
     area, enfoque = tema_limites
     articulos = []
-    for i, item in enumerate(noticias_raw["general"][:4]):
+    for i, item in enumerate(noticias_raw["general"][:3]):
         articulos.append({
             "destacado": i == 0,
             "categoria": item["categoria"].capitalize(),
@@ -756,7 +740,7 @@ def ensamblar_edicion(
                 if isinstance(s, dict)
             ],
             "remate": str(a.get("remate") or ""),
-            "fuente": str(a.get("fuente") or "Redacción").split("|")[0].strip(),
+            "fuente": str(a.get("fuente") or "Redacción").split("|")[0].strip(" []"),
             "imagen": None,
         }
         if art["destacado"]:
@@ -934,10 +918,7 @@ def main() -> None:
     for p in proveedores:
         try:
             es_gemini = "generativelanguage.googleapis.com" in p["url"].lower()
-            if es_gemini:
-                max_tokens_p = 12000
-            else:
-                max_tokens_p = 4600 if tipo_edicion == "dominical" else 4400
+            max_tokens_p = 12000 if es_gemini else 5000
             print(f"Intentando proveedor {p['nombre']} ({p['model']}, max_tokens={max_tokens_p})...")
             raw_edicion = llamar_ia(p, system_prompt, user_prompt, max_tokens_p)
             print(f"Éxito con {p['nombre']}.")
