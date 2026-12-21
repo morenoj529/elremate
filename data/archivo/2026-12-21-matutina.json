@@ -1,0 +1,266 @@
+{
+  "id": "2026-12-21-matutina",
+  "numeroEdicion": "Ed. 001",
+  "tipoEdicion": "Matutina",
+  "fecha": "Lunes, 21 de diciembre de 2026",
+  "apertura": {
+    "numeroEdicion": "Ed. 001",
+    "titulo": "Lenguaje y pensamiento: la frontera entre palabra y mente",
+    "bajada": "Exploramos cómo el idioma moldea la percepción y por qué la neurociencia sigue sin cerrar el debate sobre el aprendizaje del lenguaje.",
+    "autor": "Kragor",
+    "imagen": null,
+    "parrafos": [
+      "El lenguaje no es solo un vehículo de comunicación; es una herramienta que configura la manera en que interpretamos el mundo que nos rodea, según estudios recientes de psicología cognitiva.",
+      "Desde la hipótesis de Sapir‑Whorf hasta los últimos escáneres cerebrales, la evidencia sugiere que las estructuras gramaticales pueden influir en la atención, la memoria y la toma de decisiones.",
+      "Sin embargo, la complejidad del cerebro humano y la diversidad lingüística global hacen que la cuestión siga abierta, invitando a más investigaciones interdisciplinarias."
+    ],
+    "apunteEditorial": {
+      "etiqueta": "Apunte editorial",
+      "texto": "Esta semana, la sección de límites profundiza en la relación entre lengua y cognición, un tema que sigue alimentando debates académicos y cotidianos.",
+      "autor": "Kragor"
+    },
+    "relacionado": {
+      "etiqueta": "En este número",
+      "texto": "Descubre la crónica deportiva y la nota ligera que completan la edición.",
+      "seccion": "#noticias"
+    }
+  },
+  "enSeguimiento": [
+    {
+      "nota": "Serie semanal:",
+      "titulo": "Límites del lenguaje",
+      "seccion": "#limites"
+    },
+    {
+      "nota": "En la portada",
+      "titulo": "Influencers y destinos inesperados",
+      "seccion": "#noticias"
+    }
+  ],
+  "clima": {
+    "ciudad": "Los Mochis, Sinaloa",
+    "autor": "Plorba",
+    "resumen": "Parcialmente nublado, mínima de 14 °C y máxima de 30 °C.",
+    "minima": "14 °C",
+    "maxima": "30 °C",
+    "tramos": [
+      {
+        "nombre": "Mañana",
+        "horario": "07:00 – 11:00",
+        "temperatura": "19 °C",
+        "condicion": "Despejado",
+        "lluvia": "0 %",
+        "viento": "4 km/h",
+        "humedad": "78 %"
+      },
+      {
+        "nombre": "Mediodía",
+        "horario": "11:00 – 15:00",
+        "temperatura": "28 °C",
+        "condicion": "Despejado",
+        "lluvia": "0 %",
+        "viento": "5 km/h",
+        "humedad": "38 %"
+      },
+      {
+        "nombre": "Tarde",
+        "horario": "15:00 – 19:00",
+        "temperatura": "27 °C",
+        "condicion": "Despejado",
+        "lluvia": "1 %",
+        "viento": "12 km/h",
+        "humedad": "44 %"
+      },
+      {
+        "nombre": "Noche",
+        "horario": "19:00 – 23:00",
+        "temperatura": "20 °C",
+        "condicion": "Despejado",
+        "lluvia": "1 %",
+        "viento": "6 km/h",
+        "humedad": "78 %"
+      }
+    ],
+    "nota": "En Los Mochis la mañana se presenta despejada con 19 °C y humedad del 78 %. Al mediodía la temperatura sube a 28 °C bajo cielo claro, mientras que la tarde mantiene 27 °C y apenas un 1 % de probabilidad de lluvia. La noche volverá a ser despejada, 20 °C y humedad del 78 %, con vientos suaves que no alterarán la comodidad térmica."
+  },
+  "noticias": {
+    "titulo": "Noticias y artículos",
+    "introduccion": "Tres enfoques que marcan la agenda tecnológica, científica y social de la semana.",
+    "articulos": [
+      {
+        "destacado": true,
+        "categoria": "Tecnología",
+        "autor": "Zibix",
+        "titulo": "IA y la nueva ola de huelgas en California",
+        "resumen": "Miles de enfermeros protestan contra la integración sin límites de la inteligencia artificial en la asistencia sanitaria.",
+        "secciones": [
+          {
+            "subtitulo": "Contexto de la huelga",
+            "parrafos": [
+              "El movimiento, iniciado por 25 000 profesionales de enfermería, responde al temor de que la IA asuma decisiones clínicas críticas sin supervisión humana, lo que podría comprometer la seguridad del paciente."
+            ]
+          },
+          {
+            "subtitulo": "Implicaciones para la industria",
+            "parrafos": [
+              "Los hospitales californianos enfrentan presión para establecer protocolos claros que delimiten la autonomía de los sistemas de IA, mientras los sindicatos demandan legislación que garantice la primacía del juicio humano."
+            ]
+          }
+        ],
+        "remate": "El debate sobre los límites de la tecnología en la salud apenas comienza, y la respuesta de los trabajadores será decisiva.",
+        "fuente": "El País - Tecnología",
+        "imagen": null,
+        "numeroEdicion": "Ed. 001",
+        "apunteEditorial": {
+          "etiqueta": "Opinión",
+          "texto": "La innovación sin regulación puede erosionar la confianza pública; es momento de equilibrar progreso y responsabilidad.",
+          "autor": "Zibix"
+        },
+        "relacionado": {
+          "texto": "Vínculo con la reflexión de límites cognitivos.",
+          "seccion": "#portada"
+        }
+      },
+      {
+        "destacado": false,
+        "categoria": "Sociedad",
+        "autor": "Kragor",
+        "titulo": "Influencers y el boom de viajes a Burkina Faso",
+        "resumen": "A pesar de los riesgos, creadores de contenido impulsan el turismo hacia uno de los destinos más inseguros del continente africano.",
+        "secciones": [
+          {
+            "subtitulo": "Motivaciones detrás del fenómeno",
+            "parrafos": [
+              "Los influencers destacan la autenticidad y la aventura, presentando al país como un escenario exótico que contrasta con los destinos tradicionales, aunque omiten advertencias de seguridad y limitaciones de infraestructura."
+            ]
+          },
+          {
+            "subtitulo": "Repercusiones locales",
+            "parrafos": [
+              "El aumento de visitantes ha generado tanto oportunidades económicas como tensiones sociales, pues comunidades vulnerables se ven expuestas a un turismo poco regulado que puede exacerbar problemas de seguridad."
+            ]
+          }
+        ],
+        "remate": "El atractivo de lo desconocido sigue alimentando narrativas que deben equilibrarse con información veraz y responsabilidad social.",
+        "fuente": "BBC Mundo",
+        "imagen": null,
+        "apunteEditorial": {
+          "etiqueta": "Opinión",
+          "texto": "Promover destinos sin contextualizar sus riesgos es una forma de privilegio que necesita una mirada crítica.",
+          "autor": "Kragor"
+        },
+        "relacionado": {
+          "texto": "Conexión con la nota ligera sobre cultura de viaje.",
+          "seccion": "#portada"
+        }
+      },
+      {
+        "destacado": false,
+        "categoria": "Ciencia",
+        "autor": "Zibix",
+        "titulo": "Prevención cardiovascular temprana en la UE",
+        "resumen": "La Unión Europea propone chequeos a partir de los 18 años y pruebas continuas desde los 35 para detectar la aterosclerosis.",
+        "secciones": [
+          {
+            "subtitulo": "Propuesta regulatoria",
+            "parrafos": [
+              "El nuevo marco sugiere integrar evaluaciones de lípidos y pruebas de imagen en la atención primaria, con el objetivo de identificar lesiones arteriales antes de que se manifiesten síntomas clínicos."
+            ]
+          },
+          {
+            "subtitulo": "Impacto esperado",
+            "parrafos": [
+              "Expertos anticipan una reducción significativa de eventos cardíacos a largo plazo, aunque advierten sobre la necesidad de recursos y educación para evitar sobrediagnóstico."
+            ]
+          }
+        ],
+        "remate": "La detección precoz podría cambiar la epidemiología cardiovascular en Europa, siempre que se acompañe de políticas de salud pública efectivas.",
+        "fuente": "El País - Ciencia",
+        "imagen": null,
+        "apunteEditorial": {
+          "etiqueta": "Opinión",
+          "texto": "Invertir en prevención es más rentable que tratar complicaciones avanzadas; la propuesta merece seguimiento.",
+          "autor": "Zibix"
+        },
+        "relacionado": {
+          "texto": "Relación con la sección de límites cognitivos y salud mental.",
+          "seccion": "#portada"
+        }
+      }
+    ]
+  },
+  "deportes": {
+    "titulo": "Deportes",
+    "autor": "Vrak",
+    "cronica": {
+      "titulo": "Liga MX: la carrera de Víctor Dávila y la lucha de Rayadas Femenil",
+      "parrafos": [
+        "Víctor Dávila, delantero del América, se perfila como posible salida del club; su futuro sigue siendo incierto mientras los rumores apuntan a equipos de la liga que buscan reforzar su ataque.",
+        "En el femenino, Rayadas enfrenta a América en una serie que, según expertos, dependerá de la solidez defensiva y la efectividad en los contraataques para alcanzar el título."
+      ]
+    },
+    "resultados": [],
+    "proximos": [],
+    "apunteCronista": {
+      "etiqueta": "Apunte del cronista",
+      "texto": "La próxima jornada de la Liga MX promete sorpresas, con varios equipos buscando consolidar posiciones antes del cierre de la temporada.",
+      "autor": "Vrak"
+    },
+    "relacionado": {
+      "texto": "Vínculo con la portada sobre influencias mediáticas en el deporte.",
+      "seccion": "#portada"
+    }
+  },
+  "limitesConocimiento": {
+    "serie": "Serie semanal · Límites del Conocimiento",
+    "entrega": "Entrega 52",
+    "titulo": "Lenguaje y pensamiento",
+    "subtitulo": "¿Cuánto moldea el idioma nuestra percepción?",
+    "autor": "Zibix",
+    "imagen": null,
+    "parrafos": [
+      "Diversas investigaciones indican que las categorías gramaticales y los vocabularios específicos pueden dirigir la atención hacia ciertos aspectos de la realidad, creando patrones de percepción diferenciados entre hablantes de distintas lenguas.",
+      "Los neurocientíficos utilizan técnicas de resonancia magnética para observar cómo áreas como el lóbulo frontal responden a estímulos lingüísticos, revelando una interacción constante entre el lenguaje y los procesos de razonamiento.",
+      "Aún con estos hallazgos, la cuestión de si el idioma determina el pensamiento o simplemente lo facilita sigue sin resolverse, manteniendo vivo el debate entre lingüistas, psicólogos y filósofos."
+    ],
+    "cita": "El lenguaje es la herramienta que modela la arquitectura de nuestras ideas sin ser su único arquitecto.",
+    "puntos": [
+      {
+        "titulo": "Hipótesis Sapir‑Whorf",
+        "descripcion": "Propone que la estructura del idioma condiciona la forma en que sus hablantes perciben y categorizan el mundo."
+      },
+      {
+        "titulo": "Evidencia neurocognitiva",
+        "descripcion": "Estudios de neuroimagen muestran activaciones distintas al procesar conceptos que varían entre lenguas."
+      }
+    ],
+    "preguntasAbiertas": {
+      "titulo": "Preguntas abiertas",
+      "texto": "¿Podremos alguna vez separar la influencia del lenguaje de la plasticidad cerebral? ¿Cómo afectará la globalización lingüística a la diversidad cognitiva?"
+    },
+    "relacionado": {
+      "texto": "Conexión con la nota ligera sobre cultura y comunicación.",
+      "seccion": "#noticias"
+    }
+  },
+  "notaLigera": {
+    "categoria": "Columna cultural",
+    "titulo": "Viajar sin filtros: la seducción del lo prohibido",
+    "autor": "Kragor",
+    "imagen": null,
+    "parrafos": [
+      "En la era de los feeds infinitos, la tentación de visitar lugares catalogados como 'peligrosos' se vuelve una forma de rebeldía digital, una búsqueda de autenticidad que a menudo ignora la complejidad local.",
+      "Sin embargo, la verdadera aventura reside en comprender el contexto, respetar a las comunidades y reconocer que la exposición mediática no siempre refleja la realidad cotidiana."
+    ],
+    "apunteEditorial": {
+      "etiqueta": "Dato al margen",
+      "texto": "La curiosidad es valiosa, pero la información responsable es indispensable.",
+      "autor": "Kragor"
+    }
+  },
+  "trivia": {
+    "pregunta": "¿Qué idioma tiene la mayor cantidad de palabras registradas en un diccionario?",
+    "respuesta": "Inglés, gracias a su historia de préstamos y evoluciones.",
+    "nota": "El Oxford English Dictionary supera los 600 000 entradas, reflejando la flexibilidad del idioma."
+  }
+}

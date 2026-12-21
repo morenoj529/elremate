@@ -1,156 +1,138 @@
 {
-  "id": "2026-12-21-matutina",
-  "numeroEdicion": "Ed. 001",
-  "tipoEdicion": "Matutina",
+  "id": "2026-12-21-vespertina",
+  "numeroEdicion": "Ed. 002",
+  "tipoEdicion": "Vespertina",
   "fecha": "Lunes, 21 de diciembre de 2026",
   "apertura": {
-    "numeroEdicion": "Ed. 001",
-    "titulo": "Lenguaje y pensamiento: la frontera entre palabra y mente",
-    "bajada": "Exploramos cómo el idioma moldea la percepción y por qué la neurociencia sigue sin cerrar el debate sobre el aprendizaje del lenguaje.",
+    "numeroEdicion": "Ed. 002",
+    "titulo": "Entre la promesa algorítmica y el límite humano",
+    "bajada": "La edición vespertina recorre una jornada marcada por la fricción entre la velocidad tecnológica y la prudencia profesional. Del quirófano y los mercados al fútbol femenino, la pregunta de fondo es quién responde cuando el margen de error se estrecha.",
     "autor": "Kragor",
     "imagen": null,
     "parrafos": [
-      "El lenguaje no es solo un vehículo de comunicación; es una herramienta que configura la manera en que interpretamos el mundo que nos rodea, según estudios recientes de psicología cognitiva.",
-      "Desde la hipótesis de Sapir‑Whorf hasta los últimos escáneres cerebrales, la evidencia sugiere que las estructuras gramaticales pueden influir en la atención, la memoria y la toma de decisiones.",
-      "Sin embargo, la complejidad del cerebro humano y la diversidad lingüística global hacen que la cuestión siga abierta, invitando a más investigaciones interdisciplinarias."
+      "Las noticias de este lunes dibujan un mapa donde la automatización ya no es una hipótesis de escritorio, sino una disputa laboral y científica en curso. En California, miles de profesionales de la enfermería han iniciado una huelga para exigir límites claros ante la implementación de inteligencia artificial en la atención sanitaria. El reclamo no nace de un rechazo ciego al progreso, sino de una preocupación concreta: cuando una herramienta falla frente a un paciente, la responsabilidad legal y ética suele recaer sobre el trabajador humano. Al mismo tiempo, la comunidad científica observa con asombro los anuncios sobre resolución automatizada de problemas matemáticos complejos.",
+      "Mientras tanto, la medicina preventiva europea propone adelantarse al reloj biológico con chequeos cardiovasculares desde los dieciocho años y controles más continuos a partir de los treinta y cinco. La evidencia reciente sugiere que procesos como la aterosclerosis comienzan mucho antes de que aparezcan síntomas visibles, lo que obliga a repensar la relación cotidiana con la salud pública. Frente a estos debates de largo aliento, el fenómeno de los creadores de contenido que promueven destinos de alto riesgo como Burkina Faso recuerda cómo las redes sociales pueden simplificar realidades complejas hasta volverlas escenarios de consumo rápido y descontextualizado.",
+      "En el ámbito deportivo, la atención en México se concentra en la final de la Liga MX Femenil entre América y Rayadas de Monterrey, un duelo que vuelve a poner frente a frente a dos proyectos consolidados del balompié nacional. En paralelo, el mercado de fichajes y las posibles salidas en el América mantienen viva la conversación de vestidor. En Europa, la resolución de la apelación sobre las finanzas del Manchester City y las urgencias deportivas de clubes tradicionales como el Manchester United confirman que el fútbol moderno se juega tanto en los despachos y tribunales como sobre el césped.",
+      "Esta edición vespertina busca ordenar esos hilos sueltos sin caer en el alarmismo ni en la fascinación acrítica. Desde los límites del lenguaje para moldear el pensamiento hasta una reflexión cotidiana sobre cómo percibimos el tamaño de las cosas que compramos, el objetivo sigue siendo ofrecer contexto verificable y pausa analítica. En un día nublado con aire fresco en el horizonte de Los Mochis, vale la pena detenerse a leer con calma qué partes de nuestro entorno están cambiando de raíz y cuáles responden, apenas, al ruido pasajero de la temporada."
     ],
     "apunteEditorial": {
       "etiqueta": "Apunte editorial",
-      "texto": "Esta semana, la sección de límites profundiza en la relación entre lengua y cognición, un tema que sigue alimentando debates académicos y cotidianos.",
+      "texto": "La rapidez con la que se anuncian avances tecnológicos rara vez coincide con el tiempo que necesita la sociedad para asumir sus consecuencias. Por eso las huelgas, los estudios clínicos y las apelaciones deportivas tienen algo en común: todos exigen reglas claras antes de seguir adelante.",
       "autor": "Kragor"
     },
     "relacionado": {
       "etiqueta": "En este número",
-      "texto": "Descubre la crónica deportiva y la nota ligera que completan la edición.",
+      "texto": "Cuatro reportajes de fondo sobre salud, IA y sociedad",
       "seccion": "#noticias"
     }
   },
   "enSeguimiento": [
     {
       "nota": "Serie semanal:",
-      "titulo": "Límites del lenguaje",
+      "titulo": "Lenguaje y pensamiento en debate",
       "seccion": "#limites"
     },
     {
-      "nota": "En la portada",
-      "titulo": "Influencers y destinos inesperados",
+      "nota": "Tecnología:",
+      "titulo": "Huelga sanitaria por uso de IA",
       "seccion": "#noticias"
+    },
+    {
+      "nota": "Liga MX:",
+      "titulo": "Final entre América y Rayadas",
+      "seccion": "#deportes"
     }
   ],
   "clima": {
     "ciudad": "Los Mochis, Sinaloa",
     "autor": "Plorba",
-    "resumen": "Parcialmente nublado, mínima de 14 °C y máxima de 30 °C.",
+    "resumen": "Nublado, mínima de 14 °C y máxima de 23 °C (referencia para mañana).",
     "minima": "14 °C",
-    "maxima": "30 °C",
+    "maxima": "23 °C",
     "tramos": [
-      {
-        "nombre": "Mañana",
-        "horario": "07:00 – 11:00",
-        "temperatura": "19 °C",
-        "condicion": "Despejado",
-        "lluvia": "0 %",
-        "viento": "4 km/h",
-        "humedad": "78 %"
-      },
-      {
-        "nombre": "Mediodía",
-        "horario": "11:00 – 15:00",
-        "temperatura": "28 °C",
-        "condicion": "Despejado",
-        "lluvia": "0 %",
-        "viento": "5 km/h",
-        "humedad": "38 %"
-      },
-      {
-        "nombre": "Tarde",
-        "horario": "15:00 – 19:00",
-        "temperatura": "27 °C",
-        "condicion": "Despejado",
-        "lluvia": "1 %",
-        "viento": "12 km/h",
-        "humedad": "44 %"
-      },
       {
         "nombre": "Noche",
         "horario": "19:00 – 23:00",
         "temperatura": "20 °C",
         "condicion": "Despejado",
         "lluvia": "1 %",
-        "viento": "6 km/h",
-        "humedad": "78 %"
+        "viento": "5 km/h",
+        "humedad": "74 %"
+      },
+      {
+        "nombre": "Mañana sig.",
+        "horario": "07:00 – 11:00",
+        "temperatura": "19 °C",
+        "condicion": "Despejado",
+        "lluvia": "3 %",
+        "viento": "8 km/h",
+        "humedad": "84 %"
+      },
+      {
+        "nombre": "Mediodía sig.",
+        "horario": "11:00 – 15:00",
+        "temperatura": "23 °C",
+        "condicion": "Despejado",
+        "lluvia": "2 %",
+        "viento": "16 km/h",
+        "humedad": "56 %"
+      },
+      {
+        "nombre": "Tarde sig.",
+        "horario": "15:00 – 19:00",
+        "temperatura": "22 °C",
+        "condicion": "Despejado",
+        "lluvia": "0 %",
+        "viento": "14 km/h",
+        "humedad": "51 %"
       }
     ],
-    "nota": "En Los Mochis la mañana se presenta despejada con 19 °C y humedad del 78 %. Al mediodía la temperatura sube a 28 °C bajo cielo claro, mientras que la tarde mantiene 27 °C y apenas un 1 % de probabilidad de lluvia. La noche volverá a ser despejada, 20 °C y humedad del 78 %, con vientos suaves que no alterarán la comodidad térmica."
+    "nota": "En Los Mochis, esta noche transcurrirá con cielo despejado, temperatura cercana a los 20 °C, viento suave de apenas 5 km/h y una humedad del 74 %, con probabilidad mínima de lluvia del 1 %. Para mañana, el panorama mantiene el cielo despejado desde temprano, con 19 °C entre las 07:00 y las 11:00 horas y humedad alta del 84 %. Hacia el mediodía se sentirá el punto más templado, con 23 °C y viento más activo de 16 km/h. Por la tarde bajará ligeramente a 22 °C, con aire más seco al 51 % de humedad y nula probabilidad de lluvia, dentro de un rango general de 14 °C a 23 °C."
   },
   "noticias": {
     "titulo": "Noticias y artículos",
-    "introduccion": "Tres enfoques que marcan la agenda tecnológica, científica y social de la semana.",
+    "introduccion": "Cuatro temas clave de la jornada analizados con contexto histórico, social y técnico.",
     "articulos": [
       {
         "destacado": true,
         "categoria": "Tecnología",
         "autor": "Zibix",
-        "titulo": "IA y la nueva ola de huelgas en California",
-        "resumen": "Miles de enfermeros protestan contra la integración sin límites de la inteligencia artificial en la asistencia sanitaria.",
+        "titulo": "Enfermería en huelga en California: la frontera ética de la inteligencia artificial",
+        "resumen": "Unos 25.000 profesionales de enfermería en California han iniciado una huelga ante la implementación de inteligencia artificial en hospitales. Exigen límites claros sobre la responsabilidad legal cuando una herramienta falla y el derecho a rechazar su uso si consideran que existe un riesgo para el paciente.",
         "secciones": [
           {
-            "subtitulo": "Contexto de la huelga",
+            "subtitulo": "El conflicto entre eficiencia y cuidado directo",
             "parrafos": [
-              "El movimiento, iniciado por 25 000 profesionales de enfermería, responde al temor de que la IA asuma decisiones clínicas críticas sin supervisión humana, lo que podría comprometer la seguridad del paciente."
+              "La incorporación de sistemas automatizados en el ámbito hospitalario suele presentarse como una solución para aliviar la carga administrativa y acelerar diagnósticos. Sin embargo, el personal de enfermería en California ha puesto sobre la mesa una objeción difícil de ignorar: la tecnología no sustituye el juicio clínico ni el acompañamiento humano en situaciones críticas. Cuando un sistema predice un deterioro o sugiere un protocolo equivocado, la enfermera sigue siendo quien está junto a la cama y quien debe tomar la decisión final en cuestión de segundos.",
+              "La movilización de 25.000 trabajadores refleja un malestar acumulado tras años de presión laboral y escasez de personal. En ese contexto, la llegada de algoritmos sin marcos regulatorios claros se percibe menos como una ayuda y más como una herramienta para reducir costos a costa de la seguridad. Los sindicatos sanitarios advierten que no se trata de frenar la innovación médica, sino de asegurar que cada herramienta sea probada con rigor antes de operar en entornos donde un error mínimo puede costar una vida."
             ]
           },
           {
-            "subtitulo": "Implicaciones para la industria",
+            "subtitulo": "Quién responde cuando el algoritmo se equivoca",
             "parrafos": [
-              "Los hospitales californianos enfrentan presión para establecer protocolos claros que delimiten la autonomía de los sistemas de IA, mientras los sindicatos demandan legislación que garantice la primacía del juicio humano."
+              "Uno de los puntos centrales del pliego de demandas es la delimitación de responsabilidades. En el derecho sanitario tradicional, la mala praxis tiene un rostro identificable: un profesional o una institución que no siguió el estándar de cuidado. Con la inteligencia artificial se abre una zona gris donde el fabricante del software, el hospital que lo contrata y el trabajador que lo opera pueden traspasarse la culpa mutuamente. El personal teme convertirse en el eslabón más débil de esa cadena si la ley no protege su criterio independiente.",
+              "El derecho a objetar o desconectar una herramienta ante una sospecha fundada de peligro es un principio básico de seguridad laboral. En industrias como la aviación, los protocolos establecen con precisión cuándo el piloto puede anular un sistema automático. Los profesionales de enfermería buscan una garantía equivalente en los hospitales, de modo que su experiencia no quede subordinada a una pantalla ni a métricas de productividad diseñadas lejos del área clínica."
+            ]
+          },
+          {
+            "subtitulo": "Un precedente para el debate laboral global",
+            "parrafos": [
+              "Lo que ocurre en California rara vez permanece confinado a sus fronteras estatales. Los sistemas de salud de otros países observan esta huelga como un primer ensayo real de negociación colectiva frente a la automatización de profesiones cualificadas. Hasta hace poco, el debate sobre la inteligencia artificial se centraba en la pérdida de empleos administrativos; ahora se traslada al terreno de la autoridad profesional y la calidad del servicio público.",
+              "A largo plazo, el desenlace de este conflicto marcará el ritmo al que los hospitales adopten nuevas herramientas digitales. Si las instituciones logran construir acuerdos donde la tecnología sirva de apoyo transparente y el trabajador conserve el control último, la transición será más viable. Si se impone la lógica del hecho consumado, es probable que la resistencia gremial se replique en otros sectores donde la confianza humana es insustituible."
             ]
           }
         ],
-        "remate": "El debate sobre los límites de la tecnología en la salud apenas comienza, y la respuesta de los trabajadores será decisiva.",
+        "remate": "La tecnología puede procesar miles de datos por segundo, pero la responsabilidad moral sobre un paciente todavía no admite descargo de responsabilidad.",
         "fuente": "El País - Tecnología",
         "imagen": null,
-        "numeroEdicion": "Ed. 001",
+        "numeroEdicion": "Ed. 002",
         "apunteEditorial": {
           "etiqueta": "Opinión",
-          "texto": "La innovación sin regulación puede erosionar la confianza pública; es momento de equilibrar progreso y responsabilidad.",
+          "texto": "Exigir poder decir 'no' a una máquina cuando algo no cuadra no es tecnofobia; es sentido común profesional. La medicina siempre ha dependido de la cautela, no de la obediencia ciega al último dispositivo.",
           "autor": "Zibix"
         },
         "relacionado": {
-          "texto": "Vínculo con la reflexión de límites cognitivos.",
-          "seccion": "#portada"
-        }
-      },
-      {
-        "destacado": false,
-        "categoria": "Sociedad",
-        "autor": "Kragor",
-        "titulo": "Influencers y el boom de viajes a Burkina Faso",
-        "resumen": "A pesar de los riesgos, creadores de contenido impulsan el turismo hacia uno de los destinos más inseguros del continente africano.",
-        "secciones": [
-          {
-            "subtitulo": "Motivaciones detrás del fenómeno",
-            "parrafos": [
-              "Los influencers destacan la autenticidad y la aventura, presentando al país como un escenario exótico que contrasta con los destinos tradicionales, aunque omiten advertencias de seguridad y limitaciones de infraestructura."
-            ]
-          },
-          {
-            "subtitulo": "Repercusiones locales",
-            "parrafos": [
-              "El aumento de visitantes ha generado tanto oportunidades económicas como tensiones sociales, pues comunidades vulnerables se ven expuestas a un turismo poco regulado que puede exacerbar problemas de seguridad."
-            ]
-          }
-        ],
-        "remate": "El atractivo de lo desconocido sigue alimentando narrativas que deben equilibrarse con información veraz y responsabilidad social.",
-        "fuente": "BBC Mundo",
-        "imagen": null,
-        "apunteEditorial": {
-          "etiqueta": "Opinión",
-          "texto": "Promover destinos sin contextualizar sus riesgos es una forma de privilegio que necesita una mirada crítica.",
-          "autor": "Kragor"
-        },
-        "relacionado": {
-          "texto": "Conexión con la nota ligera sobre cultura de viaje.",
+          "texto": "Volver al resumen principal de esta edición",
           "seccion": "#portada"
         }
       },
@@ -158,33 +140,126 @@
         "destacado": false,
         "categoria": "Ciencia",
         "autor": "Zibix",
-        "titulo": "Prevención cardiovascular temprana en la UE",
-        "resumen": "La Unión Europea propone chequeos a partir de los 18 años y pruebas continuas desde los 35 para detectar la aterosclerosis.",
+        "titulo": "La prevención cardiovascular europea apunta a los dieciocho años",
+        "resumen": "La Unión Europea ha llamado a adelantar los chequeos cardiovasculares desde los dieciocho años y a realizar pruebas más completas y continuas a partir de los treinta y cinco. Un estudio reciente demuestra que la aterosclerosis aparece en adultos jóvenes aparentemente sanos con mucha mayor frecuencia de lo estimado.",
         "secciones": [
           {
-            "subtitulo": "Propuesta regulatoria",
+            "subtitulo": "Una enfermedad silenciosa que empieza temprano",
             "parrafos": [
-              "El nuevo marco sugiere integrar evaluaciones de lípidos y pruebas de imagen en la atención primaria, con el objetivo de identificar lesiones arteriales antes de que se manifiesten síntomas clínicos."
+              "Durante décadas, la salud cardiovascular se trató como un asunto propio de la mediana edad o la vejez. El enfoque médico habitual consistía en esperar a que aparecieran factores evidentes, como hipertensión o colesterol elevado, alrededor de los cuarenta o cincuenta años. La nueva recomendación europea parte de una premisa distinta: el daño arterial es un proceso acumulativo que avanza en silencio durante años antes de manifestarse en un infarto o un accidente cerebrovascular.",
+              "Que un estudio haya detectado signos de aterosclerosis en adultos jóvenes aparentemente sanos obliga a revisar las campañas de salud pública. En esa etapa de la vida, la mayoría de las personas rara vez acude al médico salvo por urgencias o lesiones menores. Detectar indicios tempranos permite intervenir mediante cambios en hábitos de vida mucho antes de que las arterias sufran un deterioro irreversible o requieran tratamientos farmacológicos complejos."
             ]
           },
           {
-            "subtitulo": "Impacto esperado",
+            "subtitulo": "El reto logístico de los sistemas sanitarios",
             "parrafos": [
-              "Expertos anticipan una reducción significativa de eventos cardíacos a largo plazo, aunque advierten sobre la necesidad de recursos y educación para evitar sobrediagnóstico."
+              "Ampliar la prevención a toda la población desde los dieciocho años y reforzar las pruebas desde los treinta y cinco supone un desafío considerable para la atención primaria. Los sistemas de salud europeos ya lidian con listas de espera y presupuestos ajustados, por lo que incorporar chequeos periódicos masivos requiere planificación, personal y criterios claros para evitar pruebas innecesarias o sobrediagnósticos.",
+              "Por ello, los especialistas suelen distinguir entre el cribado universal básico y los estudios de imagen o laboratorio más exhaustivos. Mediciones simples de presión arterial, perfil lipídico y antecedentes familiares permiten estratificar el riesgo de manera eficiente. El objetivo no es medicalizar la juventud, sino identificar a tiempo a quienes presentan una vulnerabilidad silenciosa para acompañarlos con seguimiento continuo."
+            ]
+          },
+          {
+            "subtitulo": "Cambiar la cultura del autocuidado",
+            "parrafos": [
+              "Más allá de los recursos clínicos, la propuesta enfrenta una barrera cultural persistente: la percepción de invulnerabilidad en la juventud. A los veinte años, el riesgo cardiovascular se siente demasiado lejano como para modificar la dieta, el sueño o el sedentarismo. Convertir el chequeo preventivo en un hábito regular tan normal como una revisión dental exige comunicación clara y alejada del tono alarmista.",
+              "La prevención temprana tiene además un impacto económico evidente a largo plazo. Cada evento cardiovascular grave conlleva hospitalizaciones costosas, rehabilitación prolongada y pérdida de años productivos. Invertir en detección oportuna no solo prolonga la esperanza de vida, sino que mejora la calidad con la que se envejece, reduciendo la carga sobre las familias y el sistema público."
             ]
           }
         ],
-        "remate": "La detección precoz podría cambiar la epidemiología cardiovascular en Europa, siempre que se acompañe de políticas de salud pública efectivas.",
+        "remate": "El corazón no empieza a llevar la cuenta a los cincuenta años; simplemente es entonces cuando suele pasar la factura.",
         "fuente": "El País - Ciencia",
         "imagen": null,
         "apunteEditorial": {
           "etiqueta": "Opinión",
-          "texto": "Invertir en prevención es más rentable que tratar complicaciones avanzadas; la propuesta merece seguimiento.",
+          "texto": "Adelantar los chequeos tiene sentido científico, pero solo funcionará si la atención primaria cuenta con tiempo y presupuesto para atender a personas que todavía se sienten sanas.",
           "autor": "Zibix"
         },
         "relacionado": {
-          "texto": "Relación con la sección de límites cognitivos y salud mental.",
-          "seccion": "#portada"
+          "texto": "Explorar la columna sobre lenguaje y pensamiento",
+          "seccion": "#limites"
+        }
+      },
+      {
+        "destacado": false,
+        "categoria": "Sociedad",
+        "autor": "Kragor",
+        "titulo": "Turismo de riesgo en redes: lo que omiten los influencers sobre Burkina Faso",
+        "resumen": "A pesar de las advertencias internacionales sobre pobreza y peligro en Burkina Faso, el país ha despertado el interés de creadores de contenido de todo el mundo. La tendencia expone cómo la búsqueda de atención digital puede distorsionar contextos humanitarios complejos en favor de una narrativa de aventura.",
+        "secciones": [
+          {
+            "subtitulo": "La estética del destino prohibido",
+            "parrafos": [
+              "En el ecosistema de las redes sociales, lo cotidiano compite en desventaja frente a lo extremo. Los viajes a playas conocidas o capitales europeas saturan los algoritmos, por lo que una parte de los creadores de contenido ha optado por buscar escenarios que prometan exclusividad y peligro. Presentarse en un país con graves problemas de seguridad genera clics rápidos, comentarios polarizados y una sensación de autenticidad difícil de igualar con rutas turísticas convencionales.",
+              "Sin embargo, esa búsqueda de originalidad suele apoyarse en una edición selectiva de la realidad. Un video breve muestra un mercado vibrante, una sonrisa hospitalaria o una calle tranquila, pero deja fuera las razones estructurales por las que las agencias recomiendan extremar precauciones. La complejidad política, económica y de seguridad se reduce a un telón de fondo exótico diseñado para sostener unos segundos de retención de audiencia."
+            ]
+          },
+          {
+            "subtitulo": "El privilegio de poder marcharse",
+            "parrafos": [
+              "La asimetría entre el visitante ocasional y la población local resulta inevitable en estos formatos. El creador extranjero suele contar con recursos financieros, pasaporte, seguros y contactos que le permiten salir del país si la situación se deteriora. Quienes viven allí no tienen esa opción y enfrentan a diario consecuencias que rara vez caben en un título llamativo ni en una miniatura entusiasta.",
+              "Además, cuando un destino se vuelve tendencia en plataformas digitales, algunos seguidores intentan imitar la experiencia sin contar con la misma preparación logística ni asesoría local. Las advertencias consulares no nacen de un prejuicio hacia un país ni su gente, sino de la obligación de informar sobre riesgos reales que un video optimista no puede neutralizar."
+            ]
+          },
+          {
+            "subtitulo": "Informar frente a entretener",
+            "parrafos": [
+              "El fenómeno no implica que deba evitarse hablar de países africanos o de regiones atravesadas por conflictos. Al contrario, la cobertura periodística y documental cumple un papel indispensable para mostrar matices, cultura y vida diaria más allá de los titulares de crisis. La diferencia radica en el propósito y la responsabilidad: mientras el periodismo contextualiza sus límites, el entretenimiento viral prioriza la sorpresa.",
+              "Para el espectador, la clave está en leer estas publicaciones con distancia crítica. Un recorrido de tres días editado con música dinámica ofrece una impresión legítima pero parcial; no sustituye el análisis ni la información verificada sobre las condiciones de seguridad de un territorio."
+            ]
+          }
+        ],
+        "remate": "Cuando el algoritmo premia el riesgo ajeno como espectáculo, el contexto suele ser la primera baja del viaje.",
+        "fuente": "BBC Mundo",
+        "imagen": null,
+        "apunteEditorial": {
+          "etiqueta": "Opinión",
+          "texto": "No hay nada de malo en mostrar el lado luminoso de un lugar difícil, siempre que no se venda la idea de que las advertencias existen solo para estropear una buena foto.",
+          "autor": "Kragor"
+        },
+        "relacionado": {
+          "texto": "Leer la columna cultural de esta edición",
+          "seccion": "#nota-ligera"
+        }
+      },
+      {
+        "destacado": false,
+        "categoria": "Tecnología",
+        "autor": "Zibix",
+        "titulo": "Reduflación en la taza: cuando el mismo precio ya no rinde igual",
+        "resumen": "Consumidores han advertido que el mismo precio en ciertas cápsulas de café Nespresso, incluso en España, ofrece ahora menos producto. El caso ilustra cómo la llamada reduflación avanza en bienes cotidianos sin alterar de manera visible el envase ni la tarifa habitual en el estante.",
+        "secciones": [
+          {
+            "subtitulo": "El cambio silencioso en la rutina diaria",
+            "parrafos": [
+              "Pocas cosas resultan más fáciles de detectar para un consumidor habitual que la alteración de un producto que repite cada mañana. Cuando alguien prepara el mismo café durante años, el paladar registra de inmediato cualquier variación en intensidad o cuerpo, incluso antes de revisar la etiqueta. En el caso señalado por una clienta en TikTok y recogido por Business Insider, la primera reacción ni siquiera fue desconfiar de la marca, sino revisar y descalcificar la propia cafetera.",
+              "Esa reacción describe con precisión por qué la reduflación resulta tan eficaz desde el punto de vista comercial. Al mantener intacto el diseño de la caja y el precio en góndola, la empresa evita el rechazo inmediato que provoca un aumento directo en la tarifa. El consumidor tarda semanas o meses en notar que el contenido neto disminuyó o que la concentración cambió ligeramente."
+            ]
+          },
+          {
+            "subtitulo": "Por qué las marcas recurren a la reduflación",
+            "parrafos": [
+              "Las compañías de alimentos y bebidas suelen justificar estas modificaciones por el encarecimiento de materias primas, transporte y energía. En el mercado del café, las fluctuaciones climáticas y los costos logísticos presionan los márgenes con frecuencia. Ante el dilema de subir el precio de etiqueta o reducir la cantidad por unidad, muchos departamentos financieros eligen la segunda vía por considerarla menos perjudicial para el volumen de ventas.",
+              "El problema surge cuando la comunicación no es transparente. Desde la perspectiva de los derechos del consumidor, el precio unitario por kilo o por gramo debería ser siempre la referencia principal en el supermercado. Sin embargo, los envases pequeños, las cápsulas y los formatos de conveniencia dificultan esa comparación rápida durante una compra cotidiana."
+            ]
+          },
+          {
+            "subtitulo": "La memoria del consumidor y el desgaste de confianza",
+            "parrafos": [
+              "En la era de las redes sociales, las modificaciones discretas ya no pasan inadvertidas por mucho tiempo. Un usuario curioso compara el peso de dos lotes distintos, publica la diferencia y la conversación se multiplica en horas. Lo que antes se resolvía en silencio mediante una letra pequeña en el empaque ahora puede convertirse en un problema reputacional de alcance internacional.",
+              "Aunque legalmente el etiquetado suele cumplir con las normas vigentes al reflejar el nuevo peso, la confianza de la clientela opera bajo otras reglas. El usuario puede aceptar una subida honesta cuando comprende sus causas; lo que genera irritación es la sensación de haber sido tomado por distraído en un gesto tan cotidiano como servirse una taza de café."
+            ]
+          }
+        ],
+        "remate": "Subir el precio enfada un día; reducir el contenido sin avisar desgasta la lealtad durante años.",
+        "fuente": "Xataka",
+        "imagen": null,
+        "apunteEditorial": {
+          "etiqueta": "Opinión",
+          "texto": "La reduflación funciona hasta que el consumidor revisa la báscula. En un mercado lleno de alternativas, la transparencia sigue siendo la estrategia más barata a largo plazo.",
+          "autor": "Zibix"
+        },
+        "relacionado": {
+          "texto": "Ver el estado del clima en Los Mochis",
+          "seccion": "#clima"
         }
       }
     ]
@@ -193,21 +268,23 @@
     "titulo": "Deportes",
     "autor": "Vrak",
     "cronica": {
-      "titulo": "Liga MX: la carrera de Víctor Dávila y la lucha de Rayadas Femenil",
+      "titulo": "Final femenina en México y cuentas pendientes en Inglaterra",
       "parrafos": [
-        "Víctor Dávila, delantero del América, se perfila como posible salida del club; su futuro sigue siendo incierto mientras los rumores apuntan a equipos de la liga que buscan reforzar su ataque.",
-        "En el femenino, Rayadas enfrenta a América en una serie que, según expertos, dependerá de la solidez defensiva y la efectividad en los contraataques para alcanzar el título."
+        "El fútbol mexicano tiene su foco principal puesto en la final de la Liga MX Femenil entre el América y las Rayadas de Monterrey. Se trata de un enfrentamiento entre dos instituciones que han marcado el paso en la categoría durante los últimos torneos, combinando plantillas profundas con estructuras sólidas. Más allá de lo que ocurra en el terreno de juego, el cruce confirma la madurez competitiva de una liga que ya sostiene rivalidades propias, identidad táctica y una exigencia constante para sus dos clubes protagonistas.",
+        "En el plano varonil del Club América, la atención se desplaza hacia los movimientos de mercado y el futuro de Víctor Dávila, cuyo nombre aparece vinculado a un posible cambio de equipo dentro de la Liga BBVA MX. Como suele ocurrir en estas ventanas de transferencias, las versiones circulan con rapidez antes de cualquier confirmación oficial. Para la directiva azulcrema, cada decisión de plantilla implica equilibrar el rendimiento inmediato con la planificación del próximo torneo.",
+        "Mientras tanto, en la Premier League inglesa el ruido se concentra fuera de las líneas de cal. El Manchester City ha cerrado la audiencia de apelación por su fallo relacionado con más de cien cargos por presuntas infracciones a las reglas financieras de la liga, abriendo un periodo de espera determinante para el futuro reglamentario del torneo. Al mismo tiempo, el Burnley ha quedado bajo embargo de transferencias por presentar sus cuentas anuales fuera de plazo, un recordatorio de que el control económico ya no perdona descuidos administrativos.",
+        "En el terreno estrictamente deportivo de Inglaterra, la situación del Manchester United ilustra la urgencia de un club tradicional atrapado en la parte baja de la tabla. Los informes apuntan a un plan de fichajes en enero enfocado en reforzar el ataque, el centro de la zaga y el lateral izquierdo. Sin embargo, comprar en invierno rara vez garantiza soluciones inmediatas cuando el problema de fondo es estructural. Entre finales locales, rumores de salida y despachos bajo la lupa, la jornada deja claro que el fútbol se define en múltiples frentes."
       ]
     },
     "resultados": [],
     "proximos": [],
     "apunteCronista": {
       "etiqueta": "Apunte del cronista",
-      "texto": "La próxima jornada de la Liga MX promete sorpresas, con varios equipos buscando consolidar posiciones antes del cierre de la temporada.",
+      "texto": "La final entre América y Rayadas representa lo mejor de la competencia mexicana actual: dos equipos acostumbrados a pelear arriba. En contraste, lo de Inglaterra recuerda que hoy un balance contable mal entregado pesa tanto como un mal partido.",
       "autor": "Vrak"
     },
     "relacionado": {
-      "texto": "Vínculo con la portada sobre influencias mediáticas en el deporte.",
+      "texto": "Regresar a la portada de la edición vespertina",
       "seccion": "#portada"
     }
   },
@@ -215,52 +292,59 @@
     "serie": "Serie semanal · Límites del Conocimiento",
     "entrega": "Entrega 52",
     "titulo": "Lenguaje y pensamiento",
-    "subtitulo": "¿Cuánto moldea el idioma nuestra percepción?",
+    "subtitulo": "Cuánto moldea el idioma la percepción y por qué seguimos debatiendo cómo aprende lenguaje un cerebro humano",
     "autor": "Zibix",
     "imagen": null,
     "parrafos": [
-      "Diversas investigaciones indican que las categorías gramaticales y los vocabularios específicos pueden dirigir la atención hacia ciertos aspectos de la realidad, creando patrones de percepción diferenciados entre hablantes de distintas lenguas.",
-      "Los neurocientíficos utilizan técnicas de resonancia magnética para observar cómo áreas como el lóbulo frontal responden a estímulos lingüísticos, revelando una interacción constante entre el lenguaje y los procesos de razonamiento.",
-      "Aún con estos hallazgos, la cuestión de si el idioma determina el pensamiento o simplemente lo facilita sigue sin resolverse, manteniendo vivo el debate entre lingüistas, psicólogos y filósofos."
+      "Durante más de un siglo, la psicología, la lingüística y la filosofía han discutido hasta qué punto las palabras que usamos determinan la forma en que percibimos la realidad. En su versión más extrema, la idea de que el idioma encierra al hablante en una prisión conceptual ha perdido fuerza frente a la evidencia empírica: las personas pueden concebir ideas para las que no tienen un término exacto y traducir experiencias complejas entre lenguas distintas. Sin embargo, una versión más moderada sigue viva y resulta fascinante. Numerosos estudios sugieren que el idioma no impide pensar ciertas cosas, pero sí orienta nuestra atención hacia detalles específicos del entorno.",
+      "Un ejemplo clásico aparece en la manera en que diferentes lenguas nombran los colores, organizan el espacio o marcan el paso del tiempo. Quien habla un idioma que obliga a precisar si una acción ocurrió en el pasado reciente o lejano, o si un objeto está al norte o al sur en lugar de a la izquierda o a la derecha, entrena hábitos de observación particulares. Esa influencia no cambia el aparato sensorial humano, pero sí moldea qué aspectos de la escena recordamos primero y cómo los describimos. El lenguaje funciona entonces menos como un muro y más como un filtro editorial constante.",
+      "El segundo gran misterio reside en la adquisición del lenguaje durante la infancia. En pocos años, un cerebro humano pasa de balbuceos aislados a construir oraciones complejas, inéditas y gramaticalmente coherentes, incluso cuando el entorno ofrece ejemplos incompletos o llenos de interrupciones. Esta hazaña ha dividido a los especialistas entre quienes proponen una predisposición biológica innata para la gramática y quienes defienden que el aprendizaje surge de la interacción social, la estadística y la capacidad general de reconocer patrones. Aunque ambos bandos han cedido terreno hacia posturas mixtas, la arquitectura exacta que permite ese salto sigue sin resolverse por completo.",
+      "La discusión adquiere una dimensión adicional con el auge de los sistemas informáticos capaces de generar texto fluido. Estas herramientas han demostrado que es posible imitar estructuras lingüísticas complejas a partir de enormes volúmenes de datos, sin necesidad de experimentar el mundo físico. No obstante, esa misma fluidez subraya la diferencia con el cerebro humano: un niño aprende el significado de las palabras anclado en el tacto, la mirada, la intención y el contexto compartido. Comprender si esa diferencia es solo de método o de naturaleza sigue siendo uno de los problemas más abiertos de la ciencia contemporánea."
     ],
-    "cita": "El lenguaje es la herramienta que modela la arquitectura de nuestras ideas sin ser su único arquitecto.",
+    "cita": "El idioma no dicta qué podemos pensar, pero sí decide con frecuencia en qué detalle nos fijamos primero.",
     "puntos": [
       {
-        "titulo": "Hipótesis Sapir‑Whorf",
-        "descripcion": "Propone que la estructura del idioma condiciona la forma en que sus hablantes perciben y categorizan el mundo."
+        "titulo": "Atención selectiva",
+        "descripcion": "Las categorías gramaticales y léxicas actúan como recordatorios cotidianos. Obligan al hablante a prestar atención a rasgos del tiempo, el espacio o la relación social antes incluso de terminar una frase."
       },
       {
-        "titulo": "Evidencia neurocognitiva",
-        "descripcion": "Estudios de neuroimagen muestran activaciones distintas al procesar conceptos que varían entre lenguas."
+        "titulo": "Innato frente a aprendido",
+        "descripcion": "El debate sobre la adquisición del lenguaje enfrenta el peso de la predisposición biológica contra la riqueza del entorno social. Hoy predomina la idea de que ambos factores se necesitan mutuamente para desplegar la competencia lingüística."
+      },
+      {
+        "titulo": "Forma frente a experiencia",
+        "descripcion": "Producir frases correctas no equivale necesariamente a comprender el mundo. En los seres humanos, el lenguaje nace entretejido con la percepción física, la memoria emocional y la interacción con otras personas."
       }
     ],
     "preguntasAbiertas": {
       "titulo": "Preguntas abiertas",
-      "texto": "¿Podremos alguna vez separar la influencia del lenguaje de la plasticidad cerebral? ¿Cómo afectará la globalización lingüística a la diversidad cognitiva?"
+      "texto": "¿Hasta qué punto las diferencias culturales que atribuimos al idioma provienen en realidad de las costumbres sociales y del entorno geográfico en que viven sus hablantes? ¿Cuánto del aprendizaje lingüístico infantil depende de reglas internas heredadas y cuánto de la capacidad de escuchar patrones y corregir errores en conversación real? Y si un sistema artificial domina la sintaxis sin cuerpo ni emociones, ¿puede decirse que comparte realmente el fenómeno que llamamos lenguaje?"
     },
     "relacionado": {
-      "texto": "Conexión con la nota ligera sobre cultura y comunicación.",
+      "texto": "Ver las noticias tecnológicas de hoy",
       "seccion": "#noticias"
     }
   },
   "notaLigera": {
     "categoria": "Columna cultural",
-    "titulo": "Viajar sin filtros: la seducción del lo prohibido",
+    "titulo": "El arte cotidiano de medir lo que no se ve",
     "autor": "Kragor",
     "imagen": null,
     "parrafos": [
-      "En la era de los feeds infinitos, la tentación de visitar lugares catalogados como 'peligrosos' se vuelve una forma de rebeldía digital, una búsqueda de autenticidad que a menudo ignora la complejidad local.",
-      "Sin embargo, la verdadera aventura reside en comprender el contexto, respetar a las comunidades y reconocer que la exposición mediática no siempre refleja la realidad cotidiana."
+      "Vivimos rodeados de envases que prometen exactamente lo mismo que el año pasado, aunque la mano sospeche lo contrario. Ya sea una caja que parece más ligera, una bolsa con más aire que contenido o una canción que dura un minuto menos para acomodarse al algoritmo, la vida moderna nos ha vuelto especialistas en la sospecha discreta. Nadie saca una báscula en mitad del pasillo del supermercado, pero casi todos conservamos una memoria física sorprendentemente fiel de cuánto debería pesar un objeto cotidiano.",
+      "Ese mismo instinto de medición aparece en el tiempo libre. Un fin de semana se siente largo o breve no por la cantidad de horas del calendario, sino por el espacio real que dejó libre de pantallas y pendientes. A veces basta una sobremesa sin prisa o un paseo al caer la tarde para que el día recupere su densidad habitual. Curiosamente, las cosas que mejor rinden suelen ser aquellas que no vienen empaquetadas en porciones optimizadas para el consumo rápido.",
+      "También en la conversación diaria ocurre una especie de reduflación silenciosa. Intercambiamos mensajes breves, audios acelerados y respuestas automáticas que cumplen con el trámite de contestar sin ofrecer el peso completo de una charla. Es cómodo y eficiente, sin duda, pero de vez en cuando se agradece el formato antiguo: una pregunta directa, un silencio cómodo y la paciencia necesaria para escuchar una idea entera antes de interrumpirla con un resumen.",
+      "Al final, quizá sea buena señal que el paladar note el café aguado o que la mirada advierta cuando un paisaje luce demasiado editado. Esa pequeña incomodidad confirma que no hemos renunciado del todo a la proporción justa de las cosas. Entre tanta prisa por abaratar costos y acortar caminos, conservar el criterio para distinguir lo sustancioso de lo meramente envuelto sigue siendo una forma discreta y saludable de cultura cotidiana."
     ],
     "apunteEditorial": {
       "etiqueta": "Dato al margen",
-      "texto": "La curiosidad es valiosa, pero la información responsable es indispensable.",
+      "texto": "La percepción del tamaño no depende solo de los centímetros o los gramos, sino de la costumbre. Cuando algo cambia poco a poco, el ojo tarda en reclamar lo que el tacto ya descubrió.",
       "autor": "Kragor"
     }
   },
   "trivia": {
-    "pregunta": "¿Qué idioma tiene la mayor cantidad de palabras registradas en un diccionario?",
-    "respuesta": "Inglés, gracias a su historia de préstamos y evoluciones.",
-    "nota": "El Oxford English Dictionary supera los 600 000 entradas, reflejando la flexibilidad del idioma."
+    "pregunta": "¿Qué fenómeno económico describe el acto de reducir la cantidad o el peso de un producto manteniendo el mismo precio de venta?",
+    "respuesta": "Reduflación",
+    "nota": "El término combina las palabras 'reducción' e 'inflación' y se utiliza en economía para señalar aumentos encubiertos en el precio por unidad. Aunque no cambia la etiqueta en el estante, sí incrementa el costo real que paga el consumidor por cada gramo o mililitro."
   }
 }

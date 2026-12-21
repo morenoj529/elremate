@@ -1,10 +1,18 @@
 [
   {
+    "id": "2026-12-21-vespertina",
+    "numeroEdicion": "Ed. 002",
+    "fecha": "21 de diciembre de 2026",
+    "tipoEdicion": "Vespertina",
+    "titulo": "Entre la promesa algorítmica y el límite humano",
+    "archivo": "./data/latest.json"
+  },
+  {
     "id": "2026-12-21-matutina",
     "numeroEdicion": "Ed. 001",
     "fecha": "21 de diciembre de 2026",
     "tipoEdicion": "Matutina",
     "titulo": "Lenguaje y pensamiento: la frontera entre palabra y mente",
-    "archivo": "./data/latest.json"
+    "archivo": "./data/archivo/2026-12-21-matutina.json"
   }
 ]
