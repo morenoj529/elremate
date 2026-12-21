@@ -39,6 +39,6 @@
     "nombre": "ESPN México",
     "categoria": "deportes_mx",
     "url": "https://espndeportes.espn.com/espn/rss/news",
-    "activo": true
+    "activo": false
   }
 ]
