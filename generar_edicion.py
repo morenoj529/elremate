@@ -274,7 +274,6 @@ def recolectar_feeds() -> dict:
         except Exception as exc:
             print(f"[RSS ERROR] {nombre}: {exc}")
 
-    # Reparto intercalado (round-robin) para que ningún medio monopolice el cupo
     return {
         "general": intercalar(grupos_general, 10),
         "deportes": intercalar(grupos_deportes, 8),
@@ -324,7 +323,6 @@ def calcular_numero_edicion(prev_latest: dict | None, index_list: list[dict], ne
 
 
 def listar_archivos_referenciables(prev_latest: dict | None, index_list: list[dict], new_id: str) -> list[dict]:
-    """Devuelve hasta 4 ediciones previas que SÍ existirán en ./data/archivo/ tras publicar."""
     candidatos = []
     vistos = set()
 
@@ -356,21 +354,24 @@ def listar_archivos_referenciables(prev_latest: dict | None, index_list: list[di
 
 
 def construir_proveedores() -> list[dict]:
-    defs = [
-        ("PRIMARY", "AI_API_KEY_PRIMARY", "AI_BASE_URL_PRIMARY", "AI_MODEL_PRIMARY"),
-        ("FALLBACK_1", "AI_API_KEY_FALLBACK", "AI_BASE_URL_FALLBACK", "AI_MODEL_FALLBACK"),
-        ("FALLBACK_2", "AI_API_KEY_FALLBACK_2", "AI_BASE_URL_FALLBACK_2", "AI_MODEL_FALLBACK_2"),
+    grupos = [
+        ("GOOGLE", "AI_API_KEY_PRIMARY", "AI_BASE_URL_PRIMARY", "AI_MODEL_PRIMARY"),
+        ("OPENROUTER", "AI_API_KEY_OPENROUTER", "AI_BASE_URL_OPENROUTER", "AI_MODEL_OPENROUTER"),
+        ("GROQ", "AI_API_KEY_FALLBACK", "AI_BASE_URL_FALLBACK", "AI_MODEL_FALLBACK"),
     ]
     proveedores = []
-    for nombre, k_key, k_url, k_model in defs:
+    for etiqueta, k_key, k_url, k_models in grupos:
         api_key = (os.getenv(k_key) or "").strip()
         base_url = (os.getenv(k_url) or "").strip().rstrip("/")
-        model = (os.getenv(k_model) or "").strip()
-        if api_key and base_url and model:
-            if not base_url.endswith("/chat/completions"):
-                base_url = base_url + "/chat/completions"
+        modelos_raw = (os.getenv(k_models) or "").strip()
+        if not (api_key and base_url and modelos_raw):
+            continue
+        if not base_url.endswith("/chat/completions"):
+            base_url = base_url + "/chat/completions"
+        modelos = [m.strip() for m in modelos_raw.split(",") if m.strip()]
+        for idx, model in enumerate(modelos, start=1):
             proveedores.append({
-                "nombre": nombre,
+                "nombre": f"{etiqueta}_{idx}",
                 "api_key": api_key,
                 "url": base_url,
                 "model": model,
@@ -442,8 +443,13 @@ def llamar_ia(proveedor: dict, system_prompt: str, user_prompt: str, max_tokens:
             raise RuntimeError(ultimo_error)
 
         data = r.json()
+        if isinstance(data, dict) and data.get("error") and not data.get("choices"):
+            raise RuntimeError(f"Error en respuesta: {str(data['error'])[:400]}")
+
         choice = data["choices"][0]
         finish_reason = choice.get("finish_reason")
+        modelo_real = data.get("model")
+        extra_m = f", modelo_real: {modelo_real}" if modelo_real and modelo_real != proveedor["model"] else ""
         usage = data.get("usage")
         if isinstance(usage, dict):
             det = usage.get("completion_tokens_details") or {}
@@ -458,11 +464,11 @@ def llamar_ia(proveedor: dict, system_prompt: str, user_prompt: str, max_tokens:
                 f"entrada: {usage.get('prompt_tokens')}, "
                 f"salida: {usage.get('completion_tokens')}{extra_r}{extra_e}, "
                 f"total: {usage.get('total_tokens')}, "
-                f"fin: {finish_reason}"
+                f"fin: {finish_reason}{extra_m}"
             )
         if finish_reason == "length":
             print(f"[AVISO {proveedor['nombre']}] La respuesta alcanzó max_tokens y pudo quedar cortada.")
-        contenido = choice["message"].get("content") or ""
+        contenido = (choice.get("message") or {}).get("content") or ""
         return extraer_json(contenido)
 
     raise RuntimeError(ultimo_error)
@@ -942,8 +948,8 @@ def main() -> None:
     raw_edicion = None
     for p in proveedores:
         try:
-            es_gemini = "generativelanguage.googleapis.com" in p["url"].lower()
-            max_tokens_p = 12000 if es_gemini else 5000
+            es_groq = "api.groq.com" in p["url"].lower()
+            max_tokens_p = 5000 if es_groq else 10000
             print(f"Intentando proveedor {p['nombre']} ({p['model']}, max_tokens={max_tokens_p})...")
             raw_edicion = llamar_ia(p, system_prompt, user_prompt, max_tokens_p)
             print(f"Éxito con {p['nombre']}.")
@@ -960,7 +966,6 @@ def main() -> None:
         fecha_larga, clima, referenciables, iso_week,
     )
 
-    # Mover la edición anterior a data/archivo/ solo si es distinta a la actual
     if prev_latest and prev_latest.get("id") and prev_latest["id"] != new_id:
         prev_id = prev_latest["id"]
         prev_arch_path = ARCHIVE_DIR / f"{prev_id}.json"
@@ -987,7 +992,6 @@ def main() -> None:
                 "archivo": f"./data/archivo/{prev_id}.json",
             })
 
-    # Quitar duplicado del mismo id si se relanza el mismo turno
     index_list = [e for e in index_list if e.get("id") != new_id]
     index_list.insert(0, {
         "id": new_id,
