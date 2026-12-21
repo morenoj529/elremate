@@ -402,6 +402,7 @@ def llamar_ia(proveedor: dict, system_prompt: str, user_prompt: str, max_tokens:
         headers["X-Title"] = "El remate"
 
     es_groq = "api.groq.com" in url_lower
+    es_google = "generativelanguage.googleapis.com" in url_lower
     payload_base = {
         "model": proveedor["model"],
         "messages": [
@@ -412,7 +413,8 @@ def llamar_ia(proveedor: dict, system_prompt: str, user_prompt: str, max_tokens:
         "max_tokens": max_tokens,
     }
 
-    if es_groq:
+
+    if es_groq or es_google:
         intentos = [
             (True, "low"),
             (False, "low"),
@@ -948,8 +950,13 @@ def main() -> None:
     raw_edicion = None
     for p in proveedores:
         try:
-            es_groq = "api.groq.com" in p["url"].lower()
-            max_tokens_p = 5000 if es_groq else 10000
+            url_p = p["url"].lower()
+            if "api.groq.com" in url_p:
+                max_tokens_p = 5000
+            elif "generativelanguage.googleapis.com" in url_p:
+                max_tokens_p = 24000
+            else:
+                max_tokens_p = 12000
             print(f"Intentando proveedor {p['nombre']} ({p['model']}, max_tokens={max_tokens_p})...")
             raw_edicion = llamar_ia(p, system_prompt, user_prompt, max_tokens_p)
             print(f"Éxito con {p['nombre']}.")
