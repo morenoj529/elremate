@@ -23,9 +23,8 @@ LAT_MOCHIS = 25.7905
 LON_MOCHIS = -108.9901
 
 MAX_TOKENS_SALIDA = 16000
-MAX_SEGUNDOS_PROVEEDOR = 150
-PRESUPUESTO_IA_TOTAL = 3600  # 1 hora intentando
-ESPERAS_RONDAS = [120, 180, 300, 420, 600]  # 2, 3, 5, 7 y luego 10 min
+MAX_SEGUNDOS_PROVEEDOR = 120
+MIN_PALABRAS = 1800
 
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (compatible; ElRemateBot/1.0)"
@@ -86,14 +85,33 @@ WMO_CODIGO = {
     99: "Tormenta fuerte con granizo",
 }
 
+WWO_CODIGO = {
+    113: "Despejado",
+    116: "Parcialmente nublado",
+    119: "Nublado",
+    122: "Nublado",
+    143: "Neblina",
+    176: "Chubascos ligeros",
+    200: "Tormenta eléctrica",
+    248: "Neblina",
+    263: "Llovizna ligera",
+    266: "Llovizna ligera",
+    293: "Lluvia ligera",
+    296: "Lluvia ligera",
+    299: "Lluvia moderada",
+    302: "Lluvia moderada",
+    305: "Lluvia fuerte",
+    308: "Lluvia fuerte",
+    353: "Chubascos ligeros",
+    356: "Chubascos moderados",
+    386: "Tormenta eléctrica",
+    389: "Tormenta fuerte",
+}
+
 ACOTACIONES_RE = re.compile(
     r"\s*\[(?:pausa\vert{}m[úu]sica\vert{}cortinilla\vert{}r[íi]e\vert{}risas\vert{}suspira\vert{}silencio\vert{}" r"tono\s+[^\]]+|efecto[^\]]*|aplausos?)\]\s*",
     re.IGNORECASE,
 )
-
-
-class ErrorPermanenteIA(RuntimeError):
-    """Error que no se resolverá reintentando (clave inválida, modelo inexistente, etc.)."""
 
 
 def limpiar_html(texto: str, max_len: int = 400) -> str:
@@ -129,7 +147,58 @@ def determinar_tipo_edicion(now_local: dt.datetime) -> str:
     return "matutina" if now_local.hour < 13 else "vespertina"
 
 
-def obtener_clima(now_local: dt.datetime, tipo_edicion: str) -> dict:
+def _avg(vals, default=0) -> int:
+    valid = [v for v in vals if v is not None]
+    return round(sum(valid) / len(valid)) if valid else default
+
+
+def _mx(vals, default=0) -> int:
+    valid = [v for v in vals if v is not None]
+    return round(max(valid)) if valid else default
+
+
+def _definicion_tramos(now_local: dt.datetime, tipo_edicion: str):
+    hoy = now_local.strftime("%Y-%m-%d")
+    manana = (now_local + dt.timedelta(days=1)).strftime("%Y-%m-%d")
+    if tipo_edicion == "vespertina":
+        return [
+            ("Noche", hoy, 19, 23, "19:00 – 23:00"),
+            ("Mañana sig.", manana, 7, 11, "07:00 – 11:00"),
+            ("Mediodía sig.", manana, 11, 15, "11:00 – 15:00"),
+            ("Tarde sig.", manana, 15, 19, "15:00 – 19:00"),
+        ], manana, 1
+    return [
+        ("Mañana", hoy, 7, 11, "07:00 – 11:00"),
+        ("Mediodía", hoy, 11, 15, "11:00 – 15:00"),
+        ("Tarde", hoy, 15, 19, "15:00 – 19:00"),
+        ("Noche", hoy, 19, 23, "19:00 – 23:00"),
+    ], hoy, 0
+
+
+def _traducir_simbolo_metno(symbol_code: str) -> str:
+    base = (symbol_code or "").split("_")[0].lower()
+    if base == "clearsky":
+        return "Despejado"
+    if base == "fair":
+        return "Mayormente despejado"
+    if base == "partlycloudy":
+        return "Parcialmente nublado"
+    if base == "cloudy":
+        return "Nublado"
+    if base == "fog":
+        return "Neblina"
+    if "thunder" in base:
+        return "Tormenta eléctrica"
+    if "heavyrain" in base:
+        return "Lluvia fuerte"
+    if "lightrain" in base or "drizzle" in base:
+        return "Lluvia ligera"
+    if "rain" in base:
+        return "Lluvia moderada"
+    return "Variable"
+
+
+def _obtener_clima_open_meteo(now_local: dt.datetime, tipo_edicion: str) -> dict:
     url = "https://api.open-meteo.com/v1/forecast"
     params = {
         "latitude": LAT_MOCHIS,
@@ -139,73 +208,49 @@ def obtener_clima(now_local: dt.datetime, tipo_edicion: str) -> dict:
         "timezone": "America/Mazatlan",
         "forecast_days": 2,
     }
-    r = requests.get(url, params=params, timeout=20)
+    r = None
+    for intento in range(1, 4):
+        r = requests.get(url, params=params, headers=HEADERS, timeout=20)
+        if r.status_code not in (429, 500, 502, 503, 504):
+            break
+        retry_after = r.headers.get("Retry-After", "")
+        espera = int(retry_after) if retry_after.isdigit() else 10 * intento
+        espera = min(max(espera, 5), 45)
+        if intento < 3:
+            print(f"[CLIMA Open-Meteo] HTTP {r.status_code}, reintentando en {espera}s...")
+            time.sleep(espera)
     r.raise_for_status()
     data = r.json()
 
     hourly = data["hourly"]
     daily = data["daily"]
     times = hourly["time"]
-
-    hoy = now_local.strftime("%Y-%m-%d")
-    manana = (now_local + dt.timedelta(days=1)).strftime("%Y-%m-%d")
-
-    if tipo_edicion == "vespertina":
-        definicion = [
-            ("Noche", hoy, 19, 23, "19:00 – 23:00"),
-            ("Mañana sig.", manana, 7, 11, "07:00 – 11:00"),
-            ("Mediodía sig.", manana, 11, 15, "11:00 – 15:00"),
-            ("Tarde sig.", manana, 15, 19, "15:00 – 19:00"),
-        ]
-        dia_minmax_idx = 1 if len(daily["time"]) > 1 else 0
-    else:
-        definicion = [
-            ("Mañana", hoy, 7, 11, "07:00 – 11:00"),
-            ("Mediodía", hoy, 11, 15, "11:00 – 15:00"),
-            ("Tarde", hoy, 15, 19, "15:00 – 19:00"),
-            ("Noche", hoy, 19, 23, "19:00 – 23:00"),
-        ]
+    definicion, _, dia_minmax_idx = _definicion_tramos(now_local, tipo_edicion)
+    if dia_minmax_idx >= len(daily["time"]):
         dia_minmax_idx = 0
-
-    def avg(vals, default=0):
-        valid = [v for v in vals if v is not None]
-        return round(sum(valid) / len(valid)) if valid else default
-
-    def mx(vals, default=0):
-        valid = [v for v in vals if v is not None]
-        return round(max(valid)) if valid else default
 
     tramos = []
     for nombre, fecha_iso, h_ini, h_fin, horario in definicion:
-        idxs = []
-        for i, t in enumerate(times):
-            if t.startswith(fecha_iso):
-                hora = int(t[11:13])
-                if h_ini <= hora < h_fin:
-                    idxs.append(i)
-        temps = [hourly["temperature_2m"][i] for i in idxs]
-        hums = [hourly["relative_humidity_2m"][i] for i in idxs]
-        rains = [hourly["precipitation_probability"][i] for i in idxs]
-        winds = [hourly["wind_speed_10m"][i] for i in idxs]
+        idxs = [
+            i for i, t in enumerate(times)
+            if t.startswith(fecha_iso) and h_ini <= int(t[11:13]) < h_fin
+        ]
         codes = [hourly["weather_code"][i] for i in idxs if hourly["weather_code"][i] is not None]
         code_rep = max(set(codes), key=codes.count) if codes else 0
-
         tramos.append({
             "nombre": nombre,
             "horario": horario,
-            "temperatura": f"{avg(temps)} °C",
+            "temperatura": f"{_avg([hourly['temperature_2m'][i] for i in idxs])} °C",
             "condicion": WMO_CODIGO.get(code_rep, "Variable"),
-            "lluvia": f"{mx(rains)} %",
-            "viento": f"{avg(winds)} km/h",
-            "humedad": f"{avg(hums)} %",
+            "lluvia": f"{_mx([hourly['precipitation_probability'][i] for i in idxs])} %",
+            "viento": f"{_avg([hourly['wind_speed_10m'][i] for i in idxs])} km/h",
+            "humedad": f"{_avg([hourly['relative_humidity_2m'][i] for i in idxs])} %",
         })
 
     tmin = round(daily["temperature_2m_min"][dia_minmax_idx])
     tmax = round(daily["temperature_2m_max"][dia_minmax_idx])
-    wcode_day = daily["weather_code"][dia_minmax_idx]
-    cond_general = WMO_CODIGO.get(wcode_day, "Condición variable")
+    cond_general = WMO_CODIGO.get(daily["weather_code"][dia_minmax_idx], "Condición variable")
     sufijo = " (referencia para mañana)" if tipo_edicion == "vespertina" else ""
-
     return {
         "ciudad": "Los Mochis, Sinaloa",
         "autor": "Plorba",
@@ -214,6 +259,173 @@ def obtener_clima(now_local: dt.datetime, tipo_edicion: str) -> dict:
         "maxima": f"{tmax} °C",
         "tramos": tramos,
         "nota": f"Se espera ambiente {cond_general.lower()} en Los Mochis, con valores entre {tmin} °C y {tmax} °C.",
+    }
+
+
+def _obtener_clima_wttrin(now_local: dt.datetime, tipo_edicion: str) -> dict:
+    url = f"https://wttr.in/{LAT_MOCHIS},{LON_MOCHIS}?format=j1&lang=es"
+    r = requests.get(url, headers=HEADERS, timeout=20)
+    r.raise_for_status()
+    data = r.json()
+    weather_days = data.get("weather") or []
+    if not weather_days:
+        raise RuntimeError("wttr.in no devolvió pronóstico diario.")
+
+    days_by_date = {d.get("date"): d for d in weather_days if d.get("date")}
+    definicion, fecha_minmax, _ = _definicion_tramos(now_local, tipo_edicion)
+
+    tramos = []
+    conds = []
+    for nombre, fecha_iso, h_ini, h_fin, horario in definicion:
+        day = days_by_date.get(fecha_iso) or weather_days[0]
+        hourly = day.get("hourly") or []
+        slots = [h for h in hourly if h_ini <= int(h.get("time", 0)) // 100 < h_fin]
+        if not slots and hourly:
+            centro = (h_ini + h_fin) // 2
+            slots = [min(hourly, key=lambda h: abs(int(h.get("time", 0)) // 100 - centro))]
+        codes = [int(h["weatherCode"]) for h in slots if str(h.get("weatherCode", "")).isdigit()]
+        code_rep = max(set(codes), key=codes.count) if codes else None
+        desc_es = ((slots[0].get("lang_es") or [{}])[0].get("value") or "").strip() if slots else ""
+        cond = WWO_CODIGO.get(code_rep) or desc_es or "Variable"
+        conds.append(cond)
+        tramos.append({
+            "nombre": nombre,
+            "horario": horario,
+            "temperatura": f"{_avg([float(h['tempC']) for h in slots if h.get('tempC') is not None])} °C",
+            "condicion": cond,
+            "lluvia": f"{_mx([float(h['chanceofrain']) for h in slots if h.get('chanceofrain') is not None])} %",
+            "viento": f"{_avg([float(h['windspeedKmph']) for h in slots if h.get('windspeedKmph') is not None])} km/h",
+            "humedad": f"{_avg([float(h['humidity']) for h in slots if h.get('humidity') is not None])} %",
+        })
+
+    day_minmax = days_by_date.get(fecha_minmax) or weather_days[0]
+    tmin = round(float(day_minmax["mintempC"]))
+    tmax = round(float(day_minmax["maxtempC"]))
+    cond_general = max(set(conds), key=conds.count) if conds else "Condición variable"
+    sufijo = " (referencia para mañana)" if tipo_edicion == "vespertina" else ""
+    return {
+        "ciudad": "Los Mochis, Sinaloa",
+        "autor": "Plorba",
+        "resumen": f"{cond_general}, mínima de {tmin} °C y máxima de {tmax} °C{sufijo}.",
+        "minima": f"{tmin} °C",
+        "maxima": f"{tmax} °C",
+        "tramos": tramos,
+        "nota": f"Se espera ambiente {cond_general.lower()} en Los Mochis, con valores entre {tmin} °C y {tmax} °C.",
+    }
+
+
+def _obtener_clima_metno(now_local: dt.datetime, tipo_edicion: str) -> dict:
+    repo = (os.getenv("GITHUB_REPOSITORY") or "elremate").strip()
+    met_headers = {"User-Agent": f"ElRemateBot/1.0 (https://github.com/{repo})"}
+    r = requests.get(
+        "https://api.met.no/weatherapi/locationforecast/2.0/compact",
+        params={"lat": LAT_MOCHIS, "lon": LON_MOCHIS},
+        headers=met_headers,
+        timeout=20,
+    )
+    r.raise_for_status()
+    series = (r.json().get("properties") or {}).get("timeseries") or []
+    if not series:
+        raise RuntimeError("MET Norway no devolvió series de tiempo.")
+
+    puntos = []
+    for entry in series:
+        t_raw = entry.get("time") or ""
+        if not t_raw:
+            continue
+        dt_local = dt.datetime.fromisoformat(t_raw.replace("Z", "+00:00")).astimezone(TZ)
+        data = entry.get("data") or {}
+        inst = (data.get("instant") or {}).get("details") or {}
+        bloque = data.get("next_1_hours") or data.get("next_6_hours") or {}
+        sym = ((bloque.get("summary") or {}).get("symbol_code")) or ""
+        precip = (bloque.get("details") or {}).get("precipitation_amount")
+        puntos.append({
+            "date": dt_local.strftime("%Y-%m-%d"),
+            "hour": dt_local.hour,
+            "temp": inst.get("air_temperature"),
+            "hum": inst.get("relative_humidity"),
+            "wind_kmh": inst["wind_speed"] * 3.6 if inst.get("wind_speed") is not None else None,
+            "cond": _traducir_simbolo_metno(sym),
+            "precip_mm": precip,
+        })
+
+    definicion, fecha_minmax, _ = _definicion_tramos(now_local, tipo_edicion)
+    tramos = []
+    conds_all = []
+    for nombre, fecha_iso, h_ini, h_fin, horario in definicion:
+        slots = [p for p in puntos if p["date"] == fecha_iso and h_ini <= p["hour"] < h_fin]
+        if not slots:
+            del_dia = [p for p in puntos if p["date"] == fecha_iso] or puntos
+            centro = (h_ini + h_fin) // 2
+            slots = [min(del_dia, key=lambda p: abs(p["hour"] - centro))]
+        cs = [p["cond"] for p in slots if p["cond"]]
+        cond = max(set(cs), key=cs.count) if cs else "Variable"
+        conds_all.append(cond)
+        precs = [p["precip_mm"] for p in slots if p["precip_mm"] is not None]
+        lluvia_txt = f"{max(precs):.1f} mm" if precs else "0.0 mm"
+        tramos.append({
+            "nombre": nombre,
+            "horario": horario,
+            "temperatura": f"{_avg([p['temp'] for p in slots])} °C",
+            "condicion": cond,
+            "lluvia": lluvia_txt,
+            "viento": f"{_avg([p['wind_kmh'] for p in slots])} km/h",
+            "humedad": f"{_avg([p['hum'] for p in slots])} %",
+        })
+
+    temps_dia = [p["temp"] for p in puntos if p["date"] == fecha_minmax and p["temp"] is not None]
+    if not temps_dia:
+        temps_dia = [p["temp"] for p in puntos if p["temp"] is not None]
+    tmin = round(min(temps_dia))
+    tmax = round(max(temps_dia))
+    cond_general = max(set(conds_all), key=conds_all.count) if conds_all else "Condición variable"
+    sufijo = " (referencia para mañana)" if tipo_edicion == "vespertina" else ""
+    return {
+        "ciudad": "Los Mochis, Sinaloa",
+        "autor": "Plorba",
+        "resumen": f"{cond_general}, mínima de {tmin} °C y máxima de {tmax} °C{sufijo}.",
+        "minima": f"{tmin} °C",
+        "maxima": f"{tmax} °C",
+        "tramos": tramos,
+        "nota": f"Se espera ambiente {cond_general.lower()} en Los Mochis, con valores entre {tmin} °C y {tmax} °C.",
+    }
+
+
+def obtener_clima(now_local: dt.datetime, tipo_edicion: str, prev_latest: dict | None = None) -> dict:
+    fuentes = [
+        ("Open-Meteo", _obtener_clima_open_meteo),
+        ("wttr.in", _obtener_clima_wttrin),
+        ("MET Norway", _obtener_clima_metno),
+    ]
+    for nombre, fn in fuentes:
+        try:
+            res = fn(now_local, tipo_edicion)
+            print(f"Clima obtenido vía {nombre}: {res['resumen']}")
+            return res
+        except Exception as exc:
+            print(f"[CLIMA FALLO {nombre}] {exc}")
+
+    prev_clima = (prev_latest or {}).get("clima")
+    if isinstance(prev_clima, dict) and prev_clima.get("tramos"):
+        print("[CLIMA RESPALDO] Reutilizando último pronóstico válido guardado.")
+        return {
+            "ciudad": "Los Mochis, Sinaloa",
+            "autor": "Plorba",
+            "resumen": f"{prev_clima.get('resumen', 'Sin datos nuevos.')} (último reporte disponible)",
+            "minima": prev_clima.get("minima", "—"),
+            "maxima": prev_clima.get("maxima", "—"),
+            "tramos": prev_clima["tramos"],
+            "nota": "Los servicios meteorológicos no respondieron al cierre; se conserva el último pronóstico válido para Los Mochis.",
+        }
+
+    return {
+        "ciudad": "Los Mochis, Sinaloa",
+        "autor": "Plorba",
+        "resumen": "Pronóstico temporalmente no disponible.",
+        "minima": "—",
+        "maxima": "—",
+        "tramos": [],
+        "nota": "Los servicios meteorológicos no estuvieron disponibles en Los Mochis al cierre de esta edición.",
     }
 
 
@@ -371,7 +583,6 @@ def listar_archivos_referenciables(prev_latest: dict | None, index_list: list[di
 
 
 def construir_proveedores() -> list[dict]:
-    # Solo proveedores de calidad equivalente en modo extenso (sin Groq compacto)
     grupos = [
         ("GOOGLE", "AI_API_KEY_PRIMARY", "AI_BASE_URL_PRIMARY", "AI_MODEL_PRIMARY"),
         ("OPENROUTER", "AI_API_KEY_OPENROUTER", "AI_BASE_URL_OPENROUTER", "AI_MODEL_OPENROUTER"),
@@ -481,8 +692,6 @@ def llamar_ia(
         if status_code >= 400:
             detalle = cuerpo.strip().replace("\n", " ")[:400]
             ultimo_error = f"HTTP {status_code}: {detalle}"
-            if status_code in (401, 403, 404):
-                raise ErrorPermanenteIA(ultimo_error)
             if status_code == 400:
                 print(f"[REINTENTO {proveedor['nombre']}] json_mode={usar_json_mode}, effort={esfuerzo} -> {ultimo_error}")
                 continue
@@ -521,7 +730,6 @@ def llamar_ia(
 
 
 def validar_edicion_extensa(raw: dict, tipo_edicion: str) -> tuple[bool, str]:
-    """Verifica que la edición tenga la extensión y secciones esperadas."""
     if not isinstance(raw, dict):
         return False, "La respuesta no es un objeto JSON."
 
@@ -573,8 +781,8 @@ def validar_edicion_extensa(raw: dict, tipo_edicion: str) -> tuple[bool, str]:
             if isinstance(s, dict):
                 total_palabras += sum(contar_palabras(p) for p in (s.get("parrafos") or []))
 
-    if total_palabras < 1800:
-        return False, f"texto total demasiado corto ({total_palabras} palabras; mínimo 1800)."
+    if total_palabras < MIN_PALABRAS:
+        return False, f"texto total demasiado corto ({total_palabras} palabras; mínimo {MIN_PALABRAS})."
 
     return True, f"{total_palabras} palabras"
 
@@ -990,7 +1198,7 @@ def main() -> None:
         sys.exit(1)
     print("Proveedores activos:", ", ".join(f"{p['nombre']} ({p['model']})" for p in proveedores))
 
-    clima = obtener_clima(now_local, tipo_edicion)
+    clima = obtener_clima(now_local, tipo_edicion, prev_latest)
     noticias_raw = recolectar_feeds()
     print(f"RSS cargados -> generales: {len(noticias_raw['general'])}, deportes: {len(noticias_raw['deportes'])}")
 
@@ -1000,69 +1208,27 @@ def main() -> None:
     )
 
     raw_edicion = None
-    descartados: set[str] = set()
-    ronda = 0
-    t_inicio_ia = time.monotonic()
-
-    while raw_edicion is None:
-        ronda += 1
-        activos = [p for p in proveedores if p["nombre"] not in descartados]
-        if not activos:
-            print("[SIN PROVEEDORES ACTIVOS] Todos fallaron con errores permanentes (401/403/404).")
+    for p in proveedores:
+        t_prov = time.monotonic()
+        try:
+            print(
+                f"Intentando {p['nombre']} ({p['model']}, "
+                f"max_tokens={MAX_TOKENS_SALIDA}, limite={MAX_SEGUNDOS_PROVEEDOR}s)..."
+            )
+            candidato = llamar_ia(p, system_prompt, user_prompt, MAX_TOKENS_SALIDA, MAX_SEGUNDOS_PROVEEDOR)
+            ok, detalle = validar_edicion_extensa(candidato, tipo_edicion)
+            if not ok:
+                print(f"[RECHAZADO {p['nombre']} tras {time.monotonic() - t_prov:.1f}s] {detalle}")
+                continue
+            raw_edicion = candidato
+            print(f"Éxito con {p['nombre']} en {time.monotonic() - t_prov:.1f}s ({detalle}).")
             break
-
-        print(f"\n=== Ronda {ronda} ({len(activos)} proveedor(es) activo(s)) ===")
-        for p in activos:
-            restante = PRESUPUESTO_IA_TOTAL - (time.monotonic() - t_inicio_ia)
-            if restante < 25:
-                print(f"[PRESUPUESTO AGOTADO] Quedan {restante:.0f}s de los {PRESUPUESTO_IA_TOTAL}s.")
-                break
-            limite_p = min(MAX_SEGUNDOS_PROVEEDOR, int(restante))
-            t_prov = time.monotonic()
-            try:
-                print(
-                    f"Intentando {p['nombre']} ({p['model']}, "
-                    f"max_tokens={MAX_TOKENS_SALIDA}, limite={limite_p}s)..."
-                )
-                candidato = llamar_ia(p, system_prompt, user_prompt, MAX_TOKENS_SALIDA, limite_p)
-                ok, detalle = validar_edicion_extensa(candidato, tipo_edicion)
-                if not ok:
-                    print(f"[RECHAZADO {p['nombre']} tras {time.monotonic() - t_prov:.1f}s] {detalle}")
-                    continue
-                raw_edicion = candidato
-                print(f"Éxito con {p['nombre']} en {time.monotonic() - t_prov:.1f}s ({detalle}).")
-                break
-            except ErrorPermanenteIA as exc:
-                print(f"[DESCARTADO {p['nombre']} tras {time.monotonic() - t_prov:.1f}s] {exc}")
-                descartados.add(p["nombre"])
-            except Exception as exc:
-                print(f"[FALLO {p['nombre']} tras {time.monotonic() - t_prov:.1f}s] {exc}")
-
-        if raw_edicion is not None:
-            break
-
-        if not any(p["nombre"] not in descartados for p in proveedores):
-            print("[SIN PROVEEDORES ACTIVOS] No quedan proveedores válidos para reintentar.")
-            break
-
-        restante = PRESUPUESTO_IA_TOTAL - (time.monotonic() - t_inicio_ia)
-        if restante < 45:
-            print(f"[PRESUPUESTO AGOTADO] Quedan {restante:.0f}s; finalizando reintentos.")
-            break
-
-        espera_base = ESPERAS_RONDAS[min(ronda - 1, len(ESPERAS_RONDAS) - 1)]
-        espera = min(espera_base, int(restante - 90)) if restante > 120 else 30
-        if espera <= 0:
-            break
-        print(
-            f"Esperando {espera}s ({espera / 60:.1f} min) antes de la ronda {ronda + 1} "
-            f"(quedan {restante / 60:.1f} min)..."
-        )
-        time.sleep(espera)
+        except Exception as exc:
+            print(f"[FALLO {p['nombre']} tras {time.monotonic() - t_prov:.1f}s] {exc}")
 
     if raw_edicion is None:
         print(
-            "No se logró generar una edición válida tras el tiempo máximo de reintentos. "
+            "Ningún proveedor generó una edición válida en esta pasada. "
             "Se conserva data/latest.json y data/archivo/index.json sin cambios.",
             file=sys.stderr,
         )
