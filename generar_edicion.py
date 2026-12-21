@@ -237,7 +237,7 @@ def recolectar_feeds() -> dict:
             items_feed = []
             for e in (parsed.entries or [])[:8]:
                 titulo = limpiar_html(e.get("title", ""), 120)
-                resumen = limpiar_html(e.get("summary") or e.get("description") or "", 160)
+                resumen = limpiar_html(e.get("summary") or e.get("description") or "", 120)
                 fecha = (e.get("published") or e.get("updated") or "").strip()[:28]
                 if not titulo:
                     continue
@@ -266,7 +266,7 @@ def recolectar_feeds() -> dict:
 
     # Reparto intercalado (round-robin) para que ningún medio monopolice el cupo
     return {
-        "general": intercalar(grupos_general, 12),
+        "general": intercalar(grupos_general, 10),
         "deportes": intercalar(grupos_deportes, 10),
     }
 
@@ -457,8 +457,12 @@ def construir_prompts(
         "10. SIN DATOS INVENTADOS EN COLUMNAS NI TRIVIA: en 'notaLigera' escribe una reflexión cultural o estampa cotidiana conectada "
         "con la temporada o los temas del día, sin inventar noticias con familias, edades o estadísticas sin fuente. "
         "En 'limitesConocimiento.cita' no pongas años ni títulos bibliográficos si no estás totalmente seguro; prefiere una idea conceptual clara. "
-        "En 'trivia' usa únicamente hechos comprobables y evita mitos populares falsos."
-    )
+        "En 'trivia' usa únicamente hechos comprobables y evita mitos populares falsos.\n"
+        "11. FILTRO EDITORIAL: en 'noticias.articulos' evita publirreportajes, ofertas, guías de compra o FAQ de productos/marcas. "
+        "En 'deportes' no trates rumores como salidas confirmadas ni repitas un mismo partido con nombres distintos "
+        "(por ejemplo, Rayadas y Monterrey Femenil son el mismo equipo).\n"
+        "12. JSON LIMPIO: cierra cada lista antes de abrir la siguiente clave; nunca metas 'apunteEditorial' dentro de 'parrafos'."
+ )
 
     if tipo_edicion == "dominical":
         instruccion_tipo = (
@@ -738,7 +742,7 @@ def ensamblar_edicion(
             continue
         autor = a.get("autor") if a.get("autor") in ("Zibix", "Kragor") else "Zibix"
         art = {
-            "destacado": bool(a.get("destacado", i == 0)),
+            "destacado": i == 0,
             "categoria": str(a.get("categoria") or "Actualidad"),
             "autor": autor,
             "titulo": str(a["titulo"]),
@@ -752,7 +756,7 @@ def ensamblar_edicion(
                 if isinstance(s, dict)
             ],
             "remate": str(a.get("remate") or ""),
-            "fuente": str(a.get("fuente") or "Redacción"),
+            "fuente": str(a.get("fuente") or "Redacción").split("|")[0].strip(),
             "imagen": None,
         }
         if art["destacado"]:
@@ -845,19 +849,34 @@ def ensamblar_edicion(
     if isinstance(lim.get("relacionado"), dict):
         limites["relacionado"] = validar_enlace(lim["relacionado"], archivos_validos, "#noticias")
 
-    nl = raw.get("notaLigera") or {}
-    nota_ligera = {
-        "categoria": str(nl.get("categoria") or "Columna cultural"),
-        "titulo": str(nl.get("titulo") or "Apunte al cierre"),
-        "autor": "Kragor",
-        "imagen": None,
-        "parrafos": [str(p) for p in (nl.get("parrafos") or []) if str(p).strip()],
-        "apunteEditorial": {
-            "etiqueta": str(((nl.get("apunteEditorial") or {}).get("etiqueta")) or "Dato al margen"),
-            "texto": str(((nl.get("apunteEditorial") or {}).get("texto")) or ""),
-            "autor": "Kragor",
-        },
-    }
+ nl = raw.get("notaLigera") or {}
+ nl_apunte = nl.get("apunteEditorial") or {}
+ nl_apunte_texto = str(nl_apunte.get("texto") or "").strip()
+ nl_parrafos = []
+ for p in nl.get("parrafos") or []:
+     s = str(p).strip()
+     if not s or s in ("apunteEditorial", ":"):
+         continue
+     if s.startswith("{") and "etiqueta" in s and "texto" in s:
+         if not nl_apunte_texto:
+             m = re.search(r"""['"]texto['"]\s*:\s*(['"])(.*?)\1\s*(?:,|})""", s)
+             if m:
+                 nl_apunte_texto = m.group(2).strip()
+         continue
+     nl_parrafos.append(s)
+
+ nota_ligera = {
+     "categoria": str(nl.get("categoria") or "Columna cultural"),
+     "titulo": str(nl.get("titulo") or "Apunte al cierre"),
+     "autor": "Kragor",
+     "imagen": None,
+     "parrafos": nl_parrafos,
+     "apunteEditorial": {
+         "etiqueta": str(nl_apunte.get("etiqueta") or "Dato al margen"),
+         "texto": nl_apunte_texto,
+         "autor": "Kragor",
+     },
+ }
 
     tr = raw.get("trivia") or {}
     trivia = {
