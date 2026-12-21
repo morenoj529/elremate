@@ -22,8 +22,10 @@ FEEDS_PATH = ROOT / "feeds.json"
 LAT_MOCHIS = 25.7905
 LON_MOCHIS = -108.9901
 
-MAX_SEGUNDOS_PROVEEDOR = 90
-PRESUPUESTO_IA_TOTAL = 420
+MAX_TOKENS_SALIDA = 16000
+MAX_SEGUNDOS_PROVEEDOR = 150
+PRESUPUESTO_IA_TOTAL = 3600  # 1 hora intentando
+ESPERAS_RONDAS = [120, 180, 300, 420, 600]  # 2, 3, 5, 7 y luego 10 min
 
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (compatible; ElRemateBot/1.0)"
@@ -90,6 +92,10 @@ ACOTACIONES_RE = re.compile(
 )
 
 
+class ErrorPermanenteIA(RuntimeError):
+    """Error que no se resolverá reintentando (clave inválida, modelo inexistente, etc.)."""
+
+
 def limpiar_html(texto: str, max_len: int = 400) -> str:
     limpio = html.unescape(texto or "")
     limpio = re.sub(r"<[^>]+>", " ", limpio)
@@ -108,6 +114,10 @@ def limpiar_acotaciones(obj):
     if isinstance(obj, dict):
         return {k: limpiar_acotaciones(v) for k, v in obj.items()}
     return obj
+
+
+def contar_palabras(texto: str) -> int:
+    return len(re.findall(r"\S+", str(texto or "")))
 
 
 def determinar_tipo_edicion(now_local: dt.datetime) -> str:
@@ -361,10 +371,11 @@ def listar_archivos_referenciables(prev_latest: dict | None, index_list: list[di
 
 
 def construir_proveedores() -> list[dict]:
+    # Solo proveedores de calidad equivalente en modo extenso (sin Groq compacto)
     grupos = [
         ("GOOGLE", "AI_API_KEY_PRIMARY", "AI_BASE_URL_PRIMARY", "AI_MODEL_PRIMARY"),
         ("OPENROUTER", "AI_API_KEY_OPENROUTER", "AI_BASE_URL_OPENROUTER", "AI_MODEL_OPENROUTER"),
-        ("GROQ", "AI_API_KEY_FALLBACK", "AI_BASE_URL_FALLBACK", "AI_MODEL_FALLBACK"),
+        ("SAMBANOVA", "AI_API_KEY_SAMBANOVA", "AI_BASE_URL_SAMBANOVA", "AI_MODEL_SAMBANOVA"),
     ]
     proveedores = []
     for etiqueta, k_key, k_url, k_models in grupos:
@@ -429,7 +440,6 @@ def llamar_ia(
         headers["HTTP-Referer"] = "[https://el-remate.local](https://el-remate.local)"
         headers["X-Title"] = "El remate"
 
-    es_groq = "api.groq.com" in url_lower
     es_google = "generativelanguage.googleapis.com" in url_lower
     payload_base = {
         "model": proveedor["model"],
@@ -441,7 +451,7 @@ def llamar_ia(
         "max_tokens": max_tokens,
     }
 
-    if es_groq or es_google:
+    if es_google:
         intentos = [
             (True, "low"),
             (False, "low"),
@@ -458,7 +468,7 @@ def llamar_ia(
     ultimo_error = "No se obtuvo respuesta utilizable del proveedor."
     for usar_json_mode, esfuerzo in intentos:
         restante = limite_seg - (time.monotonic() - t_inicio_prov)
-        if restante < 10:
+        if restante < 15:
             raise TimeoutError(f"Se agotaron los {limite_seg}s asignados al proveedor.")
 
         payload = dict(payload_base)
@@ -471,6 +481,8 @@ def llamar_ia(
         if status_code >= 400:
             detalle = cuerpo.strip().replace("\n", " ")[:400]
             ultimo_error = f"HTTP {status_code}: {detalle}"
+            if status_code in (401, 403, 404):
+                raise ErrorPermanenteIA(ultimo_error)
             if status_code == 400:
                 print(f"[REINTENTO {proveedor['nombre']}] json_mode={usar_json_mode}, effort={esfuerzo} -> {ultimo_error}")
                 continue
@@ -501,11 +513,70 @@ def llamar_ia(
                 f"fin: {finish_reason}{extra_m}"
             )
         if finish_reason == "length":
-            print(f"[AVISO {proveedor['nombre']}] La respuesta alcanzó max_tokens y pudo quedar cortada.")
+            raise RuntimeError("Respuesta cortada por alcanzar max_tokens (finish_reason=length).")
         contenido = (choice.get("message") or {}).get("content") or ""
         return extraer_json(contenido)
 
     raise RuntimeError(ultimo_error)
+
+
+def validar_edicion_extensa(raw: dict, tipo_edicion: str) -> tuple[bool, str]:
+    """Verifica que la edición tenga la extensión y secciones esperadas."""
+    if not isinstance(raw, dict):
+        return False, "La respuesta no es un objeto JSON."
+
+    ap_p = [p for p in ((raw.get("apertura") or {}).get("parrafos") or []) if str(p).strip()]
+    if len(ap_p) < 3:
+        return False, f"apertura solo tiene {len(ap_p)} párrafo(s)."
+
+    arts = [
+        a for a in ((raw.get("noticias") or {}).get("articulos") or [])
+        if isinstance(a, dict) and a.get("titulo")
+    ]
+    min_arts = 3 if tipo_edicion == "dominical" else 4
+    if len(arts) < min_arts:
+        return False, f"noticias solo tiene {len(arts)} artículo(s); se esperan {min_arts}."
+    for i, a in enumerate(arts, start=1):
+        secs = [
+            s for s in (a.get("secciones") or [])
+            if isinstance(s, dict) and any(str(p).strip() for p in (s.get("parrafos") or []))
+        ]
+        if len(secs) < 2:
+            return False, f"el artículo {i} solo tiene {len(secs)} subsección(es) con texto."
+
+    dep_p = [
+        p for p in (((raw.get("deportes") or {}).get("cronica") or {}).get("parrafos") or [])
+        if str(p).strip()
+    ]
+    if len(dep_p) < 3:
+        return False, f"deportes.cronica solo tiene {len(dep_p)} párrafo(s)."
+
+    lim = raw.get("limitesConocimiento") or {}
+    lim_p = [p for p in (lim.get("parrafos") or []) if str(p).strip()]
+    if len(lim_p) < 3:
+        return False, f"limitesConocimiento solo tiene {len(lim_p)} párrafo(s)."
+    if not (lim.get("puntos") or []):
+        return False, "limitesConocimiento no incluye 'puntos'."
+
+    nl_p = [p for p in ((raw.get("notaLigera") or {}).get("parrafos") or []) if str(p).strip()]
+    if len(nl_p) < 2:
+        return False, f"notaLigera solo tiene {len(nl_p)} párrafo(s)."
+
+    tr = raw.get("trivia") or {}
+    if not str(tr.get("pregunta") or "").strip() or not str(tr.get("respuesta") or "").strip():
+        return False, "trivia incompleta."
+
+    total_palabras = sum(contar_palabras(p) for p in ap_p + dep_p + lim_p + nl_p)
+    for a in arts:
+        total_palabras += contar_palabras(a.get("resumen"))
+        for s in a.get("secciones") or []:
+            if isinstance(s, dict):
+                total_palabras += sum(contar_palabras(p) for p in (s.get("parrafos") or []))
+
+    if total_palabras < 1800:
+        return False, f"texto total demasiado corto ({total_palabras} palabras; mínimo 1800)."
+
+    return True, f"{total_palabras} palabras"
 
 
 def construir_prompts(
@@ -517,7 +588,6 @@ def construir_prompts(
     referenciables: list[dict],
     iso_week: int,
     tema_limites: tuple[str, str],
-    compacto: bool = False,
 ) -> tuple[str, str]:
     area_limites, enfoque_limites = tema_limites
 
@@ -543,194 +613,105 @@ def construir_prompts(
 
     foco_clima = "esta noche y mañana" if tipo_edicion == "vespertina" else "las próximas horas de hoy"
 
-    if compacto:
-        # Versión reducida pensada para Groq (límite de 8,000 TPM)
-        if tipo_edicion == "dominical":
-            instruccion_tipo = (
-                "EDICIÓN DOMINICAL (COMPACTA):\n"
-                "- apertura: 3 párrafos (35–50 palabras c/u).\n"
-                "- noticias.articulos: 2 notas (2 subsecciones, 1 párrafo de 45–60 palabras c/u).\n"
-                "- deportes.cronica: 2–3 párrafos (35–55 palabras c/u).\n"
-                "- limitesConocimiento: 4 párrafos (45–60 palabras c/u), 3 puntos y 2 preguntas abiertas.\n"
-                "- notaLigera: 2–3 párrafos (35–50 palabras c/u)."
-            )
-        else:
-            instruccion_tipo = (
-                f"EDICIÓN {tipo_edicion.upper()} (COMPACTA):\n"
-                "- apertura: 3 párrafos (35–50 palabras c/u).\n"
-                "- noticias.articulos: exactamente 3 notas (resumen de 1–2 oraciones, 2 subsecciones de 1 párrafo de 45–60 palabras c/u, remate y opinión).\n"
-                "- deportes.cronica: 2–3 párrafos (35–55 palabras c/u).\n"
-                "- limitesConocimiento: 3 párrafos (40–55 palabras c/u), 2–3 puntos y 2 preguntas abiertas.\n"
-                "- notaLigera: 2–3 párrafos (35–50 palabras c/u).\n"
-                f"- clima.nota: 50–70 palabras enfocado en {foco_clima} en Los Mochis."
-            )
-
-        esquema = {
-            "apertura": {
-                "titulo": "str",
-                "bajada": "str",
-                "parrafos": ["str", "str", "str"],
-                "apunteEditorial": {"etiqueta": "Apunte editorial", "texto": "str", "autor": "Kragor"},
-                "relacionado": {"etiqueta": "En este número", "texto": "str", "seccion": "#noticias"},
-            },
-            "enSeguimiento": [
-                {"nota": "Serie semanal:", "titulo": "título corto (máx. 8 palabras)", "seccion": "#limites"},
-                {"nota": "str", "titulo": "título corto", "seccion": "#noticias"},
-            ],
-            "clima": {"nota": "str"},
-            "noticias": {
-                "titulo": "Noticias y artículos",
-                "introduccion": "1 oración",
-                "articulos": [
-                    {
-                        "destacado": True,
-                        "categoria": "Tecnología|Ciencia|Sociedad",
-                        "autor": "Zibix|Kragor",
-                        "titulo": "str",
-                        "resumen": "str",
-                        "secciones": [
-                            {"subtitulo": "str", "parrafos": ["str"]},
-                            {"subtitulo": "str", "parrafos": ["str"]},
-                        ],
-                        "remate": "str",
-                        "apunteEditorial": {"etiqueta": "Opinión", "texto": "str", "autor": "Zibix|Kragor"},
-                        "fuente": "nombre exacto del medio",
-                        "relacionado": {"texto": "str", "seccion": "#portada"},
-                        "imagen": None,
-                    }
-                ],
-            },
-            "deportes": {
-                "cronica": {"titulo": "str", "parrafos": ["str", "str"]},
-                "resultados": [],
-                "proximos": [],
-                "apunteCronista": {"etiqueta": "Apunte del cronista", "texto": "str", "autor": "Vrak"},
-                "relacionado": {"texto": "str", "seccion": "#portada"},
-            },
-            "limitesConocimiento": {
-                "titulo": "str",
-                "subtitulo": "str",
-                "parrafos": ["str", "str", "str"],
-                "cita": "str",
-                "puntos": [{"titulo": "str", "descripcion": "str"}],
-                "preguntasAbiertas": {"titulo": "Preguntas abiertas", "texto": "str"},
-                "relacionado": {"texto": "str", "seccion": "#noticias"},
-            },
-            "notaLigera": {
-                "categoria": "Columna cultural",
-                "titulo": "str",
-                "parrafos": ["str", "str"],
-                "apunteEditorial": {"etiqueta": "Dato al margen", "texto": "str", "autor": "Kragor"},
-            },
-            "trivia": {"pregunta": "str", "respuesta": "str", "nota": "str"},
-        }
-        items_gen = noticias_raw["general"][:10]
-        items_dep = noticias_raw["deportes"][:8]
-        max_res = 120
+    if tipo_edicion == "dominical":
+        num_art = 3
+        parr_lim = 6
+        instruccion_tipo = (
+            "EDICIÓN DOMINICAL EXTENSA (respeta los largos mínimos, no resumas):\n"
+            "- apertura: 4 párrafos desarrollados (85–115 palabras c/u) + apunteEditorial de 2–3 oraciones.\n"
+            "- noticias.articulos: exactamente 3 notas amplias variando medios/categorías. Cada nota: resumen (45–60 palabras), "
+            "3 subsecciones con 2 párrafos sólidos por subsección (80–110 palabras c/párrafo), remate (1–2 oraciones) y apunteEditorial (2–3 oraciones).\n"
+            "- deportes.cronica: 4 párrafos (80–110 palabras c/u) priorizando Liga MX y clubes seguidos + apunteCronista (2–3 oraciones).\n"
+            "- limitesConocimiento: ensayo central de 6 párrafos profundos (105–135 palabras c/u), 4 puntos (2–3 oraciones c/u) y preguntasAbiertas con 3 preguntas desarrolladas.\n"
+            "- notaLigera: columna extensa de 4 párrafos (80–110 palabras c/u) + apunteEditorial (2–3 oraciones).\n"
+            f"- clima.nota: 90–120 palabras enfocadas en {foco_clima} en Los Mochis.\n"
+            "- trivia.nota: 2–3 oraciones claras y comprobables."
+        )
     else:
-        # Edición completa para Google y OpenRouter (sin el cuello de botella de Groq)
-        if tipo_edicion == "dominical":
-            num_art = 3
-            parr_lim = 6
-            instruccion_tipo = (
-                "EDICIÓN DOMINICAL EXTENSA (respeta los largos mínimos, no resumas):\n"
-                "- apertura: 4 párrafos desarrollados (85–115 palabras c/u) + apunteEditorial de 2–3 oraciones.\n"
-                "- noticias.articulos: exactamente 3 notas amplias variando medios/categorías. Cada nota: resumen (45–60 palabras), "
-                "3 subsecciones con 2 párrafos sólidos por subsección (80–110 palabras c/párrafo), remate (1–2 oraciones) y apunteEditorial (2–3 oraciones).\n"
-                "- deportes.cronica: 4 párrafos (80–110 palabras c/u) priorizando Liga MX y clubes seguidos + apunteCronista (2–3 oraciones).\n"
-                "- limitesConocimiento: ensayo central de 6 párrafos profundos (105–135 palabras c/u), 4 puntos (2–3 oraciones c/u) y preguntasAbiertas con 3 preguntas desarrolladas.\n"
-                "- notaLigera: columna extensa de 4 párrafos (80–110 palabras c/u) + apunteEditorial (2–3 oraciones).\n"
-                f"- clima.nota: 90–120 palabras enfocadas en {foco_clima} en Los Mochis.\n"
-                "- trivia.nota: 2–3 oraciones claras y comprobables."
-            )
-        else:
-            num_art = 4
-            parr_lim = 4
-            instruccion_tipo = (
-                f"EDICIÓN {tipo_edicion.upper()} EXTENSA (respeta los largos mínimos, no entregues notas breves):\n"
-                "- apertura: 4 párrafos desarrollados (80–110 palabras c/u) centrados en los temas que SÍ aparecen en noticias y deportes + apunteEditorial de 2–3 oraciones.\n"
-                "- noticias.articulos: exactamente 4 notas amplias variando medios y categorías. Cada nota: resumen (45–60 palabras), "
-                "3 subsecciones con 2 párrafos sólidos por subsección (80–110 palabras c/párrafo; ~500–650 palabras por artículo), "
-                "remate (1–2 oraciones) y apunteEditorial (2–3 oraciones).\n"
-                "- deportes.cronica: 4 párrafos (80–110 palabras c/u) priorizando Liga MX y clubes seguidos (América, Real Madrid, Brighton) + apunteCronista (2–3 oraciones).\n"
-                "- limitesConocimiento: 4 párrafos sustanciosos (95–130 palabras c/u), 3–4 puntos (2–3 oraciones c/u) y preguntasAbiertas con 3 preguntas desarrolladas.\n"
-                "- notaLigera: columna cultural de 4 párrafos (80–110 palabras c/u) + apunteEditorial (2–3 oraciones).\n"
-                f"- clima.nota: 90–120 palabras enfocadas en {foco_clima} en Los Mochis.\n"
-                "- trivia.nota: 2–3 oraciones claras y comprobables."
-            )
+        num_art = 4
+        parr_lim = 4
+        instruccion_tipo = (
+            f"EDICIÓN {tipo_edicion.upper()} EXTENSA (respeta los largos mínimos, no entregues notas breves):\n"
+            "- apertura: 4 párrafos desarrollados (80–110 palabras c/u) centrados en los temas que SÍ aparecen en noticias y deportes + apunteEditorial de 2–3 oraciones.\n"
+            "- noticias.articulos: exactamente 4 notas amplias variando medios y categorías. Cada nota: resumen (45–60 palabras), "
+            "3 subsecciones con 2 párrafos sólidos por subsección (80–110 palabras c/párrafo; ~500–650 palabras por artículo), "
+            "remate (1–2 oraciones) y apunteEditorial (2–3 oraciones).\n"
+            "- deportes.cronica: 4 párrafos (80–110 palabras c/u) priorizando Liga MX y clubes seguidos (América, Real Madrid, Brighton) + apunteCronista (2–3 oraciones).\n"
+            "- limitesConocimiento: 4 párrafos sustanciosos (95–130 palabras c/u), 3–4 puntos (2–3 oraciones c/u) y preguntasAbiertas con 3 preguntas desarrolladas.\n"
+            "- notaLigera: columna cultural de 4 párrafos (80–110 palabras c/u) + apunteEditorial (2–3 oraciones).\n"
+            f"- clima.nota: 90–120 palabras enfocadas en {foco_clima} en Los Mochis.\n"
+            "- trivia.nota: 2–3 oraciones claras y comprobables."
+        )
 
-        esquema = {
-            "apertura": {
-                "titulo": "str",
-                "bajada": "str (2 oraciones)",
-                "parrafos": ["str (80-110 palabras)", "str (80-110 palabras)", "str (80-110 palabras)", "str (80-110 palabras)"],
-                "apunteEditorial": {"etiqueta": "Apunte editorial", "texto": "str (2-3 oraciones)", "autor": "Kragor"},
-                "relacionado": {"etiqueta": "En este número", "texto": "str", "seccion": "#noticias"},
-            },
-            "enSeguimiento": [
-                {"nota": "Serie semanal:", "titulo": "título corto (máx. 8 palabras)", "seccion": "#limites"},
-                {"nota": "str", "titulo": "título corto", "seccion": "#noticias"},
-                {"nota": "str", "titulo": "título corto", "seccion": "#deportes"},
-            ],
-            "clima": {"nota": "str (90-120 palabras)"},
-            "noticias": {
-                "titulo": "Noticias y artículos",
-                "introduccion": "1-2 oraciones",
-                "articulos": [
-                    {
-                        "destacado": True,
-                        "categoria": "Tecnología|Ciencia|Sociedad",
-                        "autor": "Zibix|Kragor",
-                        "titulo": "str",
-                        "resumen": "str (45-60 palabras)",
-                        "secciones": [
-                            {"subtitulo": "str", "parrafos": ["str (80-110 palabras)", "str (80-110 palabras)"]},
-                            {"subtitulo": "str", "parrafos": ["str (80-110 palabras)", "str (80-110 palabras)"]},
-                            {"subtitulo": "str", "parrafos": ["str (80-110 palabras)", "str (80-110 palabras)"]},
-                        ],
-                        "remate": "str (1-2 oraciones)",
-                        "apunteEditorial": {"etiqueta": "Opinión", "texto": "str (2-3 oraciones)", "autor": "Zibix|Kragor"},
-                        "fuente": "nombre exacto del medio",
-                        "relacionado": {"texto": "str", "seccion": "#portada"},
-                        "imagen": None,
-                    }
-                ],
-                "_nota_cantidad": f"Generar exactamente {num_art} objetos completos con esta misma extensión dentro de 'articulos' (no incluir esta clave '_nota_cantidad').",
-            },
-            "deportes": {
-                "cronica": {
+    esquema = {
+        "apertura": {
+            "titulo": "str",
+            "bajada": "str (2 oraciones)",
+            "parrafos": ["str (80-110 palabras)", "str (80-110 palabras)", "str (80-110 palabras)", "str (80-110 palabras)"],
+            "apunteEditorial": {"etiqueta": "Apunte editorial", "texto": "str (2-3 oraciones)", "autor": "Kragor"},
+            "relacionado": {"etiqueta": "En este número", "texto": "str", "seccion": "#noticias"},
+        },
+        "enSeguimiento": [
+            {"nota": "Serie semanal:", "titulo": "título corto (máx. 8 palabras)", "seccion": "#limites"},
+            {"nota": "str", "titulo": "título corto", "seccion": "#noticias"},
+            {"nota": "str", "titulo": "título corto", "seccion": "#deportes"},
+        ],
+        "clima": {"nota": "str (90-120 palabras)"},
+        "noticias": {
+            "titulo": "Noticias y artículos",
+            "introduccion": "1-2 oraciones",
+            "articulos": [
+                {
+                    "destacado": True,
+                    "categoria": "Tecnología|Ciencia|Sociedad",
+                    "autor": "Zibix|Kragor",
                     "titulo": "str",
-                    "parrafos": ["str (80-110 palabras)", "str (80-110 palabras)", "str (80-110 palabras)", "str (80-110 palabras)"],
-                },
-                "resultados": [],
-                "proximos": [],
-                "apunteCronista": {"etiqueta": "Apunte del cronista", "texto": "str (2-3 oraciones)", "autor": "Vrak"},
-                "relacionado": {"texto": "str", "seccion": "#portada"},
-            },
-            "limitesConocimiento": {
-                "titulo": "str",
-                "subtitulo": "str",
-                "parrafos": [f"str ({'105-135' if tipo_edicion == 'dominical' else '95-130'} palabras)" for _ in range(parr_lim)],
-                "cita": "str",
-                "puntos": [
-                    {"titulo": "str", "descripcion": "str (2-3 oraciones)"},
-                    {"titulo": "str", "descripcion": "str (2-3 oraciones)"},
-                    {"titulo": "str", "descripcion": "str (2-3 oraciones)"},
-                ],
-                "preguntasAbiertas": {"titulo": "Preguntas abiertas", "texto": "str (3 preguntas desarrolladas)"},
-                "relacionado": {"texto": "str", "seccion": "#noticias"},
-            },
-            "notaLigera": {
-                "categoria": "Columna cultural",
+                    "resumen": "str (45-60 palabras)",
+                    "secciones": [
+                        {"subtitulo": "str", "parrafos": ["str (80-110 palabras)", "str (80-110 palabras)"]},
+                        {"subtitulo": "str", "parrafos": ["str (80-110 palabras)", "str (80-110 palabras)"]},
+                        {"subtitulo": "str", "parrafos": ["str (80-110 palabras)", "str (80-110 palabras)"]},
+                    ],
+                    "remate": "str (1-2 oraciones)",
+                    "apunteEditorial": {"etiqueta": "Opinión", "texto": "str (2-3 oraciones)", "autor": "Zibix|Kragor"},
+                    "fuente": "nombre exacto del medio",
+                    "relacionado": {"texto": "str", "seccion": "#portada"},
+                    "imagen": None,
+                }
+            ],
+            "_nota_cantidad": f"Generar exactamente {num_art} objetos completos con esta misma extensión dentro de 'articulos' (no incluir esta clave '_nota_cantidad').",
+        },
+        "deportes": {
+            "cronica": {
                 "titulo": "str",
                 "parrafos": ["str (80-110 palabras)", "str (80-110 palabras)", "str (80-110 palabras)", "str (80-110 palabras)"],
-                "apunteEditorial": {"etiqueta": "Dato al margen", "texto": "str (2-3 oraciones)", "autor": "Kragor"},
             },
-            "trivia": {"pregunta": "str", "respuesta": "str", "nota": "str (2-3 oraciones)"},
-        }
-        items_gen = noticias_raw["general"]
-        items_dep = noticias_raw["deportes"]
-        max_res = 400
+            "resultados": [],
+            "proximos": [],
+            "apunteCronista": {"etiqueta": "Apunte del cronista", "texto": "str (2-3 oraciones)", "autor": "Vrak"},
+            "relacionado": {"texto": "str", "seccion": "#portada"},
+        },
+        "limitesConocimiento": {
+            "titulo": "str",
+            "subtitulo": "str",
+            "parrafos": [f"str ({'105-135' if tipo_edicion == 'dominical' else '95-130'} palabras)" for _ in range(parr_lim)],
+            "cita": "str",
+            "puntos": [
+                {"titulo": "str", "descripcion": "str (2-3 oraciones)"},
+                {"titulo": "str", "descripcion": "str (2-3 oraciones)"},
+                {"titulo": "str", "descripcion": "str (2-3 oraciones)"},
+            ],
+            "preguntasAbiertas": {"titulo": "Preguntas abiertas", "texto": "str (3 preguntas desarrolladas)"},
+            "relacionado": {"texto": "str", "seccion": "#noticias"},
+        },
+        "notaLigera": {
+            "categoria": "Columna cultural",
+            "titulo": "str",
+            "parrafos": ["str (80-110 palabras)", "str (80-110 palabras)", "str (80-110 palabras)", "str (80-110 palabras)"],
+            "apunteEditorial": {"etiqueta": "Dato al margen", "texto": "str (2-3 oraciones)", "autor": "Kragor"},
+        },
+        "trivia": {"pregunta": "str", "respuesta": "str", "nota": "str (2-3 oraciones)"},
+    }
 
     archivos_txt = json.dumps(referenciables, ensure_ascii=False) if referenciables else "[]"
 
@@ -740,8 +721,8 @@ def construir_prompts(
         f"TEMA LÍMITES (Semana {iso_week}): {area_limites} — {enfoque_limites}\n\n"
         f"CLIMA OPEN-METEO:\n{formatear_clima(clima)}\n\n"
         f"ARCHIVOS_DISPONIBLES: {archivos_txt}\n\n"
-        f"RSS GENERALES (Formato -> Fuente (categoría): Titular — Resumen):\n{formatear_titulares(items_gen, max_res)}\n\n"
-        f"RSS DEPORTES:\n{formatear_titulares(items_dep, max_res)}\n\n"
+        f"RSS GENERALES (Formato -> Fuente (categoría): Titular — Resumen):\n{formatear_titulares(noticias_raw['general'], 400)}\n\n"
+        f"RSS DEPORTES:\n{formatear_titulares(noticias_raw['deportes'], 400)}\n\n"
         f"Completa todas las secciones del JSON respetando la cantidad de párrafos y palabras indicada:\n"
         f"{json.dumps(esquema, ensure_ascii=False)}"
     )
@@ -766,88 +747,6 @@ def validar_enlace(obj: dict | None, archivos_validos: set[str], fallback_seccio
     else:
         res["seccion"] = fallback_seccion
     return res
-
-
-def construir_edicion_sin_ia(
-    clima: dict,
-    noticias_raw: dict,
-    referenciables: list[dict],
-    tema_limites: tuple[str, str],
-) -> dict:
-    area, enfoque = tema_limites
-    articulos = []
-    for i, item in enumerate(noticias_raw["general"][:4]):
-        articulos.append({
-            "destacado": i == 0,
-            "categoria": item["categoria"].capitalize(),
-            "autor": "Zibix" if item["categoria"] in ("ciencia", "tecnologia") else "Kragor",
-            "titulo": item["titulo"],
-            "resumen": item["resumen"] or "Nota recuperada directamente de la fuente RSS.",
-            "secciones": [{"subtitulo": "Resumen disponible", "parrafos": [item["resumen"] or item["titulo"]]}],
-            "remate": "Edición breve generada sin redacción automática por indisponibilidad temporal de las APIs.",
-            "fuente": item["fuente"],
-            "imagen": None,
-        })
-
-    dep_parrafos = [
-        f"{d['titulo']} ({d['fuente']})" for d in noticias_raw["deportes"][:4]
-    ] or ["No se recibieron titulares deportivos nuevos en esta pasada."]
-
-    return {
-        "apertura": {
-            "titulo": "Edición de respaldo con datos en directo",
-            "bajada": "Los proveedores de redacción no respondieron en este cierre; publicamos el pronóstico real de Los Mochis y los titulares recibidos.",
-            "parrafos": [
-                "Para no interrumpir la lectura, esta entrega conserva el parte meteorológico verificado y la selección de titulares directos desde las fuentes RSS configuradas.",
-                "La próxima ejecución volverá a intentar la redacción completa en cuanto se restablezca el servicio.",
-            ],
-            "apunteEditorial": {
-                "etiqueta": "Apunte editorial",
-                "texto": "Ante cualquier falla externa, primero el dato verificable y luego la opinión.",
-                "autor": "Kragor",
-            },
-            "relacionado": {"etiqueta": "En este número", "texto": "Ir a noticias y titulares", "seccion": "#noticias"},
-        },
-        "enSeguimiento": [
-            {"nota": "Serie semanal:", "titulo": area, "seccion": "#limites"},
-        ],
-        "clima": {"nota": clima["nota"]},
-        "noticias": {
-            "titulo": "Noticias y artículos",
-            "introduccion": "Selección directa de titulares RSS (modo de respaldo).",
-            "articulos": articulos,
-        },
-        "deportes": {
-            "cronica": {"titulo": "Titulares deportivos del corte", "parrafos": dep_parrafos},
-            "resultados": [],
-            "proximos": [],
-            "apunteCronista": {
-                "etiqueta": "Apunte del cronista",
-                "texto": "Sin redacción extendida en esta pasada; se omiten marcadores no confirmados.",
-                "autor": "Vrak",
-            },
-            "relacionado": {"texto": "Volver a portada", "seccion": "#portada"},
-        },
-        "limitesConocimiento": {
-            "titulo": area,
-            "subtitulo": enfoque,
-            "parrafos": [enfoque],
-            "cita": "Toda buena pregunta sobrevive a los resúmenes breves.",
-            "puntos": [{"titulo": "En pausa editorial", "descripcion": "El desarrollo extenso se retomará en la siguiente ejecución con redacción activa."}],
-            "preguntasAbiertas": {"titulo": "Preguntas abiertas", "texto": "¿Qué parte de este tema merece revisarse con mayor rigor en el próximo número?"},
-        },
-        "notaLigera": {
-            "categoria": "Columna breve",
-            "titulo": "Pausa técnica en la mesa",
-            "parrafos": ["Hay días en que hasta la imprenta sale con lo esencial: clima, titulares y cierre limpio."],
-            "apunteEditorial": {"etiqueta": "Dato al margen", "texto": "El sistema reintentará automáticamente en el siguiente horario.", "autor": "Kragor"},
-        },
-        "trivia": {
-            "pregunta": "¿Qué huso horario fijo mantiene Sinaloa durante todo el año (UTC)?",
-            "respuesta": "UTC-7",
-            "nota": "Sin cambio de horario de verano, los cierres matutino y vespertino mantienen siempre la misma referencia solar.",
-        },
-    }
 
 
 def ensamblar_edicion(
@@ -1085,40 +984,89 @@ def main() -> None:
 
     print(f"Generando {new_id} ({numero_edicion}) | Semana {iso_week} -> {tema_limites[0]}")
 
+    proveedores = construir_proveedores()
+    if not proveedores:
+        print("[ERROR] No hay proveedores configurados (revisa Secrets y Variables en GitHub).", file=sys.stderr)
+        sys.exit(1)
+    print("Proveedores activos:", ", ".join(f"{p['nombre']} ({p['model']})" for p in proveedores))
+
     clima = obtener_clima(now_local, tipo_edicion)
     noticias_raw = recolectar_feeds()
     print(f"RSS cargados -> generales: {len(noticias_raw['general'])}, deportes: {len(noticias_raw['deportes'])}")
 
-    proveedores = construir_proveedores()
+    system_prompt, user_prompt = construir_prompts(
+        tipo_edicion, numero_edicion, fecha_larga, clima,
+        noticias_raw, referenciables, iso_week, tema_limites,
+    )
+
     raw_edicion = None
+    descartados: set[str] = set()
+    ronda = 0
     t_inicio_ia = time.monotonic()
 
-    for p in proveedores:
+    while raw_edicion is None:
+        ronda += 1
+        activos = [p for p in proveedores if p["nombre"] not in descartados]
+        if not activos:
+            print("[SIN PROVEEDORES ACTIVOS] Todos fallaron con errores permanentes (401/403/404).")
+            break
+
+        print(f"\n=== Ronda {ronda} ({len(activos)} proveedor(es) activo(s)) ===")
+        for p in activos:
+            restante = PRESUPUESTO_IA_TOTAL - (time.monotonic() - t_inicio_ia)
+            if restante < 25:
+                print(f"[PRESUPUESTO AGOTADO] Quedan {restante:.0f}s de los {PRESUPUESTO_IA_TOTAL}s.")
+                break
+            limite_p = min(MAX_SEGUNDOS_PROVEEDOR, int(restante))
+            t_prov = time.monotonic()
+            try:
+                print(
+                    f"Intentando {p['nombre']} ({p['model']}, "
+                    f"max_tokens={MAX_TOKENS_SALIDA}, limite={limite_p}s)..."
+                )
+                candidato = llamar_ia(p, system_prompt, user_prompt, MAX_TOKENS_SALIDA, limite_p)
+                ok, detalle = validar_edicion_extensa(candidato, tipo_edicion)
+                if not ok:
+                    print(f"[RECHAZADO {p['nombre']} tras {time.monotonic() - t_prov:.1f}s] {detalle}")
+                    continue
+                raw_edicion = candidato
+                print(f"Éxito con {p['nombre']} en {time.monotonic() - t_prov:.1f}s ({detalle}).")
+                break
+            except ErrorPermanenteIA as exc:
+                print(f"[DESCARTADO {p['nombre']} tras {time.monotonic() - t_prov:.1f}s] {exc}")
+                descartados.add(p["nombre"])
+            except Exception as exc:
+                print(f"[FALLO {p['nombre']} tras {time.monotonic() - t_prov:.1f}s] {exc}")
+
+        if raw_edicion is not None:
+            break
+
+        if not any(p["nombre"] not in descartados for p in proveedores):
+            print("[SIN PROVEEDORES ACTIVOS] No quedan proveedores válidos para reintentar.")
+            break
+
         restante = PRESUPUESTO_IA_TOTAL - (time.monotonic() - t_inicio_ia)
-        if restante < 20:
-            print(f"[PRESUPUESTO AGOTADO] Quedan {restante:.0f}s del presupuesto IA; pasando a respaldo.")
+        if restante < 45:
+            print(f"[PRESUPUESTO AGOTADO] Quedan {restante:.0f}s; finalizando reintentos.")
             break
-        limite_p = min(MAX_SEGUNDOS_PROVEEDOR, int(restante))
-        t_prov = time.monotonic()
-        try:
-            es_groq = "api.groq.com" in p["url"].lower()
-            max_tokens_p = 5000 if es_groq else 16000
-            modo = "compacto" if es_groq else "extenso"
-            system_prompt, user_prompt = construir_prompts(
-                tipo_edicion, numero_edicion, fecha_larga, clima,
-                noticias_raw, referenciables, iso_week, tema_limites,
-                compacto=es_groq,
-            )
-            print(f"Intentando proveedor {p['nombre']} ({p['model']}, modo={modo}, max_tokens={max_tokens_p}, limite={limite_p}s)...")
-            raw_edicion = llamar_ia(p, system_prompt, user_prompt, max_tokens_p, limite_p)
-            print(f"Éxito con {p['nombre']} en {time.monotonic() - t_prov:.1f}s.")
+
+        espera_base = ESPERAS_RONDAS[min(ronda - 1, len(ESPERAS_RONDAS) - 1)]
+        espera = min(espera_base, int(restante - 90)) if restante > 120 else 30
+        if espera <= 0:
             break
-        except Exception as exc:
-            print(f"[FALLO {p['nombre']} tras {time.monotonic() - t_prov:.1f}s] {exc}")
+        print(
+            f"Esperando {espera}s ({espera / 60:.1f} min) antes de la ronda {ronda + 1} "
+            f"(quedan {restante / 60:.1f} min)..."
+        )
+        time.sleep(espera)
 
     if raw_edicion is None:
-        print("Ningún proveedor respondió. Generando edición de respaldo sin IA.")
-        raw_edicion = construir_edicion_sin_ia(clima, noticias_raw, referenciables, tema_limites)
+        print(
+            "No se logró generar una edición válida tras el tiempo máximo de reintentos. "
+            "Se conserva data/latest.json y data/archivo/index.json sin cambios.",
+            file=sys.stderr,
+        )
+        sys.exit(1)
 
     edicion = ensamblar_edicion(
         raw_edicion, new_id, numero_edicion, tipo_edicion,
