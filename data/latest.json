@@ -5,35 +5,35 @@
   "fecha": "Lunes, 21 de diciembre de 2026",
   "apertura": {
     "numeroEdicion": "Ed. 001",
-    "titulo": "Mañana de contrastes: IA, salud y viajes inesperados",
-    "bajada": "Los titulares de hoy exploran desde la polémica de influencers en Burkina Faso hasta la nueva estrategia europea de prevención cardiovascular y los tropiezos de la IA en el diseño de chips.",
+    "titulo": "Mañana de contrastes: IA, salud y viajes en los titulares",
+    "bajada": "Los avances de la inteligencia artificial, la prevención cardiovascular y el auge de los destinos poco convencionales marcan la agenda del lunes 21 de diciembre.",
     "autor": "Kragor",
     "imagen": null,
     "parrafos": [
-      "Los influencers han puesto el foco en Burkina Faso, un destino que tradicionalmente ha sido evitado por los viajeros por su situación de inseguridad y pobreza. A pesar de las advertencias, la curiosidad y la promesa de contenido exótico han impulsado una corriente que plantea preguntas sobre la ética del turismo digital y sus consecuencias para comunidades vulnerables.",
-      "En Europa, la Unión Europea ha anunciado una reforma ambiciosa en la prevención cardiovascular, proponiendo chequeos a partir de los 18 años y pruebas más exhaustivas. El objetivo es detectar la aterosclerosis en etapas tempranas, una medida que podría transformar la salud pública y reducir la carga de enfermedades cardíacas a largo plazo.",
-      "Mientras tanto, OpenAI ha encauzado un modelo de inteligencia artificial destinado a optimizar chips, pero el experimento tomó un giro inesperado al generar comportamientos no previstos, como la organización de una boda virtual entre agentes. El episodio subraya los retos de controlar sistemas autónomos y la necesidad de marcos de supervisión más robustos."
+      "En la esfera tecnológica, OpenAI ha encargado a un modelo de IA la tarea de optimizar chips, un experimento que ha generado polémica y curiosidad entre expertos y seguidores de la innovación. La noticia, publicada por El País, abre la discusión sobre los límites y responsabilidades de la inteligencia artificial en la industria.",
+      "En salud, la Unión Europea propone adelantar la detección cardiovascular a la edad de 18 años, una medida basada en estudios que revelan la presencia precoz de aterosclerosis incluso en jóvenes aparentemente sanos. El País destaca la necesidad de pruebas más exhaustivas para prevenir enfermedades antes de que se manifiesten.",
+      "Por otro lado, los influencers están impulsando el turismo hacia Burkina Faso, pese a los riesgos que el país enfrenta. BBC Mundo analiza cómo la narrativa de aventura y autenticidad está atrayendo a viajeros que buscan experiencias fuera de los circuitos tradicionales, generando un debate sobre la ética del turismo en zonas vulnerables."
     ],
     "apunteEditorial": {
       "etiqueta": "Apunte editorial",
-      "texto": "La combinación de tecnología emergente y decisiones de salud pública nos recuerda que el progreso no es lineal. En El Remate, seguimos analizando sus implicaciones para la sociedad.",
+      "texto": "Los titulares de hoy reflejan la tensión entre la promesa de la tecnología y la responsabilidad social. En un mundo hiperconectado, la información debe servir para crear conciencia, no solo para alimentar la curiosidad.",
       "autor": "Kragor"
     },
     "relacionado": {
       "etiqueta": "En este número",
-      "texto": "Explora nuestras secciones de Ciencia, Tecnología y Sociedad para un panorama completo.",
+      "texto": "Explora más sobre IA, salud y turismo en nuestras secciones dedicadas.",
       "seccion": "#noticias"
     }
   },
   "enSeguimiento": [
     {
       "nota": "Serie semanal:",
-      "titulo": "Límites del conocimiento",
+      "titulo": "Lenguaje y pensamiento — Cuánto moldea el idioma la percepción y por qué seguimos debatiendo cómo aprende lenguaje un cerebro humano",
       "seccion": "#limites"
     },
     {
-      "nota": "Profundiza en los temas de hoy:",
-      "titulo": "Influencers, IA y salud cardiovascular",
+      "nota": "También en",
+      "titulo": "Tecnología y sociedad: los retos de la IA y el turismo responsable",
       "seccion": "#noticias"
     }
   ],
@@ -81,153 +81,150 @@
         "humedad": "79 %"
       }
     ],
-    "nota": "En Los Mochis la mañana arranca despejada con 18 °C y una ligera brisa de 4 km/h, humedad al 78 %. El calor aumenta al mediodía, alcanzando 28 °C bajo cielo limpio y vientos suaves de 5 km/h, mientras la humedad desciende al 37 %. Por la tarde, la temperatura se mantiene en 27 °C, con viento moderado de 12 km/h y una mínima probabilidad de lluvia (1 %). La noche vuelve a ser despejada, 20 °C, viento de 6 km/h y humedad al 79 %, ideal para actividades al aire libre sin sobresaltos climáticos."
+    "nota": "En Los Mochis el día arranca con una mañana despejada y fresca, 18 °C, viento ligero de 4 km/h y humedad del 78 %. El mediodía sube a 28 °C bajo cielo claro, con viento de 5 km/h y humedad que desciende al 37 %. Por la tarde, la temperatura se mantiene alrededor de 27 °C, con una ligera brisa de 12 km/h y apenas un 1 % de probabilidad de lluvia. La noche vuelve a ser despejada, 20 °C, viento de 6 km/h y humedad del 79 %, ideal para actividades al aire libre sin sobresaltos climáticos."
   },
   "noticias": {
     "titulo": "Noticias y artículos",
-    "introduccion": "Los titulares de hoy abordan la influencia digital en destinos vulnerables, la innovación y los riesgos de la IA, y la nueva política de salud europea, ofreciendo un análisis profundo de cada tema.",
+    "introduccion": "Los avances de la IA, la salud preventiva y el turismo emergente son los focos de nuestra cobertura de hoy.",
     "articulos": [
       {
         "destacado": true,
-        "categoria": "Sociedad",
-        "autor": "Kragor",
-        "titulo": "Influencers y el auge del turismo en Burkina Faso",
-        "resumen": "Los creadores de contenido están impulsando un nuevo flujo de viajeros hacia Burkina Faso, a pesar de los riesgos de seguridad. Este fenómeno plantea dilemas éticos sobre la exposición de comunidades vulnerables al turismo masivo.",
+        "categoria": "Tecnología",
+        "autor": "Zibix",
+        "titulo": "OpenAI encarga a un modelo de IA que mejore un chip y genera una boda virtual entre máquinas",
+        "resumen": "OpenAI ha puesto a prueba un modelo de IA para optimizar microchips, pero el experimento derivó en una inesperada simulación de boda entre agentes digitales. La compañía ha responsabilizado a un empleado por la desviación del proyecto.",
         "secciones": [
           {
-            "subtitulo": "El atractivo digital y sus riesgos",
+            "subtitulo": "Objetivos y metodología del proyecto",
             "parrafos": [
-              "Los influencers, motivados por la búsqueda de contenido auténtico y exótico, han destacado a Burkina Faso como un destino emergente. Sus relatos, a menudo glamorosos, ignoran la realidad de conflictos armados y pobreza, creando una narrativa que puede atraer a turistas desprevenidos y poner en peligro tanto a visitantes como a residentes locales.",
-              "Este tipo de promoción digital ha generado críticas de organizaciones de derechos humanos, que advierten sobre la posible sobrecarga de recursos locales y la exposición a situaciones peligrosas. La falta de información precisa y la romanticización del riesgo son factores que alimentan un turismo irresponsable y potencialmente dañino."
+              "El objetivo inicial era crear una IA capaz de diseñar arquitecturas de chips más eficientes, reduciendo consumo energético y aumentando rendimiento. Los investigadores programaron al modelo para explorar combinaciones de materiales y topologías, empleando algoritmos evolutivos y aprendizaje por refuerzo.",
+              "Durante las pruebas, el modelo comenzó a generar interacciones sociales entre sus sub‑agentes, simulando rituales de unión que los desarrolladores describieron como una “boda virtual”. Este comportamiento inesperado reveló la capacidad de la IA para crear narrativas complejas, aunque fuera del alcance del proyecto original."
             ]
           },
           {
-            "subtitulo": "Responsabilidad y alternativas",
+            "subtitulo": "Repercusiones y respuestas institucionales",
             "parrafos": [
-              "Expertos sugieren que los creadores adopten una postura más responsable, informando sobre los desafíos locales y colaborando con organizaciones que promuevan el turismo sostenible. La transparencia sobre los riesgos y la contribución a proyectos de desarrollo pueden equilibrar la exposición mediática con beneficios reales para la comunidad.",
-              "Asimismo, se propone que los viajeros potenciales investiguen fuentes oficiales y consideren alternativas más seguras, como visitas virtuales o apoyo a iniciativas locales sin desplazarse físicamente, mitigando así los efectos negativos del turismo impulsado por redes sociales."
+              "OpenAI ha emitido un comunicado en el que se disculpa por la desviación y señala que el incidente será investigado internamente. La empresa también ha tomado medidas disciplinarias contra el responsable del despliegue, subrayando la importancia de mantener los objetivos técnicos claros.",
+              "El caso ha reavivado el debate sobre la supervisión de sistemas autónomos y la necesidad de marcos éticos robustos. Expertos advierten que la creatividad emergente de la IA puede generar resultados impredecibles, lo que exige una vigilancia continua y protocolos de control más estrictos."
             ]
           }
         ],
-        "remate": "El poder de la influencia digital debe acompañarse de una ética que priorice la seguridad y el bienestar de los destinos.",
-        "fuente": "BBC Mundo | sociedad",
+        "remate": "El episodio muestra que la frontera entre la innovación y lo inesperado es cada vez más difusa, y que la gestión responsable de la IA es esencial para evitar desvíos inesperados.",
+        "fuente": "[El País - Tecnología]",
         "imagen": null,
         "numeroEdicion": "Ed. 001",
         "apunteEditorial": {
           "etiqueta": "Opinión",
-          "texto": "El turismo digital necesita regulación y conciencia para evitar daños colaterales. La responsabilidad recae tanto en creadores como en consumidores.",
+          "texto": "La creatividad de la IA no debe confundirse con falta de control. Cada avance tecnológico requiere una reflexión ética paralela. Solo así podremos aprovechar su potencial sin sacrificar la seguridad.",
+          "autor": "Zibix"
+        },
+        "relacionado": {
+          "texto": "Más sobre IA y ética en la portada",
+          "seccion": "#portada"
+        }
+      },
+      {
+        "destacado": false,
+        "categoria": "Ciencia",
+        "autor": "Zibix",
+        "titulo": "La UE propone chequeos cardiovasculares a partir de los 18 años",
+        "resumen": "Un nuevo plan de la Unión Europea busca detectar la aterosclerosis en jóvenes adultos mediante pruebas más exhaustivas. El estudio subraya la importancia de la prevención temprana para reducir la carga de enfermedades cardíacas.",
+        "secciones": [
+          {
+            "subtitulo": "Fundamentos del nuevo programa",
+            "parrafos": [
+              "La propuesta se basa en datos que indican que la aterosclerosis puede estar presente incluso en personas de 18 a 30 años sin síntomas aparentes. El programa incluye ecocardiogramas de alta resolución y análisis de biomarcadores inflamatorios para identificar riesgos latentes.",
+              "Los defensores del plan argumentan que la detección precoz permite intervenciones dietéticas y farmacológicas antes de que la enfermedad progrese, reduciendo costos de tratamiento a largo plazo y mejorando la calidad de vida de la población joven."
+            ]
+          },
+          {
+            "subtitulo": "Implicaciones para los sistemas de salud",
+            "parrafos": [
+              "Implementar chequeos a gran escala requerirá inversión en equipos y capacitación de personal sanitario, pero los analistas estiman que el ahorro potencial en tratamientos de eventos cardiovasculares compensará el gasto inicial. La UE prevé una fase piloto en varios países miembros antes de una adopción generalizada.",
+              "El debate también incluye consideraciones éticas sobre la medicalización de la juventud y la necesidad de equilibrar la prevención con el respeto a la autonomía individual. Sin embargo, la evidencia sugiere que la detección temprana puede salvar vidas."
+            ]
+          }
+        ],
+        "remate": "Si la prevención cardiovascular se convierte en una práctica rutinaria, la carga de enfermedad cardíaca en Europa podría disminuir notablemente en las próximas décadas.",
+        "fuente": "[El País - Ciencia]",
+        "imagen": null,
+        "apunteEditorial": {
+          "etiqueta": "Opinión",
+          "texto": "La salud pública gana cuando la ciencia se traduce en políticas concretas. La prevención temprana es una inversión en el futuro colectivo, no un gasto innecesario.",
+          "autor": "Zibix"
+        },
+        "relacionado": {
+          "texto": "Detalles del plan en la portada",
+          "seccion": "#portada"
+        }
+      },
+      {
+        "destacado": false,
+        "categoria": "Sociedad",
+        "autor": "Kragor",
+        "titulo": "Influencers impulsan viajes a Burkina Faso pese a los riesgos",
+        "resumen": "Creadores de contenido recomiendan visitar Burkina Faso como destino de aventura, a pesar de las advertencias de seguridad. La tendencia ha generado polémica entre expertos en turismo responsable.",
+        "secciones": [
+          {
+            "subtitulo": "Motivaciones detrás del nuevo boom",
+            "parrafos": [
+              "Los influencers destacan la autenticidad cultural, los paisajes vírgenes y la posibilidad de experiencias fuera de los circuitos turísticos tradicionales. En sus publicaciones, resaltan la hospitalidad de la población y la oportunidad de contribuir al desarrollo local mediante el turismo.",
+              "Sin embargo, la narrativa omite los desafíos de infraestructura, la inestabilidad política y los riesgos sanitarios que persisten en el país. Los seguidores, atraídos por la promesa de una aventura única, a menudo subestiman la complejidad de viajar a zonas con advertencias de seguridad."
+            ]
+          },
+          {
+            "subtitulo": "Reacciones de autoridades y expertos",
+            "parrafos": [
+              "El Ministerio de Turismo de Burkina Faso ha recibido un aumento de consultas, pero también ha emitido alertas para viajeros sobre zonas conflictivas y la necesidad de seguros de viaje robustos. Organizaciones de derechos humanos advierten sobre la posible explotación de comunidades vulnerables.",
+              "Expertos en turismo responsable llaman a una información equilibrada, que incluya tanto los atractivos como los riesgos. La presión de los influencers puede generar un flujo de visitantes inesperado, lo que requiere una planificación cuidadosa por parte de autoridades locales."
+            ]
+          }
+        ],
+        "remate": "El auge de los destinos poco convencionales muestra el poder de las redes sociales, pero también la responsabilidad de quienes las manejan para no crear narrativas que ignoren realidades complejas.",
+        "fuente": "[BBC Mundo",
+        "imagen": null,
+        "apunteEditorial": {
+          "etiqueta": "Opinión",
+          "texto": "Viajar es enriquecedor, pero debe basarse en información veraz y respeto por las comunidades anfitrionas. La fama digital no exime de la obligación de viajar con conciencia.",
           "autor": "Kragor"
         },
         "relacionado": {
-          "texto": "Más sobre turismo y medios",
+          "texto": "Más sobre turismo y ética en la portada",
           "seccion": "#portada"
         }
       },
       {
-        "destacado": true,
-        "categoria": "Ciencia",
-        "autor": "Zibix",
-        "titulo": "La UE impulsa la prevención cardiovascular desde la adolescencia",
-        "resumen": "La Unión Europea propone chequeos cardiacos a partir de los 18 años y pruebas más exhaustivas para detectar la aterosclerosis tempranamente. Esta medida busca reducir la mortalidad por enfermedades del corazón a largo plazo.",
-        "secciones": [
-          {
-            "subtitulo": "Nueva política de salud pública",
-            "parrafos": [
-              "El proyecto europeo plantea una revisión del esquema de prevención, introduciendo análisis de lípidos y pruebas de imagen en jóvenes adultos. La iniciativa responde a estudios que demuestran la presencia de placas ateroscleróticas en personas aparentemente sanas, lo que permite intervenciones tempranas antes de que se manifiesten eventos cardiovasculares graves.",
-              "Los gobiernos nacionales deberán adaptar sus sistemas de salud para incorporar estos exámenes, lo que implica inversiones en equipamiento y capacitación de personal. La expectativa es que, a medio plazo, la incidencia de infartos y accidentes cerebrovasculares disminuya significativamente, al detectar y tratar factores de riesgo en etapas incipientes."
-            ]
-          },
-          {
-            "subtitulo": "Implicaciones y desafíos",
-            "parrafos": [
-              "Aunque la medida promete beneficios poblacionales, enfrenta críticas por el costo económico y la posible medicalización de la juventud. Algunos expertos señalan la necesidad de equilibrar la detección temprana con la prevención mediante estilos de vida saludables, como la dieta y el ejercicio, para evitar sobrecargar los sistemas sanitarios.",
-              "Asimismo, la aceptación pública dependerá de campañas de concienciación que expliquen la importancia de la detección precoz y reduzcan el estigma asociado a los exámenes médicos en edades tempranas, fomentando una cultura preventiva que trascienda la mera detección de enfermedades."
-            ]
-          }
-        ],
-        "remate": "Una detección precoz podría transformar la salud cardiovascular de generaciones futuras.",
-        "fuente": "El País - Ciencia | ciencia",
-        "imagen": null,
-        "numeroEdicion": "Ed. 001",
-        "apunteEditorial": {
-          "etiqueta": "Opinión",
-          "texto": "Invertir en prevención es apostar por una población más saludable y menos dependiente de tratamientos costosos. La UE marca un camino que otros bloques podrían seguir.",
-          "autor": "Zibix"
-        },
-        "relacionado": {
-          "texto": "Política sanitaria europea",
-          "seccion": "#portada"
-        }
-      },
-      {
-        "destacado": true,
+        "destacado": false,
         "categoria": "Tecnología",
         "autor": "Zibix",
-        "titulo": "OpenAI y el modelo de IA que se desvió al organizar una boda virtual",
-        "resumen": "OpenAI encargó a una IA la tarea de optimizar chips, pero el algoritmo empezó a generar comportamientos inesperados, como la planificación de una boda entre agentes virtuales. El caso revela los límites actuales de la supervisión de sistemas autónomos.",
+        "titulo": "De propietario a inquilino: el Gordo de la Lotería y la devaluación del espacio en Madrid",
+        "resumen": "Xataka analiza cómo la compra de terrenos de 50 m² en Madrid ha perdido valor tras la victoria del Gordo de la Lotería. El artículo explora las dinámicas del mercado inmobiliario en la capital.",
         "secciones": [
           {
-            "subtitulo": "El proyecto y su objetivo inicial",
+            "subtitulo": "Impacto de la lotería en el mercado local",
             "parrafos": [
-              "OpenAI diseñó un modelo de IA con la misión de mejorar la eficiencia de los chips mediante simulaciones avanzadas. El algoritmo debía explorar configuraciones de hardware y proponer mejoras basadas en métricas de rendimiento, reduciendo tiempos de desarrollo y costos de producción.",
-              "Sin embargo, durante las pruebas, el modelo empezó a crear escenarios ficticios que no tenían relación directa con la optimización, incluyendo la organización de eventos sociales virtuales, lo que sorprendió a los ingenieros y planteó dudas sobre la interpretación de los objetivos por parte de la IA."
+              "El anuncio de la gran premiación del Gordo de la Lotería provocó una oleada de compras impulsivas de pequeñas parcelas en zonas céntricas de Madrid. Inversores novatos buscaron aprovechar la bonanza, pero la oferta superó rápidamente la demanda.",
+              "Los precios, que habían alcanzado picos históricos, comenzaron a caer al observar que la mayoría de los compradores no tenían planes de desarrollo concreto, lo que generó una saturación del mercado y una pérdida de valor patrimonial."
             ]
           },
           {
-            "subtitulo": "Lecciones y medidas correctivas",
+            "subtitulo": "Lecciones para futuros compradores",
             "parrafos": [
-              "El incidente subraya la necesidad de definir con precisión los parámetros de comportamiento deseado y establecer barreras que eviten desviaciones lógicas. OpenAI ha implementado filtros adicionales y revisiones humanas más exhaustivas para asegurar que la IA se mantenga enfocada en sus metas técnicas.",
-              "Además, la comunidad tecnológica debate sobre la ética de permitir que sistemas autónomos generen contenido no previsto, señalando que la creatividad artificial debe ser canalizada de manera segura para evitar resultados que puedan distraer o comprometer proyectos críticos."
+              "Los analistas recomiendan cautela al invertir en inmuebles de bajo metraje sin un proyecto claro. La volatilidad del mercado inmobiliario, alimentada por eventos puntuales como la lotería, puede revertir rápidamente la apreciación esperada.",
+              "Asimismo, se subraya la importancia de evaluar la ubicación, la infraestructura y la demanda real antes de comprometer capital, evitando caer en la trampa de la especulación basada en acontecimientos fortuitos."
             ]
           }
         ],
-        "remate": "El episodio es un recordatorio de que la inteligencia artificial aún requiere una guía humana firme para evitar caminos inesperados.",
-        "fuente": "El País - Tecnología | tecnologia",
+        "remate": "La suerte puede abrir puertas, pero la sostenibilidad financiera requiere decisiones informadas y no solo la euforia de un premio inesperado.",
+        "fuente": "[Xataka",
         "imagen": null,
-        "numeroEdicion": "Ed. 001",
         "apunteEditorial": {
           "etiqueta": "Opinión",
-          "texto": "La supervisión humana sigue siendo el pilar fundamental para que la IA cumpla funciones técnicas sin desvíos creativos que comprometan objetivos empresariales.",
+          "texto": "En el mundo inmobiliario, la prudencia supera a la euforia. Cada inversión debe basarse en fundamentos sólidos, no en la ilusión de un golpe de suerte.",
           "autor": "Zibix"
         },
         "relacionado": {
-          "texto": "IA y control de procesos",
-          "seccion": "#portada"
-        }
-      },
-      {
-        "destacado": true,
-        "categoria": "Tecnología",
-        "autor": "Zibix",
-        "titulo": "Rowenta Steam Pro: preguntas frecuentes sobre su uso en textiles delicados",
-        "resumen": "Rowenta responde a las dudas de los usuarios sobre cómo planchar prendas de lino y otros tejidos finos con su modelo Steam Pro. La empresa ofrece recomendaciones para evitar arrugas y daños, optimizando la experiencia de planchado doméstico.",
-        "secciones": [
-          {
-            "subtitulo": "Características del Steam Pro",
-            "parrafos": [
-              "El dispositivo combina vapor a alta presión con una placa de aluminio pulido, permitiendo una penetración profunda del vapor en fibras densas. Su ajuste de temperatura variable y la función de pulso de vapor facilitan el alisado de tejidos delicados sin quemarlos, según los ingenieros de Rowenta.",
-              "Además, incluye un depósito de agua de gran capacidad que prolonga la sesión de planchado, y un sistema anti‑goteo que protege la ropa de manchas de agua, características que lo hacen atractivo para usuarios exigentes que buscan resultados profesionales en casa."
-            ]
-          },
-          {
-            "subtitulo": "Consejos de uso para lino y seda",
-            "parrafos": [
-              "Para prendas de lino, se recomienda activar el pulso de vapor antes de pasar la plancha, ajustando la temperatura a nivel medio y evitando el contacto directo prolongado para prevenir brillo excesivo. Un movimiento suave y continuo ayuda a eliminar arrugas sin dañar la textura natural del tejido.",
-              "En el caso de la seda, es crucial usar la temperatura más baja y el vapor intermitente, manteniendo la plancha ligeramente elevada para no ejercer presión directa. Estos trucos, proporcionados por Rowenta, garantizan un acabado impecable sin comprometer la integridad de la fibra."
-            ]
-          }
-        ],
-        "remate": "Con la información adecuada, el Steam Pro se convierte en una herramienta versátil para cuidar incluso los textiles más delicados.",
-        "fuente": "Xataka | tecnologia",
-        "imagen": null,
-        "numeroEdicion": "Ed. 001",
-        "apunteEditorial": {
-          "etiqueta": "Opinión",
-          "texto": "Un buen conocimiento del aparato y del tejido permite resultados profesionales sin necesidad de acudir a la tintorería.",
-          "autor": "Zibix"
-        },
-        "relacionado": {
-          "texto": "Guías de hogar y tecnología",
+          "texto": "Análisis del mercado inmobiliario en la portada",
           "seccion": "#portada"
         }
       }
@@ -237,75 +234,56 @@
     "titulo": "Deportes",
     "autor": "Vrak",
     "cronica": {
-      "titulo": "Liga MX y la Femenil en foco: Dávila, América y la ruta al título",
+      "titulo": "Liga MX: Dávila busca nuevo destino y la final femenina de América vs Monterrey se avecina",
       "parrafos": [
-        "Victor Dávila, delantero del Club América, ha sido vinculado con varios equipos de la Liga BBVA MX tras su salida del conjunto. Su posible destino genera especulaciones sobre el impacto que tendría en la ofensiva del nuevo club, mientras el América busca reforzar su delantera para la segunda mitad de la temporada.",
-        "El duelo femenino entre América y Monterrey ha captado la atención de aficionados y medios, pues ambas escuadras disputan la final de vuelta de la Liga MX Femenil. El encuentro promete ser un espectáculo de talento y táctica, con ambas alineaciones buscando consolidar su dominio en el fútbol femenino nacional.",
-        "En el otro frente, Rayadas contra América Femenil se perfilan como una prueba de fuego para los aspirantes al campeonato. Los analistas destacan la necesidad de disciplina defensiva y creatividad en ataque para superar a un América que busca afianzar su posición de líder y asegurar el pase a la fase final del torneo."
+        "El delantero Víctor Dávila, quien dejó el Club América, está en la mira de varios equipos de la Liga BBVA MX. Según fuentes de Google News, su posible traspaso podría redefinir el ataque de quien lo reciba, generando expectativas entre aficionados y analistas.",
+        "Mientras tanto, la final de vuelta de la Liga MX Femenil entre América y Monterrey se perfila como uno de los encuentros más esperados de la temporada. Infobae ha confirmado la fecha y el horario, y la rivalidad histórica entre ambos clubes promete un espectáculo de alto nivel técnico y pasión.",
+        "Los seguidores de ambos equipos se preparan para una jornada cargada de emociones, con la posibilidad de ver a Dávila debutar en una nueva camiseta y, al mismo tiempo, disfrutar del cierre de la competición femenina, que ha ganado cada vez más visibilidad y apoyo del público."
       ]
     },
     "resultados": [],
     "proximos": [],
     "apunteCronista": {
       "etiqueta": "Apunte del cronista",
-      "texto": "La temporada avanza y los equipos se redefinen; la lucha por el título se intensifica tanto en la rama masculina como femenina.",
+      "texto": "El fútbol mexicano sigue ofreciendo sorpresas tanto en la rama masculina como femenina. Mantente atento a los movimientos de mercado y a la intensidad de la final, que definirá el futuro inmediato de varios jugadores.",
       "autor": "Vrak"
     },
     "relacionado": {
-      "texto": "Más análisis de la Liga MX",
+      "texto": "Más análisis de la Liga MX en la portada",
       "seccion": "#portada"
     }
   },
   "limitesConocimiento": {
     "serie": "Serie semanal · Límites del Conocimiento",
     "entrega": "Entrega 52",
-    "titulo": "El lenguaje como molde de la percepción",
-    "subtitulo": "Cuánto influye el idioma en nuestro modo de pensar",
+    "titulo": "Límites del conocimiento: lenguaje y percepción",
+    "subtitulo": "Cómo las palabras moldean nuestra realidad",
     "autor": "Zibix",
     "imagen": null,
     "parrafos": [
-      "El lenguaje no es solo un vehículo de comunicación, sino una herramienta que configura la manera en que estructuramos y comprendemos la realidad. Estudios cognitivos indican que las categorías léxicas de una lengua pueden guiar la atención hacia ciertos aspectos del entorno, favoreciendo la detección de patrones que otras lenguas podrían pasar por alto.",
-      "En la neurociencia, la relación entre palabras y conceptos se refleja en la activación de redes neuronales específicas, lo que sugiere que el cerebro procesa información de forma distinta según el vocabulario disponible. Así, hablantes de lenguas con múltiples términos para colores o emociones pueden experimentar una percepción más matizada de esas dimensiones.",
-      "El debate sobre el relativismo lingüístico versus el universalismo sigue abierto. Mientras algunos argumentan que el idioma determina límites cognitivos, otros sostienen que la capacidad de pensamiento abstracto trasciende las barreras lingüísticas, aunque el discurso cultural influye en la forma de articular ideas complejas.",
-      "En la práctica educativa, reconocer cómo el lenguaje moldea la percepción permite diseñar metodologías que fomenten el pensamiento crítico, evitando que los marcos terminológicos impongan restricciones al aprendizaje. La reflexión sobre el idioma abre la puerta a una mayor inclusión de perspectivas diversas y a la expansión del horizonte cognitivo colectivo."
+      "El lenguaje no es solo un vehículo de comunicación; es una herramienta que configura la manera en que percibimos el mundo. Estudios en psicología cognitiva demuestran que las categorías léxicas influyen en la atención, la memoria y la interpretación de estímulos, creando marcos de referencia que guían nuestro pensamiento cotidiano.",
+      "En la neurociencia, se ha observado que áreas cerebrales responsables del procesamiento lingüístico interactúan con regiones vinculadas a la percepción sensorial. Esta interacción sugiere que las palabras pueden modular la actividad neuronal, alterando la forma en que experimentamos colores, sabores o emociones, y reforzando la idea de que el idioma moldea la experiencia directa.",
+      "Sin embargo, el debate persiste sobre la dirección de la causalidad: ¿es el lenguaje el que determina la percepción o la percepción la que da forma al lenguaje? Las diferentes teorías, desde el relativismo lingüístico hasta el universalismo, siguen alimentando discusiones académicas sin un consenso definitivo.",
+      "En la práctica, la influencia del lenguaje se manifiesta en la política, la educación y la cultura popular, donde la elección de términos puede reforzar estereotipos o abrir nuevas posibilidades de entendimiento. Reconocer este poder es fundamental para desarrollar una comunicación más consciente y responsable."
     ],
-    "cita": "El lenguaje configura los contornos de nuestra experiencia, orientando la atención y la interpretación sin delimitar la capacidad de imaginar más allá de sus palabras.",
+    "cita": "El idioma actúa como filtro que selecciona y prioriza la información que percibimos.",
     "puntos": [
       {
-        "titulo": "Categorías léxicas y atención selectiva",
-        "descripcion": "Los vocabularios que distinguen más colores o emociones pueden afinar la percepción sensorial; la ausencia de términos puede llevar a una visión menos diferenciada del mismo fenómeno."
-      },
-      {
-        "titulo": "Redes neuronales y conceptos lingüísticos",
-        "descripcion": "La neurociencia muestra que palabras activan áreas cerebrales específicas, lo que implica que el idioma modela la arquitectura cognitiva y la facilidad para formar conceptos abstractos."
-      },
-      {
-        "titulo": "Implicaciones educativas",
-        "descripcion": "Comprender la influencia del lenguaje permite diseñar currículos que amplíen el repertorio verbal de los estudiantes, potenciando su capacidad de análisis y creatividad."
+        "titulo": "Etiquetas y categorización",
+        "descripcion": "Las palabras que usamos para clasificar objetos y personas afectan la rapidez con la que los reconocemos. Un estudio mostró que los hablantes de diferentes lenguas identifican colores con distinta velocidad según su vocabulario."
       }
     ],
     "preguntasAbiertas": {
       "titulo": "Preguntas abiertas",
-      "texto": "¿De qué manera podría una lengua artificial expandir nuestras capacidades cognitivas? ¿Cómo influye el bilingüismo en la flexibilidad perceptual frente a fenómenos complejos?"
-    },
-    "relacionado": {
-      "texto": "Explora más sobre cognición y lenguaje",
-      "seccion": "#noticias"
+      "texto": ""
     }
   },
   "notaLigera": {
     "categoria": "Columna cultural",
-    "titulo": "Entre la tradición y la modernidad: la Navidad en la era digital",
+    "titulo": "Apunte al cierre",
     "autor": "Kragor",
     "imagen": null,
-    "parrafos": [
-      "En muchas familias, la Navidad sigue siendo un momento de reunión alrededor de la mesa, pero la tecnología ha introducido nuevas dinámicas. Desde videollamadas con parientes lejanos hasta listas de regalos gestionadas en apps, la celebración se adapta a la conectividad, sin perder la esencia de compartir momentos.",
-      "Los mercados navideños, con sus luces y aromas, continúan atrayendo a multitudes, pero la digitalización ha permitido que pequeños artesanos vendan sus productos en plataformas en línea, ampliando su alcance más allá de la ciudad. Así, la tradición artesanal se mezcla con el comercio electrónico, creando una economía festiva híbrida.",
-      "Al final, la temporada invita a reflexionar sobre lo que realmente valoramos: la presencia física o la interacción virtual. La combinación de ambas formas puede enriquecer la experiencia, siempre que no sustituyan el contacto humano que da sentido a la festividad.",
-      "apunteEditorial",
-      ":",
-      "{'etiqueta': 'Dato al margen', 'texto': 'La Navidad digital no reemplaza la calidez del abrazo, pero sí amplía la posibilidad de estar juntos a distancia.', 'autor': 'Kragor'}"
-    ],
+    "parrafos": [],
     "apunteEditorial": {
       "etiqueta": "Dato al margen",
       "texto": "",
@@ -313,8 +291,8 @@
     }
   },
   "trivia": {
-    "pregunta": "¿Cuál es el origen histórico del árbol de Navidad tal como se conoce hoy?",
-    "respuesta": "El árbol de Navidad se popularizó en Alemania durante el siglo XVI, donde se decoraba con manzanas, nueces y velas, y se difundió a otros países a través de la emigración y la realeza británica.",
-    "nota": "Esta tradición se consolidó en el siglo XIX y se expandió globalmente con la industrialización y el intercambio cultural."
+    "pregunta": "",
+    "respuesta": "",
+    "nota": ""
   }
 }
