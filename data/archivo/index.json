@@ -1,11 +1,19 @@
 [
   {
+    "id": "2026-12-22-vespertina",
+    "numeroEdicion": "Ed. 003",
+    "fecha": "22 de diciembre de 2026",
+    "tipoEdicion": "Vespertina",
+    "titulo": "Entre el hospital, el río y la pantalla: cuando la técnica exige rendir cuentas",
+    "archivo": "./data/latest.json"
+  },
+  {
     "id": "2026-12-21-vespertina",
     "numeroEdicion": "Ed. 002",
     "fecha": "21 de diciembre de 2026",
     "tipoEdicion": "Vespertina",
     "titulo": "Entre la clínica, la taza y el algoritmo: el día en que la rutina pidió reglas claras",
-    "archivo": "./data/latest.json"
+    "archivo": "./data/archivo/2026-12-21-vespertina.json"
   },
   {
     "id": "2026-12-21-matutina",
