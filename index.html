@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>El remate</title>
+    <meta
+      name="description"
+      content="Periódico en línea estático: portada editorial, clima de Los Mochis, noticias, crónica deportiva, límites del conocimiento, nota ligera, trivia y hemeroteca."
+    />
+    <meta property="og:title" content="El remate" />
+    <meta
+      property="og:description"
+      content="Periódico en línea estático con crónicas, opinión, clima local y archivo de ediciones."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved =
+            localStorage.getItem('el-remate-tema') ||
+            localStorage.getItem('patio-nueve-tema');
+          var theme =
+            saved === 'dark' || saved === 'light'
+              ? saved
+              : window.matchMedia &&
+                  window.matchMedia('(prefers-color-scheme: dark)').matches
+                ? 'dark'
+                : 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {
+          document.documentElement.setAttribute('data-theme', 'light');
+        }
+      })();
+    </script>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido-principal">Ir al contenido</a>
+
+    <header class="masthead">
+      <div class="masthead-inner">
+        <div class="masthead-rule" aria-hidden="true"></div>
+        <h1 class="masthead-title">El remate</h1>
+        <div class="masthead-edition" aria-live="polite">
+          <span id="edition-type">Dominical</span>
+          <span class="meta-sep" aria-hidden="true">·</span>
+          <time id="edition-date">20 de diciembre de 2026</time>
+        </div>
+        <div class="masthead-rule" aria-hidden="true"></div>
+      </div>
+    </header>
+
+    <div class="nav-shell">
+      <nav class="site-nav" aria-label="Secciones del periódico">
+        <div class="nav-links" id="nav-links">
+          <a href="#portada" class="nav-link" data-section="portada">Portada</a>
+          <a href="#clima" class="nav-link" data-section="clima">Clima</a>
+          <a href="#noticias" class="nav-link" data-section="noticias">Noticias</a>
+          <a href="#deportes" class="nav-link" data-section="deportes">Deportes</a>
+          <a href="#limites" class="nav-link" data-section="limites">Límites</a>
+          <a href="#nota-ligera" class="nav-link" data-section="nota-ligera">Nota Ligera</a>
+          <a href="#trivia" class="nav-link" data-section="trivia">Trivia</a>
+        </div>
+
+        <div class="nav-controls">
+          <div class="archive-control" id="archive-control" hidden>
+            <label for="archive-select" class="sr-only">Hemeroteca</label>
+            <select
+              id="archive-select"
+              class="archive-select"
+              aria-label="Seleccionar edición en la hemeroteca"
+            >
+              <option value="latest">Edición actual</option>
+            </select>
+          </div>
+
+          <button
+            type="button"
+            id="theme-toggle"
+            class="theme-toggle"
+            aria-label="Cambiar entre modo claro y oscuro"
+            aria-pressed="false"
+          >
+            <svg
+              class="theme-icon theme-icon-moon"
+              width="15"
+              height="15"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.75"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
+            <svg
+              class="theme-icon theme-icon-sun"
+              width="15"
+              height="15"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.75"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2" />
+              <path d="M12 20v2" />
+              <path d="m4.93 4.93 1.41 1.41" />
+              <path d="m17.66 17.66 1.41 1.41" />
+              <path d="M2 12h2" />
+              <path d="M20 12h2" />
+              <path d="m6.34 17.66-1.41 1.41" />
+              <path d="m19.07 4.93-1.41 1.41" />
+            </svg>
+            <span id="theme-toggle-label">Oscuro</span>
+          </button>
+        </div>
+      </nav>
+    </div>
+
+    <main id="contenido-principal" class="edition-main">
+      <div id="edition-content" class="edition-content">
+        <noscript>
+          <section class="noscript-notice">
+            <p>
+              Para leer la edición de El remate necesitas habilitar JavaScript
+              en tu navegador.
+            </p>
+          </section>
+        </noscript>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <p class="footer-colophon">Fin de esta edición</p>
+    </footer>
+
+    <script src="./app.js" defer></script>
+  </body>
+</html>
