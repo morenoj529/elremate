@@ -1,11 +1,19 @@
 [
   {
+    "id": "2026-12-23-vespertina",
+    "numeroEdicion": "Ed. 005",
+    "fecha": "23 de diciembre de 2026",
+    "tipoEdicion": "Vespertina",
+    "titulo": "Entre el río contaminado, la auditoría de las máquinas y la corona bicampeona",
+    "archivo": "./data/latest.json"
+  },
+  {
     "id": "2026-12-23-matutina",
     "numeroEdicion": "Ed. 004",
     "fecha": "23 de diciembre de 2026",
     "tipoEdicion": "Matutina",
     "titulo": "Entre el río contaminado, la auditoría de la IA y la fiesta bicampeona en la cancha",
-    "archivo": "./data/latest.json"
+    "archivo": "./data/archivo/2026-12-23-matutina.json"
   },
   {
     "id": "2026-12-22-vespertina",
