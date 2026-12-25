@@ -1,0 +1,350 @@
+{
+  "id": "2026-12-24-vespertina",
+  "numeroEdicion": "Ed. 007",
+  "tipoEdicion": "Vespertina",
+  "fecha": "Jueves, 24 de diciembre de 2026",
+  "apertura": {
+    "numeroEdicion": "Ed. 007",
+    "titulo": "Entre la memoria sísmica, la privacidad en el rostro y la mesa decembrina",
+    "bajada": "Esta edición vespertina recorre la reconstrucción emocional en La Guaira, el freno judicial a la vigilancia cotidiana en Países Bajos y las huellas arqueológicas de Antequera. Cerramos con el auge del panettone, el pulso del futbol mexicano y una reflexión sobre cómo el idioma moldea la realidad.",
+    "autor": "Kragor",
+    "imagen": null,
+    "parrafos": [
+      "La víspera de Navidad suele empaquetarse con luces simétricas y consignas de optimismo obligatorio, pero la realidad editorial rara vez respeta los calendarios de la mercadotecnia. En La Guaira, seis meses después de los dos terremotos que dejaron miles de muertos, la fecha transcurre bajo una lógica mucho más austera y directa: la simple comprobación de seguir con vida. En algunas zonas todavía se recuperan cuerpos de los escombros, un recordatorio de que la reconstrucción física y la emocional avanzan a ritmos muy distintos.",
+      "Mientras tanto, en el terreno de la tecnología cotidiana, los tribunales de Países Bajos han marcado una línea clara frente a la expansión de dispositivos discretos de grabación. La prohibición de venta de las gafas de Meta por vulnerar la privacidad no solo atañe a un producto específico, sino a un principio de convivencia urbana. Cuando cualquier armazón común puede esconder una cámara cuya luz LED de aviso resulta ineficaz, la sospecha se convierte en el impuesto silencioso que paga todo peatón.",
+      "En una escala temporal mucho más amplia, un estudio internacional sobre los dólmenes de Antequera nos recuerda que el pasado rara vez encaja en los moldes simplificados que heredamos. El hallazgo de dos tumbas excepcionales apunta al poder que ejercían las mujeres en aquella comunidad de hace cinco mil años, cuyos integrantes apenas salían de su territorio. En contraste, nuestras costumbres contemporáneas viajan en contenedor: el panettone italiano le ha ganado tanto terreno al roscón tradicional en España que ya reconfigura la sobremesa invernal.",
+      "En el ámbito deportivo, la actividad no detiene su recuento de cifras y expectativas de cara al siguiente ciclo. En la Liga MX, el América vuelve a ser foco de atención tanto por el movimiento de sus titulares hacia el mercado turco como por su consolidación en el palmarés de la rama femenil, mientras se repasa a los máximos goleadores del año. Todo esto convive en una jornada que también se pregunta, desde la sección semanal, hasta qué punto el lenguaje que hablamos determina lo que percibimos."
+    ],
+    "apunteEditorial": {
+      "etiqueta": "Apunte editorial",
+      "texto": "A veces el periódico parece un inventario de escalas incompatibles: cinco milenios de piedra en Antequera, seis meses de duelo en Venezuela y unos cuantos segundos de duda frente a un lente ajeno. Justamente en esa fricción es donde conviene leer las noticias sin prisa.",
+      "autor": "Kragor"
+    },
+    "relacionado": {
+      "etiqueta": "En este número",
+      "texto": "Ir a las noticias principales",
+      "seccion": "#noticias"
+    }
+  },
+  "enSeguimiento": [
+    {
+      "nota": "Serie semanal:",
+      "titulo": "Lenguaje y pensamiento",
+      "seccion": "#limites"
+    },
+    {
+      "nota": "Sociedad:",
+      "titulo": "La Guaira tras los sismos",
+      "seccion": "#noticias"
+    },
+    {
+      "nota": "Futbol:",
+      "titulo": "El América y la Liga MX",
+      "seccion": "#deportes"
+    }
+  ],
+  "clima": {
+    "ciudad": "Los Mochis, Sinaloa",
+    "autor": "Plorba",
+    "resumen": "Despejado, mínima de 8 °C y máxima de 30 °C (referencia para mañana).",
+    "minima": "8 °C",
+    "maxima": "30 °C",
+    "tramos": [
+      {
+        "nombre": "Noche",
+        "horario": "19:00 – 23:00",
+        "temperatura": "16 °C",
+        "condicion": "Despejado",
+        "lluvia": "0 %",
+        "viento": "12 km/h",
+        "humedad": "42 %"
+      },
+      {
+        "nombre": "Mañana sig.",
+        "horario": "07:00 – 11:00",
+        "temperatura": "13 °C",
+        "condicion": "Despejado",
+        "lluvia": "0 %",
+        "viento": "6 km/h",
+        "humedad": "40 %"
+      },
+      {
+        "nombre": "Mediodía sig.",
+        "horario": "11:00 – 15:00",
+        "temperatura": "27 °C",
+        "condicion": "Despejado",
+        "lluvia": "0 %",
+        "viento": "8 km/h",
+        "humedad": "18 %"
+      },
+      {
+        "nombre": "Tarde sig.",
+        "horario": "15:00 – 19:00",
+        "temperatura": "26 °C",
+        "condicion": "Despejado",
+        "lluvia": "0 %",
+        "viento": "11 km/h",
+        "humedad": "25 %"
+      }
+    ],
+    "nota": "En Los Mochis se mantiene un panorama completamente despejado para esta noche y la jornada de mañana, sin probabilidad de lluvia en ninguno de los tramos. Entre las 19:00 y las 23:00 horas se esperan 16 °C, viento de 12 km/h y humedad del 42 %. Para la mañana siguiente, de 07:00 a 11:00, el termómetro marcará 13 °C con viento ligero de 6 km/h y humedad del 40 %, dentro de una mínima prevista de 8 °C. Hacia el mediodía subirá a 27 °C con 18 % de humedad, antes de alcanzar la máxima de 30 °C y bajar a 26 °C por la tarde."
+  },
+  "noticias": {
+    "titulo": "Noticias y artículos",
+    "introduccion": "Cuatro reportajes y análisis sobre reconstrucción social, límites de la tecnología, hallazgos arqueológicos y hábitos de consumo en la temporada decembrina.",
+    "articulos": [
+      {
+        "destacado": true,
+        "categoria": "Sociedad",
+        "autor": "Kragor",
+        "titulo": "La Navidad en La Guaira: celebrar la vida entre los escombros de dos terremotos",
+        "resumen": "Seis meses después de los devastadores sismos que dejaron miles de muertos en Venezuela, la población de La Guaira enfrenta una víspera decembrina marcada por la ausencia y las labores de recuperación que todavía continúan en algunas zonas de la región.",
+        "secciones": [
+          {
+            "subtitulo": "Seis meses después del impacto",
+            "parrafos": [
+              "Cuando la actualidad internacional pasa de página, los lugares golpeados por una catástrofe se quedan a solas con su propia cronología. En La Guaira han transcurrido seis meses desde que dos terremotos devastaron la zona y dejaron miles de víctimas mortales, un saldo que todavía pesa sobre cada calle y cada reunión familiar. La cobertura de BBC Mundo muestra una comunidad que no ha podido clausurar el capítulo de la emergencia, pues en algunos sectores las tareas para recuperar cuerpos entre los escombros siguen activas.",
+              "Esa persistencia material de la tragedia transforma por completo el sentido de las fechas festivas. Mientras en otras latitudes la Navidad se vive como un paréntesis de abundancia y reencuentro, en el litoral venezolano adquiere el tono de una vigilia sobria. La frase que resume el sentir de los sobrevivientes —quizá celebrar simplemente que siguen vivos— no es una consigna retórica, sino el ajuste más realista que puede hacer una sociedad cuando el suelo ha fallado dos veces."
+            ]
+          },
+          {
+            "subtitulo": "El peso de los duelos inconclusos",
+            "parrafos": [
+              "En cualquier desastre de gran escala, la estadística de fallecidos suele esconder la lentitud cotidiana de la recuperación. Que a medio año del siniestro todavía existan zonas donde se buscan cuerpos prolonga un estado de duelo que impide la normalización. Las familias no solo lidian con la pérdida de viviendas, empleos o infraestructuras básicas, sino con la incertidumbre que acompaña a los trabajos inconclusos en las áreas más castigadas por los derrumbes.",
+              "La memoria colectiva de una ciudad costera se construye con puntos de referencia que, de un día para otro, dejan de existir. Al caminar entre ruinas y espacios vacíos, los habitantes deben renegociar su relación con el entorno inmediato. En ese contexto, sostener los rituales decembrinos —aunque sea en su expresión mínima— funciona menos como una celebración tradicional y más como un acto de resistencia frente al desgaste acumulado durante el último semestre."
+            ]
+          },
+          {
+            "subtitulo": "Reconstruir más allá del cemento",
+            "parrafos": [
+              "La atención pública suele concentrarse en las primeras semanas posteriores a un terremoto, cuando las imágenes de rescate dominan las pantallas. Sin embargo, los procesos de rehabilitación social requieren años de constancia institucional y acompañamiento comunitario. En La Guaira, la brecha entre la magnitud de los daños y el tiempo necesario para sanarlos se vuelve especialmente visible en diciembre, un mes que por convención obliga a hacer balances.",
+              "El retrato de esta Navidad austera sirve para recordar que la vulnerabilidad ante fenómenos naturales no se mide únicamente por la intensidad del movimiento telúrico. También se expresa en la capacidad de una región para sostener a sus habitantes cuando los focos se apagan. En medio de la pérdida, la solidaridad vecinal y el apego a la vida cotidiana permanecen como los cimientos más firmes sobre los que se intenta volver a empezar."
+            ]
+          }
+        ],
+        "remate": "En La Guaira, la mesa decembrina no se mide por lo que sobra, sino por la certeza elemental de seguir ahí para compartirla.",
+        "fuente": "BBC Mundo",
+        "imagen": null,
+        "numeroEdicion": "Ed. 007",
+        "apunteEditorial": {
+          "etiqueta": "Opinión",
+          "texto": "Los desastres naturales tienen la mala costumbre de seguir ocurriendo mucho después de que dejan de ser tendencia informativa. Recordar a La Guaira en víspera de Navidad es un ejercicio mínimo de memoria frente a la amnesia habitual del ciclo de noticias.",
+          "autor": "Kragor"
+        },
+        "relacionado": {
+          "texto": "Volver a la portada",
+          "seccion": "#portada"
+        }
+      },
+      {
+        "destacado": false,
+        "categoria": "Tecnología",
+        "autor": "Zibix",
+        "titulo": "Países Bajos prohíbe la venta de las gafas de Meta por vulnerar la privacidad",
+        "resumen": "Un tribunal neerlandés frenó la comercialización del dispositivo al considerar que su diseño discreto y la baja eficacia de su luz LED facilitan las grabaciones ocultas, alterando la confianza básica en el espacio público.",
+        "secciones": [
+          {
+            "subtitulo": "El argumento del tribunal",
+            "parrafos": [
+              "La decisión judicial en Países Bajos marca un precedente relevante en la regulación europea de dispositivos portátiles con cámara integrada. El tribunal determinó prohibir la venta de las gafas inteligentes de Meta al concluir que vulneran la privacidad de terceros. El núcleo del fallo no se limita a cuestiones técnicas menores, sino a un problema de diseño elemental: el dispositivo se camufla con la apariencia de un armazón convencional, reduciendo la capacidad de cualquier persona para advertir que está siendo grabada.",
+              "De acuerdo con la resolución, la luz LED de aviso incorporada en las gafas resulta insuficientemente eficaz para alertar a quienes rodean al usuario. En la práctica, esto facilita las capturas ocultas en espacios donde existe una expectativa razonable de privacidad. Al trasladar la responsabilidad de detectar la vigilancia al ciudadano común, el producto rompe el equilibrio tácito que ha regido la convivencia en calles, oficinas, cafeterías y transporte público."
+            ]
+          },
+          {
+            "subtitulo": "La sospecha como efecto colateral",
+            "parrafos": [
+              "Uno de los señalamientos más incisivos del tribunal apunta al impacto psicológico y social del dispositivo: su presencia obliga a las personas a desconfiar de cualquier gafa aparentemente normal. Durante décadas, los anteojos han sido una prótesis médica o un accesorio estético inofensivo. Convertirlos en sensores potenciales introduce una capa de incertidumbre permanente en la interacción cara a cara, donde ya no basta con observar si alguien levanta un teléfono para saber si hay una lente apuntando.",
+              "La historia de la tecnología muestra que la miniaturización de las cámaras rara vez viene acompañada de normas de etiqueta consensuadas. Mientras que el teléfono inteligente conserva un gesto social reconocible al momento de fotografiar o filmar, las gafas integran la captura en la línea de la mirada. Esa invisibilidad reduce la fricción para grabar sin permiso y multiplica las posibilidades de abuso cotidiano, incluso antes de considerar el uso posterior de esas imágenes."
+            ]
+          },
+          {
+            "subtitulo": "Un pulso regulatorio más amplio",
+            "parrafos": [
+              "El veto neerlandés se inscribe en una tensión constante entre la innovación comercial de las grandes plataformas y la protección de derechos fundamentales. Cuando una empresa presenta un dispositivo diseñado para ser indetectable, suele argumentar que la responsabilidad del uso recae exclusivamente en el comprador. Sin embargo, los tribunales europeos comienzan a evaluar si el diseño mismo incentiva la transgresión de las normas de privacidad.",
+              "Queda por ver si esta resolución impulsa medidas similares en otros países del continente o si obliga a los fabricantes a replantear los mecanismos de aviso en futuros modelos. Por lo pronto, el fallo establece un principio claro: la comodidad tecnológica de un usuario no puede imponerse a costa de erosionar el anonimato básico y la confianza mutua de quienes comparten el mismo espacio físico."
+            ]
+          }
+        ],
+        "remate": "Si cualquier lente cotidiano puede estar grabando en silencio, el costo del dispositivo lo terminan pagando quienes ni siquiera lo compraron.",
+        "fuente": "El País",
+        "imagen": null,
+        "apunteEditorial": {
+          "etiqueta": "Opinión",
+          "texto": "La industria tecnológica suele vender la invisibilidad como sinónimo de elegancia. En materia de privacidad urbana, en cambio, la invisibilidad es casi siempre sinónimo de problema.",
+          "autor": "Zibix"
+        },
+        "relacionado": {
+          "texto": "Ir al tema de la semana",
+          "seccion": "#limites"
+        }
+      },
+      {
+        "destacado": false,
+        "categoria": "Ciencia",
+        "autor": "Zibix",
+        "titulo": "Dos tumbas excepcionales revelan el poder femenino en los dólmenes de Antequera",
+        "resumen": "Un estudio internacional sobre el yacimiento Patrimonio de la Humanidad señala que sus pobladores de hace 5,000 años apenas abandonaban la región, y apunta al papel dirigente de las mujeres en aquella sociedad.",
+        "secciones": [
+          {
+            "subtitulo": "Lo que dicen los enterramientos",
+            "parrafos": [
+              "El conjunto arqueológico de los dólmenes de Antequera, reconocido como Patrimonio de la Humanidad, vuelve a ofrecer pistas valiosas sobre la organización social del Neolítico y la Edad del Cobre. Un estudio internacional reciente ha identificado dos tumbas excepcionales que apuntan al poder ejercido por las mujeres en la comunidad que levantó estos monumentos megalíticos hace aproximadamente 5,000 años. El análisis de los restos y del contexto funerario sugiere jerarquías y liderazgos femeninos mucho más complejos de lo que las narrativas tradicionales solían admitir.",
+              "Durante mucho tiempo, la interpretación arqueológica tendió a proyectar esquemas modernos sobre sociedades prehistóricas, asumiendo automáticamente un predominio masculino en las decisiones colectivas y en los rituales de prestigio. Sin embargo, los avances en técnicas de laboratorio, genética y bioarqueología han permitido revisar esas suposiciones con mayor rigor. En el caso de Antequera, la evidencia funeraria abre la puerta a comprender cómo se distribuía la autoridad en torno a una de las arquitecturas más ambiciosas de su época."
+            ]
+          },
+          {
+            "subtitulo": "Una comunidad arraigada a su territorio",
+            "parrafos": [
+              "Otro hallazgo llamativo de la investigación es el grado de permanencia geográfica de aquellos pobladores. Los datos indican que los habitantes de la zona apenas abandonaban el entorno hace 5,000 años, ni siquiera para realizar intercambios de ganado con otras regiones. Esta estabilidad territorial contrasta con la imagen de grupos en desplazamiento constante y sugiere una relación sumamente estrecha con el paisaje local y sus recursos.",
+              "Erigir dólmenes de esas dimensiones requiere organización sostenida, conocimiento del terreno y cohesión comunitaria a lo largo de generaciones. Que la población permaneciera arraigada al mismo espacio explica en buena medida la continuidad cultural del sitio. Al mismo tiempo, plantea interrogantes fascinantes sobre cómo mantenían la cohesión interna y qué mecanismos simbólicos —como los enterramientos monumentales— servían para reforzar la memoria colectiva."
+            ]
+          },
+          {
+            "subtitulo": "Reescribir el mapa social de la prehistoria",
+            "parrafos": [
+              "Cada vez que un estudio internacional examina yacimientos emblemáticos con nuevas herramientas, el pasado se vuelve más matizado y menos predecible. La combinación de liderazgo femenino y fuerte sedentarismo en Antequera ofrece un contrapunto valioso para entender la diversidad de formas en que las sociedades humanas han organizado el poder, la familia y el territorio.",
+              "Lejos de ser una curiosidad aislada, este tipo de investigaciones ayuda a corregir sesgos históricos acumulados durante décadas. La piedra conserva la forma del monumento, pero son los análisis minuciosos de las tumbas los que permiten escuchar, aunque sea de lejos, la estructura social de quienes las construyeron."
+            ]
+          }
+        ],
+        "remate": "Cinco mil años después, los dólmenes de Antequera siguen corrigiendo nuestras ideas sobre quién mandaba y hasta dónde se viajaba en la prehistoria.",
+        "fuente": "El País",
+        "imagen": null,
+        "apunteEditorial": {
+          "etiqueta": "Opinión",
+          "texto": "La arqueología moderna tiene un talento especial para incomodar a los manuales viejos: basta mirar con más cuidado un par de tumbas para que la supuesta simplicidad del pasado se desarme.",
+          "autor": "Zibix"
+        },
+        "relacionado": {
+          "texto": "Ir a Límites del conocimiento",
+          "seccion": "#limites"
+        }
+      },
+      {
+        "destacado": false,
+        "categoria": "Consumo",
+        "autor": "Kragor",
+        "titulo": "El avance del panettone: cómo un dulce italiano disputa la Navidad al roscón",
+        "resumen": "En la última década, el panettone ha ganado un espacio creciente en el mercado español, desatando competencia entre fabricantes italianos y modificando hábitos decembrinos tradicionales como el consumo del roscón.",
+        "secciones": [
+          {
+            "subtitulo": "Una moda con peso en la mesa",
+            "parrafos": [
+              "La tradición culinaria suele presentarse como un bloque inmutable, pero basta observar una década de estanterías decembrinas para notar cuánto cambia el apetito colectivo. En España, el panettone italiano ha pasado de ser una curiosidad de importación a convertirse en un competidor directo del tradicional roscón de Reyes. El fenómeno ha sido tan marcado que ha provocado una intensa competencia entre fabricantes italianos por captar a un público que ya lo considera parte habitual de las fiestas.",
+              "Este desplazamiento no responde únicamente a una campaña publicitaria aislada, sino a la lógica cambiante de las modas gastronómicas. Los hábitos navideños, aunque parezcan blindados por la nostalgia, también se rigen por la novedad, la presentación y la facilidad de compartir un producto en cualquier sobremesa. El panettone ofrece una estética reconocible y una versatilidad que encaja bien en reuniones largas, regalos improvisados y desayunos de invierno."
+            ]
+          },
+          {
+            "subtitulo": "De la importación a la costumbre",
+            "parrafos": [
+              "Cuando un alimento extranjero cruza la frontera de lo exótico para instalarse en el consumo cotidiano, transforma la oferta comercial completa. La llegada masiva del panettone a España ha alterado dinámicas asentadas durante generaciones, obligando tanto a grandes distribuidores como a panaderías tradicionales a reaccionar frente a la preferencia de los clientes. La coexistencia entre el dulce italiano y el roscón refleja cómo los mercados locales absorben y reinterpretan tradiciones ajenas.",
+              "Las fiebres culinarias vienen y van con una rapidez notable, impulsadas por la volubilidad del gusto y por la circulación constante de referencias culturales. Sin embargo, cuando una tendencia logra sostenerse durante diez años consecutivos, deja de ser una moda pasajera para convertirse en un síntoma de cambio en los rituales domésticos."
+            ]
+          },
+          {
+            "subtitulo": "El espejo de las sobremesas globales",
+            "parrafos": [
+              "Lo que ocurre hoy con el panettone en España recuerda procesos similares en otros países, donde los postres clásicos de temporada conviven —y a veces compiten— con productos globales. La mesa de diciembre ya no es únicamente el archivo de las recetas de la abuela, sino un punto de encuentro entre la memoria local y la industria alimentaria internacional.",
+              "Al final, la disputa entre un bollo y otro dice menos sobre la superioridad de la masa y más sobre cómo nos adaptamos a lo nuevo sin renunciar del todo a lo conocido. Aunque el roscón conserva su lugar simbólico, el avance italiano demuestra que incluso las costumbres más arraigadas tienen espacio para un invitado inesperado."
+            ]
+          }
+        ],
+        "remate": "La tradición navideña sigue siendo sagrada, siempre y cuando el invitado extranjero venga en caja bonita y con buena miga.",
+        "fuente": "Xataka",
+        "imagen": null,
+        "apunteEditorial": {
+          "etiqueta": "Opinión",
+          "texto": "Pocas cosas son tan flexibles como la tradición culinaria: defendemos las recetas clásicas con fervor hasta que un producto importado conquista la sobremesa y, diez años después, ya parece haber estado ahí toda la vida.",
+          "autor": "Kragor"
+        },
+        "relacionado": {
+          "texto": "Ir a la columna cultural",
+          "seccion": "#nota-ligera"
+        }
+      }
+    ]
+  },
+  "deportes": {
+    "titulo": "Deportes",
+    "autor": "Vrak",
+    "cronica": {
+      "titulo": "El nido entre el mercado y la historia, y el cierre del año en las canchas",
+      "parrafos": [
+        "En la Liga MX, el cierre de año se mueve entre los balances estadísticos y la especulación habitual de los despachos. El recuento de 2026 pone el foco en los máximos goleadores del futbol mexicano, una revisión que permite medir la regularidad de los atacantes más allá de las rachas cortas de la liguilla. Al mismo tiempo, la atención en Coapa se divide entre el presente competitivo y el futuro inmediato de su plantel.",
+        "El Club América vuelve a ocupar titulares por un posible movimiento en el mercado internacional: la directiva le habría puesto precio a uno de sus titulares para permitir su salida hacia el futbol de Turquía. Aunque en estas fechas cualquier gestión debe leerse con cautela hasta que exista una firma oficial, la noticia refleja el peso que mantiene la plantilla azulcrema como aparador para ligas europeas y euroasiáticas.",
+        "En la rama femenil, el conjunto de Coapa consolida un lugar destacado en los libros de récords. Los reportes recientes subrayan que el América ya figura entre los clubes más ganadores de la Liga MX Femenil, un avance sostenido que lo mantiene en la conversación histórica del torneo. La constancia en el palmarés respalda un proyecto que ha sabido sostener exigencia deportiva en distintas campañas.",
+        "Fuera del ámbito nacional, el panorama internacional ofrece sus propios apuntes de cierre de año. En el tenis, Jack Draper decidió ausentarse del Abierto de Australia en enero mientras continúa la recuperación de una lesión en el brazo izquierdo que ya lo marginó de los cuatro torneos de Grand Slam en 2026. Mientras tanto, en Inglaterra, Anthony Barry permanecerá como asistente de la selección tras concluir sin acuerdo las pláticas para dirigir al Ipswich Town."
+      ]
+    },
+    "resultados": [],
+    "proximos": [],
+    "apunteCronista": {
+      "etiqueta": "Apunte del cronista",
+      "texto": "Diciembre en el futbol mexicano suele ser una mezcla de vitrina y nostalgia: por un lado se revisan las tablas de goleo y el palmarés, y por el otro se tasan jugadores rumbo a destinos lejanos. Conviene esperar el papel firmado antes de dar por cerrada cualquier mudanza.",
+      "autor": "Vrak"
+    },
+    "relacionado": {
+      "texto": "Volver a la portada",
+      "seccion": "#portada"
+    }
+  },
+  "limitesConocimiento": {
+    "serie": "Serie semanal · Límites del Conocimiento",
+    "entrega": "Entrega 52",
+    "titulo": "Lenguaje y pensamiento",
+    "subtitulo": "Cuánto moldea el idioma la percepción y por qué seguimos debatiendo cómo aprende lenguaje un cerebro humano",
+    "autor": "Zibix",
+    "imagen": null,
+    "parrafos": [
+      "La pregunta de si hablamos como pensamos o pensamos como hablamos atraviesa siglos de filosofía, lingüística y psicología cognitiva. Cada idioma organiza la experiencia humana de una manera particular: algunos distinguen decenas de matices en las relaciones espaciales, otros codifican obligatoriamente el tiempo o la fuente de la información en cada verbo, y varios segmentan los colores de forma distinta. Esa diversidad alimentó la hipótesis de que la lengua materna no solo comunica ideas ya formadas, sino que también orienta nuestra atención hacia ciertos rasgos de la realidad.",
+      "En su versión más extrema, el determinismo lingüístico sugería que no podíamos concebir aquello para lo que no existía una palabra exacta. La evidencia contemporánea suele ser más matizada y se inclina hacia una influencia relativa: el lenguaje no encierra el pensamiento en una jaula impenetrable, pero sí funciona como una guía práctica que facilita recordar, categorizar o notar ciertos detalles más rápido que otros. Un hablante puede percibir un tono sin tenerle nombre, aunque nombrarlo agilice su manejo mental.",
+      "El otro gran frente abierto reside en cómo un cerebro humano logra adquirir una estructura tan compleja en tan poco tiempo. Durante décadas se han enfrentado dos enfoques generales: por un lado, las teorías que proponen la existencia de una predisposición biológica o gramática interna que guía el aprendizaje; por otro, las posturas que destacan el papel decisivo de la exposición social, la imitación, la estadística implícita y la interacción cotidiana con quienes cuidan al niño.",
+      "Ninguna explicación por sí sola ha logrado clausurar el debate de manera definitiva. Sabemos que los seres humanos nacen con capacidades cognitivas notables para detectar patrones y buscar intención comunicativa, pero también que sin un entorno rico en conversación el lenguaje no florece. Entender exactamente dónde termina la arquitectura innata y dónde comienza el moldeado cultural sigue siendo uno de los problemas más fascinantes y esquivos de la ciencia moderna."
+    ],
+    "cita": "Los límites de nuestro idioma no impiden mirar el mundo, pero sí deciden con qué nitidez solemos enfocar sus detalles.",
+    "puntos": [
+      {
+        "titulo": "Atención y categorías",
+        "descripcion": "Las lenguas obligan a sus hablantes a prestar atención a ciertos datos —como el género, la temporalidad o la posición en el espacio— cada vez que construyen una frase. Esa rutina diaria puede afinar hábitos de percepción sin anular la capacidad de aprender distinciones nuevas."
+      },
+      {
+        "titulo": "Predisposición frente a entorno",
+        "descripcion": "El debate sobre la adquisición del lenguaje enfrenta la idea de una base biológica especializada con la hipótesis de un aprendizaje general guiado por la experiencia social. La investigación actual suele explorar cómo ambos factores se necesitan mutuamente."
+      },
+      {
+        "titulo": "Traducción y pérdida de matices",
+        "descripcion": "La dificultad para traducir ciertas expresiones entre idiomas revela que las palabras no solo etiquetan objetos, sino que condensan prácticas culturales enteras. Aun así, casi cualquier idea puede explicarse con rodeos en otra lengua."
+      }
+    ],
+    "preguntasAbiertas": {
+      "titulo": "Preguntas abiertas",
+      "texto": "¿Qué tanto cambian los hábitos de memoria y percepción de una persona bilingüe cuando alterna entre dos idiomas con estructuras distintas? ¿Qué proporción exacta del aprendizaje lingüístico infantil depende de la detección estadística de patrones frente a mecanismos biológicos dedicados? ¿Cómo influye la escritura digital y el uso intensivo de herramientas automatizadas en la forma en que organizamos nuestras ideas cotidianas?"
+    },
+    "relacionado": {
+      "texto": "Ver las noticias del día",
+      "seccion": "#noticias"
+    }
+  },
+  "notaLigera": {
+    "categoria": "Columna cultural",
+    "titulo": "El arte silencioso de doblar el mantel y despedir la silla vacía",
+    "autor": "Kragor",
+    "imagen": null,
+    "parrafos": [
+      "Hay objetos domésticos que solo existen con plena autoridad unas cuantas veces al año. El mantel bueno —ese que vive guardado en el fondo de un cajón durante once meses y medio— posee una gravedad casi ceremonial cuando por fin se extiende sobre la mesa. Al alisarlo con la palma de la mano, la casa cambia de estatus por unas horas: el comedor deja de ser un lugar de paso para las llaves y la computadora y recupera su oficio original de punto de encuentro.",
+      "Junto con la tela llegan las pequeñas negociaciones invisibles de cualquier reunión. Quién se sienta cerca de la cocina para levantarse sin estorbar, qué silla cojea un poco y necesita un cartón discreto bajo la pata, qué vaso se reserva para los que siempre derraman agua. Son detalles menores, pero forman parte de una coreografía familiar que no figura en ningún manual y que, sin embargo, todo mundo recuerda con precisión sorprendente.",
+      "También existe el momento posterior, mucho menos fotografiado, en que la conversación baja de volumen y la mesa queda cubierta de servilletas arrugadas y migajas. Recoger los platos en silencio mientras alguien apaga la luz principal tiene una serenidad particular. No es el final triste de la velada, sino el instante en que uno comprueba que las cosas importantes suelen durar menos que los preparativos que exigieron.",
+      "Quizá por eso conviene tratar bien esos gestos ordinarios: sacar las sillas extra, desempolvar los platos que no combinan y aceptar que al día siguiente habrá que doblar el mantel otra vez. La vida cotidiana no se sostiene con grandes discursos, sino con esa paciencia repetida de tender la mesa y volver a recogerla."
+    ],
+    "apunteEditorial": {
+      "etiqueta": "Dato al margen",
+      "texto": "Todo mantel formal tiene una ley no escrita: puede pasar diez años intacto en el cajón, pero en los primeros cinco minutos de uso encontrará el único vaso de bebida oscura disponible.",
+      "autor": "Kragor"
+    }
+  },
+  "trivia": {
+    "pregunta": "¿Cuál es el metal líquido a temperatura ambiente que se conocía antiguamente como 'plata viva'?",
+    "respuesta": "El mercurio.",
+    "nota": "El nombre latino del mercurio es hydrargyrum, de donde proviene su símbolo químico Hg, y significa literalmente 'agua plateada' o 'plata líquida'. Su punto de fusión es de aproximadamente -38.8 °C, lo que lo mantiene líquido en condiciones ambientales normales."
+  }
+}

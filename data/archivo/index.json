@@ -1,11 +1,19 @@
 [
   {
+    "id": "2026-12-25-matutina",
+    "numeroEdicion": "Ed. 008",
+    "fecha": "25 de diciembre de 2026",
+    "tipoEdicion": "Matutina",
+    "titulo": "Entre la complacencia digital, las instituciones añejas y el bicampeonato en la cancha",
+    "archivo": "./data/latest.json"
+  },
+  {
     "id": "2026-12-24-vespertina",
     "numeroEdicion": "Ed. 007",
     "fecha": "24 de diciembre de 2026",
     "tipoEdicion": "Vespertina",
     "titulo": "Entre la memoria sísmica, la privacidad en el rostro y la mesa decembrina",
-    "archivo": "./data/latest.json"
+    "archivo": "./data/archivo/2026-12-24-vespertina.json"
   },
   {
     "id": "2026-12-24-matutina",
