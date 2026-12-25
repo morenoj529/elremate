@@ -1,11 +1,19 @@
 [
   {
+    "id": "2026-12-25-vespertina",
+    "numeroEdicion": "Ed. 009",
+    "fecha": "25 de diciembre de 2026",
+    "tipoEdicion": "Vespertina",
+    "titulo": "Entre las redes bajo ataque, la complacencia de las máquinas y la resistencia de lo pequeño",
+    "archivo": "./data/latest.json"
+  },
+  {
     "id": "2026-12-25-matutina",
     "numeroEdicion": "Ed. 008",
     "fecha": "25 de diciembre de 2026",
     "tipoEdicion": "Matutina",
     "titulo": "Entre el derecho a no ser grabado, la resistencia comunitaria y un año de gloria en Coapa",
-    "archivo": "./data/latest.json"
+    "archivo": "./data/archivo/2026-12-25-matutina.json"
   },
   {
     "id": "2026-12-24-vespertina",
