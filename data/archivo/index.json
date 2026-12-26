@@ -1,11 +1,19 @@
 [
   {
+    "id": "2026-12-26-matutina",
+    "numeroEdicion": "Ed. 010",
+    "fecha": "26 de diciembre de 2026",
+    "tipoEdicion": "Matutina",
+    "titulo": "Entre el eco de 1991, la complacencia de las máquinas y la cosecha dorada en Coapa",
+    "archivo": "./data/latest.json"
+  },
+  {
     "id": "2026-12-25-vespertina",
     "numeroEdicion": "Ed. 009",
     "fecha": "25 de diciembre de 2026",
     "tipoEdicion": "Vespertina",
     "titulo": "Entre la fragilidad de la red, el eco de la historia y la gloria en Coapa",
-    "archivo": "./data/latest.json"
+    "archivo": "./data/archivo/2026-12-25-vespertina.json"
   },
   {
     "id": "2026-12-25-matutina",

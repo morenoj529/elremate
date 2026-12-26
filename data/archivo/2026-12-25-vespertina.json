@@ -1,0 +1,350 @@
+{
+  "id": "2026-12-25-vespertina",
+  "numeroEdicion": "Ed. 009",
+  "tipoEdicion": "Vespertina",
+  "fecha": "Viernes, 25 de diciembre de 2026",
+  "apertura": {
+    "numeroEdicion": "Ed. 009",
+    "titulo": "Entre la fragilidad de la red, el eco de la historia y la gloria en Coapa",
+    "bajada": "En esta edición vespertina de Navidad, la actualidad nos obliga a mirar desde las amenazas digitales en Australia hasta la memoria de la disolución soviética y las tensiones comerciales globales. En el terreno deportivo, el América Femenil cierra un 2026 irrepetible mientras la Premier League endurece sus reglas frente a las apuestas.",
+    "autor": "Kragor",
+    "imagen": null,
+    "parrafos": [
+      "Las fiestas decembrinas suelen invitarnos a bajar el ritmo, pero la maquinaria informativa rara vez concede treguas prolongadas. En distintos puntos del planeta, los gobiernos y las sociedades enfrentan desafíos que no entienden de calendarios festivos. Desde Australia, donde una ola de ciberataques ha puesto en jaque a supermercados e infraestructuras críticas en pleno cierre de año, hasta la inquietud provocada por las disputas tecnológicas y comerciales entre Estados Unidos y China, el tablero global muestra vulnerabilidades que nos obligan a repensar cuánto depende nuestra vida cotidiana de sistemas interconectados y decisiones tomadas en despachos lejanos.",
+      "Al mismo tiempo, el 25 de diciembre nos ofrece una pausa propicia para la memoria histórica. Hace exactamente 35 años, en la Navidad de 1991, se oficializaba la disolución de la Unión de Repúblicas Socialistas Soviéticas, un acontecimiento que redefinió las fronteras, la política y la economía del mundo contemporáneo. Revisitar los factores que explican aquel colapso resulta indispensable para comprender las tensiones geopolíticas actuales, así como el modo en que las estructuras estatales aparentemente inamovibles pueden fracturarse cuando se agotan sus resortes internos y la confianza ciudadana se erosiona.",
+      "En el ámbito de la vida cotidiana y la tecnología, la mirada también se detiene en la resistencia de lo cercano. En medio del dominio de las grandes plataformas y la automatización, pequeñas historias como la de las mercerías y ferreterías tradicionales en España que han logrado evitar el cierre gracias a su presencia espontánea en Instagram demuestran que el comercio local todavía encuentra rendijas para dialogar con nuevas generaciones sin perder su identidad ni su trato humano.",
+      "Finalmente, la jornada deportiva nos deja motivos de sobra para el análisis. En México, el América Femenil cierra un 2026 histórico marcado por el bicampeonato, un título internacional y cuatro trofeos en las vitrinas de Coapa, mientras en el entorno varonil ya circulan los rumores de fichajes rumbo al Clausura 2027. En Inglaterra, la Premier League se prepara para un cambio regulatorio de peso con la prohibición de patrocinadores de apuestas sin licencia, y en las canchas se analizan las curiosas métricas físicas del Liverpool."
+    ],
+    "apunteEditorial": {
+      "etiqueta": "Apunte editorial",
+      "texto": "La Navidad de 2026 combina el peso de los aniversarios históricos con la urgencia de un presente digitalizado y frágil. Leer la actualidad con calma, separando los hechos comprobables del ruido de temporada, sigue siendo el mejor antídoto contra la prisa informativa.",
+      "autor": "Kragor"
+    },
+    "relacionado": {
+      "etiqueta": "En este número",
+      "texto": "Explora las cuatro crónicas de fondo en nuestra sección de noticias.",
+      "seccion": "#noticias"
+    }
+  },
+  "enSeguimiento": [
+    {
+      "nota": "Serie semanal:",
+      "titulo": "Lenguaje, percepción y el cerebro humano",
+      "seccion": "#limites"
+    },
+    {
+      "nota": "Actualidad global:",
+      "titulo": "Ciberataques en Australia y tensión por chips",
+      "seccion": "#noticias"
+    },
+    {
+      "nota": "Pulso deportivo:",
+      "titulo": "El 2026 histórico de América Femenil",
+      "seccion": "#deportes"
+    }
+  ],
+  "clima": {
+    "ciudad": "Los Mochis, Sinaloa",
+    "autor": "Plorba",
+    "resumen": "Despejado, mínima de 9 °C y máxima de 30 °C (referencia para mañana).",
+    "minima": "9 °C",
+    "maxima": "30 °C",
+    "tramos": [
+      {
+        "nombre": "Noche",
+        "horario": "19:00 – 23:00",
+        "temperatura": "16 °C",
+        "condicion": "Despejado",
+        "lluvia": "0 %",
+        "viento": "6 km/h",
+        "humedad": "64 %"
+      },
+      {
+        "nombre": "Mañana sig.",
+        "horario": "07:00 – 11:00",
+        "temperatura": "15 °C",
+        "condicion": "Despejado",
+        "lluvia": "0 %",
+        "viento": "7 km/h",
+        "humedad": "40 %"
+      },
+      {
+        "nombre": "Mediodía sig.",
+        "horario": "11:00 – 15:00",
+        "temperatura": "29 °C",
+        "condicion": "Despejado",
+        "lluvia": "0 %",
+        "viento": "10 km/h",
+        "humedad": "17 %"
+      },
+      {
+        "nombre": "Tarde sig.",
+        "horario": "15:00 – 19:00",
+        "temperatura": "27 °C",
+        "condicion": "Despejado",
+        "lluvia": "0 %",
+        "viento": "14 km/h",
+        "humedad": "27 %"
+      }
+    ],
+    "nota": "Para esta noche en Los Mochis se espera un cielo despejado, con una temperatura de 16 °C, viento ligero de 6 km/h, humedad del 64 % y nula probabilidad de lluvia, ideal para quienes salen o conviven al aire libre en las últimas horas de la jornada. Durante la mañana siguiente el ambiente seguirá despejado y fresco, alrededor de los 15 °C con viento de 7 km/h y humedad del 40 %. Hacia el mediodía el calor subirá con fuerza hasta los 29 °C y la humedad descenderá al 17 %, manteniéndose despejado. Por la tarde se prevén 27 °C, viento de 14 km/h y 27 % de humedad."
+  },
+  "noticias": {
+    "titulo": "Noticias y artículos",
+    "introduccion": "Cuatro lecturas de fondo para entender las tensiones tecnológicas, la memoria política, los dilemas comerciales y la supervivencia de los oficios tradicionales.",
+    "articulos": [
+      {
+        "destacado": true,
+        "categoria": "Tecnología",
+        "autor": "Zibix",
+        "titulo": "Australia bajo presión: los ciberataques que ponen a prueba las infraestructuras críticas",
+        "resumen": "Un incremento en el volumen y el tamaño de los ciberataques en Australia ha afectado a supermercados, suspendido compras y encendido las alertas sobre una emergencia nacional. El Ejecutivo federal planea deshabilitar algunas páginas durante las fiestas para proteger sus sistemas esenciales.",
+        "secciones": [
+          {
+            "subtitulo": "La vulnerabilidad de lo cotidiano",
+            "parrafos": [
+              "Cuando se habla de ciberseguridad en el debate público, la imaginación suele volar hacia agencias de inteligencia o redes militares altamente clasificadas. No obstante, lo ocurrido recientemente en Australia recuerda que los frentes más expuestos son aquellos que sostienen la vida diaria de millones de personas. Los supermercados en apuros y la suspensión de compras evidencian que una interrupción digital trasciende de inmediato la pantalla y se traduce en incertidumbre en el abasto, en los pagos y en la confianza ciudadana.",
+              "A medida que las cadenas de suministro, los inventarios y los puntos de venta dependen de software conectado de forma permanente, cualquier brecha adquiere un efecto multiplicador. En temporadas de alto consumo como las fiestas decembrinas, la presión operativa sobre estas plataformas aumenta y los márgenes de maniobra se reducen, convirtiendo un incidente técnico en un asunto de orden público."
+            ]
+          },
+          {
+            "subtitulo": "El papel del Estado en plena emergencia",
+            "parrafos": [
+              "La decisión del Ejecutivo federal australiano de deshabilitar ciertas páginas durante las fiestas, en pleno proceso legislativo para proteger infraestructuras críticas, refleja un dilema clásico de la gobernanza digital. Por un lado, las autoridades buscan contener daños mayores y cerrar posibles vectores de entrada antes de que escalen hacia sectores aún más sensibles; por otro, desconectar servicios públicos o comerciales acarrea fricciones inmediatas para usuarios y empresas.",
+              "Este tipo de respuestas preventivas también marca un cambio de tono en la política tecnológica. Ya no se trata únicamente de emitir recomendaciones o guías de buenas prácticas para el sector privado, sino de asumir que la resiliencia de la red requiere coordinación directa, marcos legales actualizados y protocolos claros de contingencia que puedan activarse con rapidez cuando el volumen de las intrusiones supera las defensas habituales."
+            ]
+          },
+          {
+            "subtitulo": "Un ensayo para el resto del mundo",
+            "parrafos": [
+              "Lo que sucede en territorio australiano es observado con atención por gobiernos y corporaciones de otros continentes porque anticipa escenarios cada vez más frecuentes. La digitalización acelerada de servicios básicos rara vez avanza al mismo ritmo que la inversión en seguridad preventiva, dejando rezagos que los atacantes aprovechan con creciente sofisticación.",
+              "En definitiva, el episodio obliga a replantear la noción misma de infraestructura crítica. Hoy ese concepto abarca mucho más que carreteras, presas o redes eléctricas: incluye servidores, bases de datos y plataformas logísticas sin las cuales las ciudades modernas pierden buena parte de su capacidad de respuesta ante la rutina diaria."
+            ]
+          }
+        ],
+        "remate": "La seguridad digital ha dejado de ser un asunto exclusivo de departamentos técnicos para convertirse en un pilar de la estabilidad cotidiana.",
+        "fuente": "El País - Tecnología",
+        "imagen": null,
+        "numeroEdicion": "Ed. 009",
+        "apunteEditorial": {
+          "etiqueta": "Opinión",
+          "texto": "Confiar todo a la conectividad sin diseñar respaldos analógicos o planes de contingencia claros es apostar demasiado alto. La lección australiana invita a reforzar tanto el código como la preparación institucional.",
+          "autor": "Zibix"
+        },
+        "relacionado": {
+          "texto": "Volver al resumen principal de la edición.",
+          "seccion": "#portada"
+        }
+      },
+      {
+        "destacado": false,
+        "categoria": "Sociedad",
+        "autor": "Kragor",
+        "titulo": "A 35 años de la Navidad de 1991: las claves del colapso de la Unión Soviética",
+        "resumen": "Hace 35 años se oficializó la disolución de la Unión de Repúblicas Socialistas Soviéticas, un Estado integrado por 15 repúblicas con enorme peso político, económico y tecnológico. Repasar los factores de aquella caída ayuda a entender por qué su impacto sigue vigente hasta nuestros días.",
+        "secciones": [
+          {
+            "subtitulo": "El peso de un gigante aparentemente inmóvil",
+            "parrafos": [
+              "Durante décadas, la Unión de Repúblicas Socialistas Soviéticas proyectó la imagen de una estructura sólida, capaz de sostener una influencia global en los planos político, económico y tecnológico. Compuesta por 15 repúblicas, su existencia definía buena parte del equilibrio internacional de la segunda mitad del siglo XX, al punto de que muy pocos observadores anticiparon un desenlace tan veloz y definitivo.",
+              "La rapidez con la que se precipitó el final en la Navidad de 1991 recuerda una lección constante de la historia política: la estabilidad aparente puede ocultar tensiones acumuladas durante años. Cuando los mecanismos de adaptación se vuelven rígidos, las crisis económicas, administrativas y de legitimidad tienden a convergir de manera súbita."
+            ]
+          },
+          {
+            "subtitulo": "Las múltiples grietas de la disolución",
+            "parrafos": [
+              "Explicar el colapso soviético mediante una sola causa sería simplificar un proceso extraordinariamente complejo. En la historiografía contemporánea suelen converger al menos seis grandes líneas de análisis que abarcan desde el estancamiento económico y las dificultades de reforma hasta el auge de los nacionalismos en las repúblicas, el desgaste de la guerra fría y la pérdida de autoridad del poder central.",
+              "A medida que las reformas políticas y económicas abrieron espacios de discusión sin resolver las carencias materiales inmediatas, la cohesión del Estado se debilitó. En ese contexto, las decisiones de las dirigencias locales y el descrédito de las instituciones federales terminaron por acelerar una fragmentación que ya no encontró contención posible."
+            ]
+          },
+          {
+            "subtitulo": "Un eco que atraviesa el presente",
+            "parrafos": [
+              "Tres décadas y media después, la desaparición de la URSS continúa moldeando el mapa geopolítico de Europa del Este y Asia Central. Las fronteras trazadas entonces, los acuerdos de seguridad y las memorias colectivas heredadas de aquel periodo siguen siendo referencias indispensables para interpretar conflictos y alianzas contemporáneas.",
+              "Recordar aquella fecha no es únicamente un ejercicio de nostalgia o erudición histórica. Sirve también para mirar con prudencia las certidumbres del presente y comprender que los grandes bloques políticos, por extensos y poderosos que parezcan, dependen siempre de un delicado equilibrio entre economía, cohesión social y legitimidad."
+            ]
+          }
+        ],
+        "remate": "A 35 años de distancia, el final de la Unión Soviética permanece como uno de los recordatorios más elocuentes de la fragilidad de los imperios modernos.",
+        "fuente": "BBC Mundo",
+        "imagen": null,
+        "apunteEditorial": {
+          "etiqueta": "Opinión",
+          "texto": "La historia rara vez se repite de forma idéntica, pero sí rima en sus advertencias. Entender 1991 exige evitar las explicaciones fáciles y atender tanto a los datos económicos como a la fatiga social.",
+          "autor": "Kragor"
+        },
+        "relacionado": {
+          "texto": "Regresar a la portada de El remate.",
+          "seccion": "#portada"
+        }
+      },
+      {
+        "destacado": false,
+        "categoria": "Sociedad",
+        "autor": "Kragor",
+        "titulo": "Guerra de chips: por qué la tensión entre Estados Unidos y China inquieta a la economía global",
+        "resumen": "China advirtió sobre un posible caos económico mundial a raíz de la ley estadounidense sobre chips. Por su parte, Trump reconoció que la legislación probablemente provocaría una guerra comercial a gran escala, y algo peor, elevando la incertidumbre en el comercio internacional.",
+        "secciones": [
+          {
+            "subtitulo": "El corazón invisible de la industria moderna",
+            "parrafos": [
+              "Los semiconductores se han convertido en el engranaje indispensable de la economía del siglo XXI. Desde teléfonos móviles y electrodomésticos hasta automóviles, equipos médicos y servidores, prácticamente ningún sector productivo puede operar sin estos componentes diminutos cuya fabricación requiere cadenas de suministro altamente especializadas y distribuidas por distintos continentes.",
+              "Por esa razón, cualquier legislación que restrinja su comercio, su diseño o su manufactura trasciende rápidamente la esfera bilateral. Las advertencias de China sobre un caos económico mundial apuntan precisamente a esa interdependencia: cuando se alteran las reglas sobre un insumo básico, el impacto se propaga hacia precios, tiempos de entrega y planes de inversión en todo el planeta."
+            ]
+          },
+          {
+            "subtitulo": "Retórica de escalada y riesgo comercial",
+            "parrafos": [
+              "Las declaraciones de Trump, al reconocer que la legislación probablemente provocaría una guerra comercial a gran escala y algo peor, añaden un factor adicional de volatilidad. En el terreno económico, la incertidumbre suele ser tan costosa como los aranceles mismos, pues frena decisiones estratégicas de las empresas y encarece el financiamiento.",
+              "Cuando dos potencias vinculan el desarrollo tecnológico directamente con la seguridad nacional, el margen para la negociación pragmática tiende a estrecharse. Las medidas proteccionistas y las represalias comerciales dejan de responder únicamente a criterios de eficiencia y pasan a formar parte de una disputa por el liderazgo industrial de las próximas décadas."
+            ]
+          },
+          {
+            "subtitulo": "El costo para los países intermedios",
+            "parrafos": [
+              "En medio del pulso entre Washington y Pekín, el resto de las economías observa con cautela. Países manufactureros, mercados emergentes y socios comerciales de ambos bloques enfrentan el reto de adaptarse a reglas cambiantes sin comprometer su propio crecimiento ni quedar atrapados en la duplicación de cadenas productivas.",
+              "El desenlace de esta controversia definirá si el comercio global conserva un grado razonable de integración o si avanza hacia bloques tecnológicos cada vez más separados, con costos más altos y menor margen de cooperación para resolver desafíos compartidos."
+            ]
+          }
+        ],
+        "remate": "La disputa por los chips ya no es una nota técnica de industria: es uno de los ejes centrales de la economía política global.",
+        "fuente": "BBC Mundo",
+        "imagen": null,
+        "apunteEditorial": {
+          "etiqueta": "Opinión",
+          "texto": "En una guerra comercial a gran escala rara vez existen ganadores limpios. La factura termina repartiéndose entre industrias dependientes y consumidores finales en todos los continentes.",
+          "autor": "Kragor"
+        },
+        "relacionado": {
+          "texto": "Consulta también nuestra crónica deportiva de hoy.",
+          "seccion": "#deportes"
+        }
+      },
+      {
+        "destacado": false,
+        "categoria": "Consumo",
+        "autor": "Kragor",
+        "titulo": "Botones, hilos e Instagram: cómo los comercios tradicionales esquivan el cierre",
+        "resumen": "Negocios centenarios como La Crisálida, una mercería en A Coruña abierta desde 1942, han logrado evitar el cierre gracias a su presencia en redes sociales. Con videos espontáneos y cercanos, muestran el día a día del oficio y conquistan a cientos de miles de seguidores.",
+        "secciones": [
+          {
+            "subtitulo": "Del mostrador de barrio al escaparate global",
+            "parrafos": [
+              "Durante años, la narrativa dominante sobre el comercio minorista daba por sentada la desaparición gradual de las mercerías, ferreterías y tiendas de oficio frente al avance de las grandes cadenas y la venta en línea. Sin embargo, el caso de La Crisálida en A Coruña, fundada en 1942, muestra que la tradición y las herramientas digitales no tienen por qué estar reñidas.",
+              "Al llevar el mostrador a plataformas como Instagram con un estilo espontáneo y poco producido, su propietario Ramón Santos logró ampliar el alcance del negocio mucho más allá de las calles de Galicia. El interés de más de 818,000 seguidores demuestra que todavía existe una audiencia dispuesta a valorar el conocimiento práctico y la historia detrás de cada objeto cotidiano."
+            ]
+          },
+          {
+            "subtitulo": "La fuerza de lo auténtico frente al algoritmo",
+            "parrafos": [
+              "Resulta llamativo que el éxito de este tipo de iniciativas no dependa de grandes presupuestos publicitarios ni de producciones sofisticadas. Por el contrario, su atractivo radica en mostrar el trabajo diario tal como es: explicar para qué sirve un botón específico, cómo se elige un hilo o cómo se organiza una tienda que ha sobrevivido décadas.",
+              "En un entorno digital saturado de anuncios idénticos y mensajes prefabricados, la sencillez y el trato humano se convierten en un rasgo diferenciador. Los espectadores no solo buscan un producto, sino la certeza de que detrás de la pantalla hay alguien que conoce su oficio a fondo y disfruta compartirlo."
+            ]
+          },
+          {
+            "subtitulo": "Un alivio que exige constancia",
+            "parrafos": [
+              "Por supuesto, la visibilidad en redes sociales no resuelve por sí sola todos los retos del pequeño comercio, que sigue enfrentando costos fijos, competencia de precios y cambios en los hábitos de consumo. No obstante, abrir un canal directo con el público ofrece un respiro vital para negocios que antes se sentían abocados al cierre.",
+              "La lección que dejan estas tiendas centenarias es clara: adaptarse a los tiempos no implica renunciar a la identidad propia. A veces basta con encender la cámara, contar lo que siempre se ha sabido hacer y permitir que el mostrador siga conversando con el mundo."
+            ]
+          }
+        ],
+        "remate": "Entre hilos, agujas y pantallas, el comercio de toda la vida demuestra que la cercanía sigue teniendo audiencia.",
+        "fuente": "Xataka",
+        "imagen": null,
+        "apunteEditorial": {
+          "etiqueta": "Opinión",
+          "texto": "No hay mejor estrategia digital que un oficio bien aprendido y una voz honesta. Cuando un negocio cuenta su rutina sin artificios, el público suele responder con una lealtad difícil de comprar.",
+          "autor": "Kragor"
+        },
+        "relacionado": {
+          "texto": "Explora la columna cultural al final de la edición.",
+          "seccion": "#nota-ligera"
+        }
+      }
+    ]
+  },
+  "deportes": {
+    "titulo": "Deportes",
+    "autor": "Vrak",
+    "cronica": {
+      "titulo": "Un 2026 de oro en Coapa, rumores rumbo al Clausura y nuevas reglas en la Premier",
+      "parrafos": [
+        "El cierre de año deja una sonrisa imborrable en Coapa. El América Femenil firmó un 2026 histórico al conquistar el bicampeonato, un título internacional y un total de cuatro trofeos para las vitrinas azulcremas. Más allá del conteo de copas, la temporada consolidó un proyecto deportivo capaz de sostener la exigencia en distintos torneos y marcar la pauta en el futbol mexicano femenino, confirmando que la inversión sostenida y la continuidad en la plantilla terminan por rendir frutos palpables.",
+        "En la rama varonil de la Liga MX, la conversación ya apunta hacia el Clausura 2027. En medio del receso invernal, circulan versiones sobre tres fichajes con los que el América buscaría reforzar su plantel para volver a competir al máximo nivel. Como suele ocurrir en el mercado de invierno, conviene mantener la mesura y distinguir entre los deseos de la afición, los reportes de prensa y las operaciones que eventualmente se concreten en papel.",
+        "Mientras tanto, el futbol mexicano también encuentra motivo de reconocimiento en una posición clave: la portería. La Liga MX brilla en Latinoamérica bajo los tres palos, reafirmando una tradición de guardametas de jerarquía que han sido protagonistas tanto en sus clubes como en el panorama continental.",
+        "Del otro lado del Atlántico, la Premier League se prepara para un cambio regulatorio de peso: las casas de apuestas sin licencia en el Reino Unido tendrán prohibido patrocinar a los equipos deportivos, incluidos los clubes de la máxima categoría inglesa, como parte de un endurecimiento gubernamental. En lo estrictamente futbolístico, las estadísticas físicas también llaman la atención, con un Liverpool que corre menos que sus rivales de la liga pero realiza más esprints, abriendo el debate sobre si trabaja de forma más inteligente bajo Andoni Iraola o si se ve obligado a hacer concesiones."
+      ]
+    },
+    "resultados": [],
+    "proximos": [],
+    "apunteCronista": {
+      "etiqueta": "Apunte del cronista",
+      "texto": "Los cuatro trofeos del América Femenil en 2026 representan la vara más alta del futbol mexicano en el cierre de año. En Europa, sacar las apuestas sin licencia de las camisetas inglesas marca un paso necesario en la regulación del deporte.",
+      "autor": "Vrak"
+    },
+    "relacionado": {
+      "texto": "Regresa a la apertura de la edición.",
+      "seccion": "#portada"
+    }
+  },
+  "limitesConocimiento": {
+    "serie": "Serie semanal · Límites del Conocimiento",
+    "entrega": "Entrega 52",
+    "titulo": "Lenguaje y pensamiento",
+    "subtitulo": "Cuánto moldea el idioma la percepción y por qué seguimos debatiendo cómo aprende lenguaje un cerebro humano.",
+    "autor": "Zibix",
+    "imagen": null,
+    "parrafos": [
+      "Pocas preguntas han fascinado tanto a lingüistas, psicólogos y neurocientíficos como la relación entre las palabras que usamos y la manera en que percibimos el mundo. Cuando aprendemos un idioma, no solo incorporamos una lista de etiquetas para nombrar objetos ya existentes; también adoptamos categorías para el tiempo, el espacio, los colores y las emociones. El debate clásico gira en torno a si el lenguaje es apenas un vehículo para expresar pensamientos previos o si, en cambio, actúa como un lente que orienta nuestra atención y moldea nuestra memoria de lo vivido.",
+      "La evidencia contemporánea suele situarse en un punto intermedio más matizado que las posturas extremas. Por un lado, está claro que podemos concebir ideas, reconocer formas y sentir emociones sin necesidad de articular una oración completa. Por otro, las distinciones obligatorias de cada lengua —por ejemplo, si exige marcar el género, la ubicación espacial o la fuente de una información— influyen en aquello en lo que nos fijamos con mayor rapidez y facilidad cuando procesamos una escena o recordamos un acontecimiento.",
+      "Igual de abierta permanece la discusión sobre cómo logra un cerebro humano adquirir el lenguaje con tanta eficacia durante los primeros años de vida. Algunos enfoques destacan la existencia de predisposiciones biológicas que permiten extraer estructuras gramaticales complejas a partir de muestras limitadas. Otros ponen el acento en la capacidad general de aprendizaje estadístico y en la interacción social constante, subrayando que los niños no escuchan palabras en el vacío, sino inmersos en gestos, miradas y contextos compartidos.",
+      "Comprender estos mecanismos no solo ilumina el funcionamiento de la mente humana, sino que también ayuda a poner en perspectiva los avances recientes en procesamiento de lenguaje artificial. Mientras las máquinas generan texto combinando patrones masivos de datos, el cerebro infantil integra sonido, cuerpo, emoción y cultura en un proceso cuya elegancia todavía resiste una explicación única y definitiva."
+    ],
+    "cita": "Los límites de nuestro idioma no nos impiden imaginar el mundo, pero sí sugieren dónde solemos detener la mirada primero.",
+    "puntos": [
+      {
+        "titulo": "Atención selectiva",
+        "descripcion": "Cada lengua destaca distintos rasgos de la realidad, como el tiempo verbal o la relación espacial. Esa costumbre cotidiana entrena al hablante para registrar ciertos detalles con mayor prontitud."
+      },
+      {
+        "titulo": "Innatismo frente a aprendizaje",
+        "descripcion": "La ciencia sigue debatiendo cuánto del lenguaje viene predispuesto en nuestra biología y cuánto se construye mediante la exposición estadística y la convivencia social temprana."
+      },
+      {
+        "titulo": "Pensamiento sin palabras",
+        "descripcion": "La memoria visual, la orientación espacial y las intuiciones prácticas demuestran que no todo razonamiento humano depende estrictamente de la formulación verbal."
+      }
+    ],
+    "preguntasAbiertas": {
+      "titulo": "Preguntas abiertas",
+      "texto": "¿Hasta qué punto las personas bilingües alternan también formas distintas de recordar un mismo episodio según el idioma en que lo narran? ¿Qué papel exacto desempeña la interacción afectiva temprana frente a la simple exposición auditiva en el dominio de la gramática? Y si el lenguaje influye en la percepción, ¿cómo cambian nuestros hábitos de pensamiento cuando las herramientas digitales estandarizan las expresiones que usamos todos los días?"
+    },
+    "relacionado": {
+      "texto": "Lee las noticias destacadas de esta vespertina.",
+      "seccion": "#noticias"
+    }
+  },
+  "notaLigera": {
+    "categoria": "Columna cultural",
+    "titulo": "El arte de la sobremesa larga",
+    "autor": "Kragor",
+    "imagen": null,
+    "parrafos": [
+      "Hay un momento exacto en las reuniones decembrinas en que los platos ya quedaron vacíos, las servilletas descansan dobladas sin mucho rigor y nadie se levanta todavía de la mesa. Es la frontera invisible donde la comida termina y empieza la sobremesa, ese territorio sin reloj en el que la conversación pierde el orden del día y se permite saltar de un recuerdo de infancia a un chiste gastado sin que nadie exija coherencia.",
+      "En una época acostumbrada a medir la utilidad de cada minuto, la sobremesa resulta deliciosamente improductiva. No resuelve pendientes, no optimiza agendas ni produce métricas que valga la pena compartir. Su único propósito es sostener la compañía un rato más, alargar el café o el ponche y aceptar que las historias más queridas suelen ser aquellas que ya todos conocen, pero que necesitan escucharse de nuevo para confirmar que siguen ahí.",
+      "También es un pequeño ejercicio de convivencia democrática. En la sobremesa rara vez sobreviven los discursos solemnes: basta una ocurrencia discreta desde el otro extremo de la mesa para devolver la conversación al terreno de lo humano. Quienes hablan demasiado descubren que les falta aire, y quienes suelen callar encuentran por fin la pausa exacta para soltar la mejor frase de la tarde.",
+      "Quizá por eso se recuerda tanto el calor de esas sillas incómodas. Los muebles cambian, los menús se renuevan y los años dejan ausencias, pero el hábito de quedarse un poco más alrededor de la mesa sigue siendo una de las formas más sencillas y eficaces de hacer tiempo junto a los demás."
+    ],
+    "apunteEditorial": {
+      "etiqueta": "Dato al margen",
+      "texto": "La sobremesa no figura en ningún manual de productividad, y probablemente ahí radique su mayor mérito. Mientras el café siga tibio, siempre queda espacio para una historia más.",
+      "autor": "Kragor"
+    }
+  },
+  "trivia": {
+    "pregunta": "¿Qué idioma hablado en América del Sur es el origen de palabras cotidianas en español como 'cancha', 'papa', 'carpa' y 'choclo'?",
+    "respuesta": "El quechua.",
+    "nota": "El quechua fue la lengua principal del Imperio inca y sigue siendo hablado por millones de personas en países como Perú, Bolivia y Ecuador. Su influencia léxica en el español es notable, especialmente en términos relacionados con la agricultura, la geografía y la vida cotidiana."
+  }
+}
