@@ -1,11 +1,19 @@
 [
   {
+    "id": "2026-12-27-dominical",
+    "numeroEdicion": "Ed. 011",
+    "fecha": "27 de diciembre de 2026",
+    "tipoEdicion": "Dominical",
+    "titulo": "El engaño de hacerlo todo a la vez, la memoria de piedra y el pulso de fin de año",
+    "archivo": "./data/latest.json"
+  },
+  {
     "id": "2026-12-26-matutina",
     "numeroEdicion": "Ed. 010",
     "fecha": "26 de diciembre de 2026",
     "tipoEdicion": "Matutina",
     "titulo": "Entre el eco de 1991, la complacencia de las máquinas y la cosecha dorada en Coapa",
-    "archivo": "./data/latest.json"
+    "archivo": "./data/archivo/2026-12-26-matutina.json"
   },
   {
     "id": "2026-12-25-vespertina",
