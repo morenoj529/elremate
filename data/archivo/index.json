@@ -1,11 +1,19 @@
 [
   {
+    "id": "2026-12-28-vespertina",
+    "numeroEdicion": "Ed. 012",
+    "fecha": "28 de diciembre de 2026",
+    "tipoEdicion": "Vespertina",
+    "titulo": "Entre el puerto en tensión, la medicina obediente y el pulso del cierre de año",
+    "archivo": "./data/latest.json"
+  },
+  {
     "id": "2026-12-27-dominical",
     "numeroEdicion": "Ed. 011",
     "fecha": "27 de diciembre de 2026",
     "tipoEdicion": "Dominical",
     "titulo": "El engaño de hacerlo todo a la vez, la memoria de piedra y el pulso de fin de año",
-    "archivo": "./data/latest.json"
+    "archivo": "./data/archivo/2026-12-27-dominical.json"
   },
   {
     "id": "2026-12-26-matutina",

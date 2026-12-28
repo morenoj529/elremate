@@ -1,0 +1,314 @@
+{
+  "id": "2026-12-27-dominical",
+  "numeroEdicion": "Ed. 011",
+  "tipoEdicion": "Dominical",
+  "fecha": "Domingo, 27 de diciembre de 2026",
+  "apertura": {
+    "numeroEdicion": "Ed. 011",
+    "titulo": "El engaño de hacerlo todo a la vez, la memoria de piedra y el pulso de fin de año",
+    "bajada": "En esta edición dominical revisamos el peaje cognitivo de la multitarea cotidiana, un hallazgo arqueológico en Antequera sobre el poder femenino y la presencia naval estadounidense frente a Cuba. Además, cerramos la jornada con el tablero futbolístico rumbo al Clausura 2027 y un ensayo sobre el lenguaje y la percepción.",
+    "autor": "Kragor",
+    "imagen": null,
+    "parrafos": [
+      "Vivimos convencidos de que atender múltiples estímulos al mismo tiempo es una virtud moderna y una prueba de eficiencia. La escena se repite en cualquier oficina o sala de estar: quince pestañas abiertas en el navegador, notificaciones que parpadean en la esquina de la pantalla, mensajes respondidos a toda prisa y un pódcast de fondo mientras se intenta redactar un informe. La ciencia lleva veinticinco años señalando que ese supuesto malabarismo no es tal, sino un cambio constante de atención que desgasta la concentración y deja una factura silenciosa en la memoria de trabajo.",
+      "Mientras la tecnología nos empuja a fragmentar la mente en segundos, la arqueología recuerda ritmos mucho más pausados y estructuras sociales que apenas empezamos a comprender. Un estudio internacional sobre dos tumbas excepcionales en el entorno de los dólmenes de Antequera, sitio Patrimonio de la Humanidad, apunta al papel de poder que ejercieron las mujeres hace 5,000 años en una comunidad que casi no abandonaba su territorio, ni siquiera para intercambiar ganado. La piedra y los ajuares funerarios obligan a mirar de nuevo cómo se organizaban aquellas sociedades antiguas.",
+      "En el plano geopolítico contemporáneo, la atención regional se posa sobre el Caribe tras el avistamiento de un buque de guerra de Estados Unidos frente a las costas de Cuba, en medio de un clima de tensiones diplomáticas con el gobierno de la isla. El navío USS Hershel \"Woody\" Williams transportaba en su cubierta cuatro helicópteros de la unidad que participó en la captura de Nicolás Maduro en Venezuela hace casi un año, un detalle visual que subraya la sensibilidad estratégica del momento y el peso simbólico de los movimientos navales.",
+      "En las canchas y escritorios deportivos, el cierre de diciembre mantiene un ritmo distinto entre la planeación de la Liga MX y la acción europea. El América ocupa buena parte de la conversación entre rumores de fichajes, dudas sobre su pretemporada y el interés por saber quién transmitirá sus partidos en el Clausura 2027. Al otro lado del Atlántico, el Manchester City venció 2-1 al Newcastle con un golazo de Jeremy Doku que salvó un nuevo error de Gianluigi Donnarumma, mientras que el regreso goleador de Joao Pedro con el Chelsea añade otro matiz a la jornada dominical."
+    ],
+    "apunteEditorial": {
+      "etiqueta": "Apunte editorial",
+      "texto": "Los domingos sirven para bajar el volumen del ruido inmediato y leer con un poco más de perspectiva. Hoy nuestra portada cruza la psicología cotidiana, la historia profunda de hace cinco milenios y la tensión naval en el Caribe con la serenidad de quien prefiere entender antes que correr.",
+      "autor": "Kragor"
+    },
+    "relacionado": {
+      "etiqueta": "En este número",
+      "texto": "Explora las tres crónicas centrales de esta edición dominical.",
+      "seccion": "#noticias"
+    }
+  },
+  "enSeguimiento": [
+    {
+      "nota": "Serie semanal:",
+      "titulo": "Lenguaje y percepción humana",
+      "seccion": "#limites"
+    },
+    {
+      "nota": "Ciencia:",
+      "titulo": "El mito de la multitarea",
+      "seccion": "#noticias"
+    },
+    {
+      "nota": "Deportes:",
+      "titulo": "América y la Premier League",
+      "seccion": "#deportes"
+    }
+  ],
+  "clima": {
+    "ciudad": "Los Mochis, Sinaloa",
+    "autor": "Plorba",
+    "resumen": "Despejado, mínima de 11 °C y máxima de 31 °C.",
+    "minima": "11 °C",
+    "maxima": "31 °C",
+    "tramos": [
+      {
+        "nombre": "Mañana",
+        "horario": "07:00 – 11:00",
+        "temperatura": "16 °C",
+        "condicion": "Despejado",
+        "lluvia": "0 %",
+        "viento": "9 km/h",
+        "humedad": "48 %"
+      },
+      {
+        "nombre": "Mediodía",
+        "horario": "11:00 – 15:00",
+        "temperatura": "29 °C",
+        "condicion": "Despejado",
+        "lluvia": "0 %",
+        "viento": "9 km/h",
+        "humedad": "18 %"
+      },
+      {
+        "nombre": "Tarde",
+        "horario": "15:00 – 19:00",
+        "temperatura": "27 °C",
+        "condicion": "Despejado",
+        "lluvia": "0 %",
+        "viento": "14 km/h",
+        "humedad": "28 %"
+      },
+      {
+        "nombre": "Noche",
+        "horario": "19:00 – 23:00",
+        "temperatura": "19 °C",
+        "condicion": "Despejado",
+        "lluvia": "0 %",
+        "viento": "10 km/h",
+        "humedad": "73 %"
+      }
+    ],
+    "nota": "Este domingo en Los Mochis el cielo permanecerá completamente despejado, con una temperatura mínima de 11 °C y una máxima de 31 °C, sin probabilidad de lluvia en ningún tramo del día. Durante la mañana, entre las 07:00 y las 11:00 horas, se registrarán 16 °C con viento ligero de 9 km/h y humedad de 48 %. Hacia el mediodía, de las 11:00 a las 15:00, el termómetro subirá a 29 °C y el ambiente se volverá notablemente seco con 18 % de humedad. Por la tarde, entre las 15:00 y las 19:00, se prevén 27 °C y viento de 14 km/h, cerrando la noche con 19 °C y 73 % de humedad."
+  },
+  "noticias": {
+    "titulo": "Noticias y artículos",
+    "introduccion": "Tres lecturas de fondo sobre cómo funciona nuestra atención frente a las pantallas, el poder femenino en la prehistoria europea y la presencia militar en aguas del Caribe.",
+    "articulos": [
+      {
+        "destacado": true,
+        "categoria": "Tecnología",
+        "autor": "Zibix",
+        "titulo": "La trampa de la multitarea: veinticinco años de ciencia contra un hábito que no soltamos",
+        "resumen": "Aunque la cultura laboral moderna celebra la capacidad de atender quince pestañas, mensajes y pódcasts al mismo tiempo, la evidencia científica lleva veinticinco años demostrando que el cerebro humano no realiza varias tareas complejas a la vez. Lo que sentimos como agilidad cotidiana suele ser un desgaste silencioso que merma la concentración y el rendimiento.",
+        "secciones": [
+          {
+            "subtitulo": "La coreografía invisible del desgaste",
+            "parrafos": [
+              "La estampa resulta familiar para casi cualquier persona que trabaje frente a una computadora: quince pestañas abiertas en el navegador, la ventana de mensajería laboral parpadeando en una esquina, una respuesta rápida en el teléfono mientras un pódcast suena en los audífonos y, en teoría, un informe avanzando en la pantalla principal. La escena parece el estado natural del empleado contemporáneo, pero desde el punto de vista cognitivo encierra una ilusión persistente. El cerebro no procesa esos frentes en paralelo como si tuviera varios núcleos independientes.",
+              "En realidad, lo que ocurre es un salto veloz de un foco a otro. Cada vez que interrumpimos la lectura de un párrafo para revisar un mensaje o escuchar una frase del audio, nuestra atención debe abandonar el contexto previo y reconstruirlo segundos después. Ese vaivén consume energía mental y deja un rastro de fatiga que rara vez se percibe de golpe, pero que al final de la jornada explica por qué cuesta tanto sostener una idea compleja o recordar un dato sencillo que acabamos de leer."
+            ]
+          },
+          {
+            "subtitulo": "Por qué nos seduce el engaño",
+            "parrafos": [
+              "Si la ciencia lleva un cuarto de siglo señalando las limitaciones de la multitarea, la pregunta inevitable es por qué seguimos aferrados a ella con tanto entusiasmo. Parte de la respuesta radica en la recompensa inmediata: responder un mensaje o cerrar una alerta produce una pequeña sensación de avance tangible, mucho más fácil de obtener que resolver un problema difícil o redactar un documento largo. El cerebro confunde la actividad frenética con el progreso real y nos premia con la impresión de estar al mando de todo.",
+              "Además, el diseño actual de los entornos digitales amplifica esa tendencia. Las aplicaciones compiten por segundos de atención mediante avisos sonoros, puntos rojos y flujos interminables de información. Incluso quienes conocen perfectamente el costo de las interrupciones terminan cediendo por la presión implícita de estar siempre disponibles. En ese ecosistema, concentrarse en una sola tarea durante una hora seguida puede sentirse casi como una excentricidad o una falta de respuesta frente a las demandas del equipo."
+            ]
+          },
+          {
+            "subtitulo": "Recuperar la pausa en la era de las pestañas",
+            "parrafos": [
+              "Reconocer que la multitarea es un peaje y no un superpoder permite replantear hábitos cotidianos sin necesidad de renunciar a la tecnología. No se trata de volver a los archivadores de papel, sino de devolverle cierto orden al tiempo de atención. Separar el momento de la comunicación rápida del tiempo dedicado al análisis profundo reduce la fricción mental y mejora la calidad del trabajo, además de disminuir la sensación de agotamiento crónico con la que muchos cierran el día.",
+              "A escala colectiva, el reto es todavía mayor porque implica cambiar expectativas laborales. Mientras se premie la velocidad de respuesta por encima de la claridad del pensamiento, el engaño de las quince pestañas seguirá dominando el paisaje. La evidencia acumulada durante veinticinco años ofrece una conclusión sobria pero útil: hacer menos cosas a la vez no es quedarse atrás, sino la condición mínima para hacer bien lo que realmente importa."
+            ]
+          }
+        ],
+        "remate": "Nuestro cerebro disfruta la ilusión de ser omnipresente, aunque cada cambio de pestaña le cobre una comisión invisible. A veces, la mayor innovación productiva consiste simplemente en cerrar una ventana y terminar el párrafo.",
+        "fuente": "Xataka",
+        "imagen": null,
+        "numeroEdicion": "Ed. 011",
+        "apunteEditorial": {
+          "etiqueta": "Opinión",
+          "texto": "La multitarea moderna tiene muy buena prensa porque parece eficiente a primera vista. Basta apagar las notificaciones durante una tarde para notar cuánto ruido sobraba y qué poco de lo urgente era realmente importante.",
+          "autor": "Zibix"
+        },
+        "relacionado": {
+          "texto": "Lee también el ensayo dominical sobre lenguaje y pensamiento.",
+          "seccion": "#limites"
+        }
+      },
+      {
+        "destacado": false,
+        "categoria": "Ciencia",
+        "autor": "Zibix",
+        "titulo": "Dos tumbas en Antequera y el poder de las mujeres hace 5,000 años",
+        "resumen": "Un estudio internacional sobre el yacimiento de los dólmenes de Antequera revela que dos tumbas excepcionales apuntan al liderazgo y poder de las mujeres en aquella sociedad. La investigación también indica que sus habitantes, hace 5,000 años, apenas abandonaban la zona, ni siquiera para intercambiar ganado.",
+        "secciones": [
+          {
+            "subtitulo": "La arquitectura funeraria como espejo social",
+            "parrafos": [
+              "Los dólmenes de Antequera, reconocidos como Patrimonio de la Humanidad, han fascinado durante décadas por la escala monumental de sus construcciones en piedra. Sin embargo, más allá de la ingeniería megalítica, las tumbas funcionan como archivos silenciosos sobre cómo se distribuía la autoridad en las comunidades prehistóricas. El hallazgo analizado por el equipo internacional pone el foco en dos enterramientos excepcionales que rompen con ideas preconcebidas sobre las jerarquías de género en la Antigüedad.",
+              "Durante mucho tiempo, la arqueología interpretó la presencia de ajuares suntuosos o sepulturas destacadas bajo el supuesto automático de que pertenecían a líderes masculinos. Cuando las herramientas científicas modernas permiten examinar los restos con mayor precisión, el panorama se vuelve más rico y complejo. En Antequera, la evidencia vinculada a estas dos tumbas apunta directamente al papel central y al poder que ejercían las mujeres dentro de la estructura social que levantó estos monumentos."
+            ]
+          },
+          {
+            "subtitulo": "Una comunidad arraigada a su territorio",
+            "parrafos": [
+              "El otro dato revelador del estudio internacional tiene que ver con la movilidad de aquellos pobladores. Hace 5,000 años, las personas que habitaban el entorno de los dólmenes apenas abandonaban la zona, ni siquiera para realizar intercambios de ganado. Esta permanencia sugiere un grado notable de autosuficiencia y un vínculo profundo con el paisaje local, capaz de sostener tanto la vida cotidiana como las grandes obras colectivas que requerían esfuerzo coordinado.",
+              "En contraste con la imagen clásica de poblaciones nómadas o en constante tránsito comercial, el caso de Antequera dibuja una sociedad sedentaria y cohesionada. El arraigo geográfico no significaba necesariamente atraso ni aislamiento cultural, sino estabilidad. Mantener una comunidad durante generaciones en el mismo enclave permitió consolidar saberes constructivos, tradiciones rituales y estructuras de autoridad suficientemente firmes como para perdurar en la memoria material de la piedra."
+            ]
+          },
+          {
+            "subtitulo": "Releer la historia con mejores preguntas",
+            "parrafos": [
+              "Cada vez que un estudio como este ilumina la prehistoria, también obliga a revisar los lentes con los que observamos el pasado. La historia humana no siguió un único guion rígido ni una evolución idéntica en todas las regiones. Descubrir sociedades en las que el poder femenino ocupaba un lugar destacado hace cinco milenios recuerda que los arreglos sociales siempre han sido más diversos de lo que suelen resumir los manuales escolares.",
+              "Además, el valor de estos hallazgos trasciende la anécdota arqueológica. Al analizar con rigor los restos de Antequera, la ciencia nos devuelve una imagen más honesta de nuestros orígenes: comunidades capaces de obras extraordinarias, arraigadas a su tierra y organizadas bajo equilibrios de poder que apenas empezamos a descifrar cinco mil años después."
+            ]
+          }
+        ],
+        "remate": "Las piedras de Antequera no solo miden el paso de los siglos; también corrigen suposiciones viejas sobre quién dirigía a quienes las levantaron. Mirar el pasado sin prejuicios suele traer las sorpresas más sólidas.",
+        "fuente": "El País - Ciencia",
+        "imagen": null,
+        "apunteEditorial": {
+          "etiqueta": "Opinión",
+          "texto": "Es notable cómo una tumba puede contar más sobre la vida de una comunidad que muchos discursos modernos. La arqueología contemporánea hace un trabajo admirable al dejar que los datos hablen por encima de la costumbre.",
+          "autor": "Zibix"
+        },
+        "relacionado": {
+          "texto": "Vuelve a la portada para revisar el panorama completo del día.",
+          "seccion": "#portada"
+        }
+      },
+      {
+        "destacado": false,
+        "categoria": "Sociedad",
+        "autor": "Kragor",
+        "titulo": "Un buque de guerra estadounidense frente a las costas de Cuba reaviva la tensión regional",
+        "resumen": "El buque de guerra USS Hershel \"Woody\" Williams fue visto frente a las costas de Cuba en medio de tensiones con el gobierno de la isla. La embarcación transportaba en su cubierta cuatro helicópteros de la unidad que participó en la captura de Nicolás Maduro en Venezuela hace casi un año.",
+        "secciones": [
+          {
+            "subtitulo": "Una señal visible en el horizonte caribeño",
+            "parrafos": [
+              "En geopolítica, el movimiento de una embarcación militar rara vez pasa inadvertido, especialmente cuando ocurre en aguas tan sensibles como las que rodean a Cuba. El avistamiento del buque de guerra estadounidense USS Hershel \"Woody\" Williams frente a las costas de la isla se produce en un momento marcado por tensiones con el gobierno cubano. Más allá de las rutas habituales de navegación, la presencia física de un navío de ese porte funciona como un recordatorio silencioso de la capacidad de despliegue en el Caribe.",
+              "La diplomacia naval suele moverse en un terreno ambiguo donde los gestos hablan tanto como los comunicados oficiales. No hace falta una declaración estridente para que una imagen enviada desde el mar genere preocupación en las cancillerías de la región. En un entorno históricamente cargado de suspicacias entre Washington y La Habana, cada milla recorrida por un buque de guerra se interpreta bajo el prisma de la estrategia y la disuasión."
+            ]
+          },
+          {
+            "subtitulo": "El peso simbólico de la cubierta",
+            "parrafos": [
+              "Lo que más atención ha despertado no es únicamente el navío en sí, sino lo que llevaba sobre su cubierta: cuatro helicópteros pertenecientes a la unidad que participó en la captura de Nicolás Maduro en Venezuela hace casi un año. En la lectura internacional, esa coincidencia temporal y material añade una carga simbólica innegable. Los antecedentes recientes en la región pesan en la memoria colectiva y condicionan la forma en que gobiernos y ciudadanos interpretan cualquier maniobra cercana.",
+              "El recuerdo de aquella operación en Venezuela mantiene viva la percepción de que la política exterior estadounidense en el hemisferio puede pasar con rapidez de la presión diplomática a la acción directa. Por eso, la aparición de aeronaves vinculadas a esa unidad frente a las costas cubanas multiplica las especulaciones sobre el alcance real de las tensiones actuales y sobre el margen de diálogo que todavía existe entre las partes."
+            ]
+          },
+          {
+            "subtitulo": "La incertidumbre de la vecindad",
+            "parrafos": [
+              "Para los habitantes del Caribe y de América Latina en general, este tipo de episodios devuelve a la agenda un viejo conocido: la fragilidad de la estabilidad regional cuando las potencias cruzan mensajes militares. Mientras las capitales evalúan el significado de cada movimiento, la población local suele experimentar la incertidumbre de vivir en un tablero cuyas reglas rara vez se deciden en casa.",
+              "Queda por ver si este avistamiento se traduce en una escalada mayor o si permanece en el plano de la demostración de fuerza rutinaria. En cualquiera de los dos escenarios, el episodio confirma que el estrecho espacio marítimo entre Estados Unidos y Cuba sigue siendo uno de los termómetros políticos más delicados del continente."
+            ]
+          }
+        ],
+        "remate": "En el mar, cuatro helicópteros sobre una cubierta dicen mucho más que una rueda de prensa. La región observa con cautela cada estela que se dibuja frente a la isla.",
+        "fuente": "BBC Mundo",
+        "imagen": null,
+        "apunteEditorial": {
+          "etiqueta": "Opinión",
+          "texto": "La historia del Caribe enseña que los símbolos militares nunca son neutrales. Cuando la memoria de un operativo reciente sigue fresca, cualquier movimiento naval adquiere una resonancia que trasciende la rutina.",
+          "autor": "Kragor"
+        },
+        "relacionado": {
+          "texto": "Consulta también el análisis de portada de esta edición dominical.",
+          "seccion": "#portada"
+        }
+      }
+    ]
+  },
+  "deportes": {
+    "titulo": "Deportes",
+    "autor": "Vrak",
+    "cronica": {
+      "titulo": "Entre el rumor de Coapa, el susto en el arco del City y el regreso de Joao Pedro",
+      "parrafos": [
+        "El cierre de diciembre en la Liga MX suele jugarse tanto en las oficinas como en las canchas, y el Club América vuelve a acaparar buena parte de la conversación. Entre los rumores más fuertes de fichajes rumbo al próximo torneo destaca la interrogante sobre una eventual llegada de Julián Palacios al conjunto azulcrema, aunque por ahora todo permanece en el terreno de las versiones de mercado. Al mismo tiempo, la afición americanista sigue de cerca las dudas sobre la pretemporada y la logística de transmisiones para el Clausura 2027.",
+        "Esa mezcla de expectativa y paciencia es habitual antes de que ruede el balón en enero. En Coapa saben que cada nombre que circula en los medios despierta debate inmediato sobre si encaja o no en la plantilla, mientras el cuerpo técnico afina la preparación física. Más allá de los rumores, lo concreto para la hinchada es esperar la confirmación oficial de altas, bajas y el calendario definitivo de partidos televisados para el siguiente semestre.",
+        "En Inglaterra, la Premier League dejó una jornada de emociones fuertes para el Manchester City, que derrotó 2-1 al Newcastle United para hilar victorias consecutivas en liga por primera vez desde octubre. La figura salvadora fue Jeremy Doku, cuyo disparo con efecto borró el sonrojo de otro error grave de Gianluigi Donnarumma bajo los tres palos. La situación del guardameta abrió el debate de inmediato, al punto de que el propio Enzo Maresca reconoció que el portero italiano podría necesitar un descanso tras su nuevo fallo.",
+        "También en el futbol inglés, el Chelsea encontró un motivo de optimismo con el regreso de Joao Pedro tras dos meses de ausencia. El atacante celebró su vuelta a la actividad marcando un gol, demostrando que conserva el olfato frente al arco pese al tiempo fuera de las canchas. Así, entre los rumores invernales de la Liga MX y la intensidad de la Premier League, el futbol despide el año recordando que en este deporte ni el descanso decembrino detiene la trama."
+      ]
+    },
+    "resultados": [],
+    "proximos": [],
+    "apunteCronista": {
+      "etiqueta": "Apunte del cronista",
+      "texto": "Nada define mejor el final de diciembre que un rumor de fichaje sin confirmar en México y una tarde agitada de Premier League en Inglaterra. El futbol tiene esa virtud: incluso cuando parece en pausa, siempre deja un arco temblando o una afición haciendo cuentas.",
+      "autor": "Vrak"
+    },
+    "relacionado": {
+      "texto": "Regresa a la portada para leer las noticias principales del domingo.",
+      "seccion": "#portada"
+    }
+  },
+  "limitesConocimiento": {
+    "serie": "Serie semanal · Límites del Conocimiento",
+    "entrega": "Entrega 52",
+    "titulo": "Lenguaje y pensamiento: las fronteras invisibles de lo que decimos",
+    "subtitulo": "Cuánto moldea el idioma la percepción y por qué seguimos debatiendo cómo aprende lenguaje un cerebro humano",
+    "autor": "Zibix",
+    "imagen": null,
+    "parrafos": [
+      "Desde el momento en que pronunciamos nuestra primera palabra, el lenguaje parece una herramienta tan natural como respirar. Nos sirve para pedir agua, explicar un recuerdo, discutir una idea o bromear con un amigo. Sin embargo, cuando intentamos responder con rigor qué relación exacta existe entre las palabras que usamos y la forma en que percibimos la realidad, entramos en uno de los debates más persistentes de la ciencia cognitiva y la filosofía. La pregunta de fondo es tan sencilla como inquietante: ¿el idioma simplemente etiqueta lo que ya vemos en el mundo, o participa activamente en construir aquello que somos capaces de notar y recordar?",
+      "Quienes defienden una influencia fuerte del idioma señalan que cada lengua recorta la realidad de una manera particular. Existen idiomas que distinguen con precisión matices de color que para otros hablantes se agrupan bajo un solo término, o lenguas que describen la orientación espacial usando siempre los puntos cardinales en lugar de términos relativos como izquierda y derecha. En esos casos, el hablante debe prestar atención constante a detalles específicos solo para poder armar una oración correcta. La práctica diaria de nombrar ciertas diferencias podría afilar la percepción y volver más visible aquello que en otra cultura pasa inadvertido.",
+      "En la vereda opuesta, una corriente escéptica recuerda que las personas pueden percibir y razonar sobre conceptos para los cuales no tienen una palabra exacta. Un ser humano es capaz de distinguir un objeto nuevo antes de bautizarlo, y los bebés comprenden relaciones básicas de causa, espacio y cantidad mucho antes de dominar una conversación. Desde esta perspectiva, el pensamiento sería más amplio y profundo que el vocabulario, y el idioma funcionaría más bien como un sistema de traducción imperfecto que nos permite compartir ideas que ya existían en la mente antes de ser pronunciadas.",
+      "El debate se complica todavía más cuando nos preguntamos cómo diablos aprende a hablar un cerebro humano en tan pocos años. Un niño pequeño está expuesto a un flujo caótico de sonidos, frases incompletas y conversaciones cruzadas, y aun así logra deducir reglas gramaticales complejas que nadie le explicó formalmente en un pizarrón. Para algunos investigadores, esto solo es posible porque nacemos con una predisposición biológica específica para el lenguaje, una especie de arquitectura innata que guía el aprendizaje desde el principio y nos prepara para reconocer patrones sintácticos con una facilidad asombrosa.",
+      "Otros especialistas sostienen que no hace falta postular mecanismos tan rígidos ni exclusivos. Según este enfoque, el cerebro infantil sería un detector extraordinariamente potente de regularidades estadísticas, apoyado en la interacción social constante. Al escuchar millones de sonidos acompañados de gestos, miradas y contextos reales, el niño va tejiendo asociaciones cada vez más precisas entre las palabras y sus significados. El lenguaje no surgiría de un molde previo aislado, sino del encuentro cotidiano entre un cerebro plástico, la necesidad de comunicarse y la paciencia infinita del entorno humano.",
+      "A pesar de los avances en neurología y lingüística, la disputa sigue abierta porque ambas posturas capturan una parte real del fenómeno. La mente humana no es una hoja en blanco donde el idioma escribe todo sin resistencia, pero tampoco es una cámara neutral que ignora las categorías de su propia lengua. Aprender a hablar es adquirir un mapa compartido para movernos por la experiencia, un mapa que nos ayuda a orientarnos aunque nunca logre abarcar por completo el territorio silencioso de lo que pensamos y sentimos."
+    ],
+    "cita": "El idioma no solo transporta nuestros pensamientos; también entrena la mirada para notar aquello que tiene nombre.",
+    "puntos": [
+      {
+        "titulo": "Categorías que guían la atención",
+        "descripcion": "Las distinciones obligatorias de cada lengua, como los matices de color o las referencias espaciales, pueden entrenar al hablante para prestar atención a detalles específicos del entorno. No impiden ver otras cosas, pero sí vuelven más frecuentes ciertos hábitos mentales."
+      },
+      {
+        "titulo": "Pensar más allá de las palabras",
+        "descripcion": "La experiencia cotidiana demuestra que muchas intuiciones, imágenes y emociones ocurren antes de encontrar una frase adecuada. Los niños pequeños y los adultos frente a sensaciones nuevas confirman que el pensamiento rebasa los límites del diccionario."
+      },
+      {
+        "titulo": "El enigma de la adquisición infantil",
+        "descripcion": "Todavía se discute cuánto peso tienen las predisposiciones biológicas innatas frente al aprendizaje estadístico y la interacción social. La rapidez con la que un cerebro joven domina la gramática sigue siendo uno de los fenómenos más notables de la mente."
+      },
+      {
+        "titulo": "Lenguaje como memoria compartida",
+        "descripcion": "Más allá de su papel en la percepción individual, el idioma funciona como un puente que permite acumular conocimientos a lo largo de generaciones. Cada palabra heredada condensa una forma previa de entender y organizar el mundo."
+      }
+    ],
+    "preguntasAbiertas": {
+      "titulo": "Preguntas abiertas",
+      "texto": "¿Qué aspectos de nuestra propia experiencia estamos pasando por alto simplemente porque nuestro idioma no tiene una palabra cotidiana para nombrarlos? ¿Hasta qué punto aprender una segunda lengua modifica realmente la forma en que recordamos eventos o tomamos decisiones? Y si la conversación humana es esencial para adquirir el habla, ¿cómo cambiará el aprendizaje del lenguaje en generaciones que crecen rodeadas de voces sintéticas y pantallas?"
+    },
+    "relacionado": {
+      "texto": "Explora la nota de Tecnología sobre los límites de nuestra atención.",
+      "seccion": "#noticias"
+    }
+  },
+  "notaLigera": {
+    "categoria": "Columna cultural",
+    "titulo": "El discreto arte de ordenar una mesa el domingo por la tarde",
+    "autor": "Kragor",
+    "imagen": null,
+    "parrafos": [
+      "Existen tareas domésticas que nadie presume en una conversación de sobremesa pero que poseen una extraña capacidad terapéutica. Ordenar la mesa del comedor un domingo por la tarde pertenece a esa categoría discreta. Durante la semana, esa superficie plana funciona como territorio de paso: llaves olvidadas, un suéter doblado a medias, un recibo por revisar, una taza que ya perdió el calor hace horas. Dejarla despejada no resuelve los problemas del lunes, pero ofrece una tregua visual que el ánimo agradece de inmediato.",
+      "El ritual tiene sus pequeñas reglas no escritas. Primero se retira lo que no pertenece ahí, con ese gesto metódico de devolver cada objeto a su esquina correspondiente. Luego viene el paño húmedo sobre la madera o el vidrio, un movimiento repetitivo que no exige grandes decisiones estratégicas ni respuestas urgentes. Es una labor breve y agradecida porque el resultado se nota al instante: donde antes había desorden acumulado, de pronto vuelve a aparecer un espacio abierto y limpio.",
+      "Tal vez nos gusta tanto ese instante porque ofrece una sensación de cierre que en otros ámbitos casi nunca existe. Muchas ocupaciones modernas se quedan siempre a medias, abiertas a una revisión adicional o a un cambio de última hora. En cambio, una mesa limpia es un asunto terminado por derecho propio. No hace falta pedir autorización para darla por buena ni esperar una evaluación externa para notar que el trabajo quedó hecho.",
+      "Cuando la tarde empieza a enfriarse y la luz cambia de tono sobre la sala, sentarse frente a esa superficie despejada con un libro o un vaso de agua tiene algo de pequeño lujo gratuito. No se necesita un viaje largo ni un gran presupuesto para fabricar un rato de calma. A veces basta con recoger las llaves, pasar el trapo con paciencia y permitir que la casa respire un poco antes de que arranque la semana."
+    ],
+    "apunteEditorial": {
+      "etiqueta": "Dato al margen",
+      "texto": "Una mesa despejada rara vez dura así más de cuarenta y ocho horas, pero ese breve intervalo de orden justifica con creces los cinco minutos invertidos. En el calendario doméstico, los domingos fueron inventados para esa tregua.",
+      "autor": "Kragor"
+    }
+  },
+  "trivia": {
+    "pregunta": "¿Cuál es el metal más abundante en la corteza terrestre?",
+    "respuesta": "El aluminio.",
+    "nota": "El aluminio representa alrededor del 8 % de la masa de la corteza terrestre, aunque rara vez se encuentra libre en la naturaleza porque se combina con facilidad con otros elementos. El hierro ocupa el segundo lugar entre los metales más abundantes de la corteza."
+  }
+}
