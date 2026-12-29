@@ -1,28 +1,28 @@
 {
-  "id": "2026-12-29-matutina",
-  "numeroEdicion": "Ed. 013",
-  "tipoEdicion": "Matutina",
+  "id": "2026-12-29-vespertina",
+  "numeroEdicion": "Ed. 014",
+  "tipoEdicion": "Vespertina",
   "fecha": "Martes, 29 de diciembre de 2026",
   "apertura": {
-    "numeroEdicion": "Ed. 013",
-    "titulo": "Entre el puerto en tensión, las gafas prohibidas y la pausa del fin de año",
-    "bajada": "El cierre de 2026 nos encuentra con un mapa geopolítico sacudido en el Caribe y una discusión cada vez más urgente sobre los límites de la tecnología cotidiana. Mientras tanto, el futbol mexicano y el europeo preparan sus últimos apuntes antes de abrir la página del nuevo calendario.",
+    "numeroEdicion": "Ed. 014",
+    "titulo": "Entre el tablero caribeño, la seguridad de la inteligencia artificial y los cierres de mercado",
+    "bajada": "La edición vespertina de este martes cierra el año con frentes abiertos en la geopolítica regional, la ciberseguridad tecnológica y la transición energética ciudadana. En las canchas, los rumores de traspasos en la Liga MX y las sacudidas en las porterías inglesas marcan el pulso previo a la nueva temporada.",
     "autor": "Kragor",
     "imagen": null,
     "parrafos": [
-      "La edición matutina de este martes 29 de diciembre arranca con la mirada puesta en La Habana y en Washington, donde el ataque de precisión estadounidense contra una instalación militar en el puerto cubano sigue generando lecturas políticas e históricas de largo alcance. Más allá de los daños materiales o de las declaraciones cruzadas sobre una posible negociación bajo presión, el episodio reabre una pregunta incómoda para toda la región: cuánto margen queda para la diplomacia cuando las acciones de fuerza vuelven a ocupar el centro del tablero caribeño.",
-      "En el frente tecnológico, la decisión de un tribunal en Países Bajos de prohibir la venta de las gafas de Meta por vulnerar la privacidad marca un precedente difícil de ignorar. El fallo no se queda en el detalle técnico de una luz LED de aviso poco eficaz, sino que apunta a una transformación social más profunda: la obligación de desconfiar de cualquier objeto aparentemente ordinario en el espacio público. La comodidad de llevar una cámara invisible en el rostro choca frontalmente con el derecho elemental a caminar sin sentirse vigilado.",
-      "A esa inquietud se suma la voz cautelosa de figuras clave de la industria y la academia. En particular, la advertencia sobre el momento en que la inteligencia artificial comienza a participar en el diseño de nueva inteligencia artificial, junto con la duda sobre si esta ola tecnológica realmente hará que la gente viva mejor, obliga a bajar el ritmo del entusiasmo automático. En ciencia, el contraste entre los criterios de aprobación de psicofármacos en Estados Unidos y Europa recuerda que incluso la medicina responde a culturas regulatorias y económicas muy distintas.",
-      "En las canchas, el año se despide con balances claros en México y rumores propios de diciembre en Europa. El América afina detalles con un duelo de preparación rumbo al Clausura 2027, mientras el dominio de Cruz Azul y América Femenil en 2026 queda registrado como la marca de una temporada de bicampeonatos. En Inglaterra, el análisis de medio curso de la Premier League y los rumores que vinculan a clubes ingleses con Álvaro Carreras, del Real Madrid, completan la postal deportiva de esta mañana."
+      "Las tensiones en el Caribe vuelven a ocupar el centro de la conversación internacional tras el ataque estadounidense contra Cuba. Los análisis coinciden en que La Habana enfrenta un margen de maniobra sumamente estrecho para responder a la ofensiva de Washington, en un escenario donde las comparaciones con el caso venezolano resultan inevitables pero engañosas. Las diferencias políticas, militares e institucionales entre ambos países obligan a leer el conflicto con cautela, lejos de las fórmulas rápidas que suelen prometer resultados inmediatos en la diplomacia de presión.",
+      "En el ámbito tecnológico, la vulnerabilidad de los sistemas más avanzados quedó expuesta en pleno periodo festivo. Google reconoció que atacantes lograron sustraer código perteneciente a sus modelos más recientes de inteligencia artificial, Gemini 4 Hydrogen y Carbon, lanzados apenas en noviembre. El episodio abre una discusión necesaria sobre cómo las grandes plataformas resguardan sus activos intelectuales más sensibles cuando la carrera por dominar el mercado acelera los tiempos de publicación y multiplica los puntos de exposición frente a intrusiones externas.",
+      "Por su parte, la transición energética y la salud pública ofrecen contrastes reveladores sobre cómo las sociedades responden a sus carencias. En Pakistán, la adopción masiva de paneles solares en tejados ha reducido de forma notable la demanda de la red eléctrica nacional, demostrando que la descentralización energética avanza muchas veces por necesidad económica antes que por mandato estatal. Al mismo tiempo, la brecha regulatoria en la aprobación de psicofármacos entre Estados Unidos y Europa recuerda que la ciencia médica también está mediada por criterios comerciales y normativos distintos.",
+      "En el terreno deportivo, el invierno trae movimientos intensos en los despachos y decisiones tajantes en los banquillos. En la Liga MX, el supuesto interés de Tigres por repatriar al mediocampista Álvaro Fidalgo, exfigura del América, enciende el debate sobre el alcance real de las contrataciones rumbo al Clausura 2027. Mientras en Inglaterra, la decisión del Manchester City de relegar a Gianluigi Donnarumma para su compromiso ante el Everton confirma que en la élite europea la paciencia con los errores bajo los tres palos suele agotarse con rapidez."
     ],
     "apunteEditorial": {
       "etiqueta": "Apunte editorial",
-      "texto": "Los últimos días del año suelen invitar al recuento amable, pero las noticias de este martes recuerdan que la agenda no conoce tregua. Entre fronteras tensas, tribunales que frenan dispositivos invasivos y preguntas éticas sobre la inteligencia artificial, entramos a 2027 con más debates abiertos que certezas.",
+      "texto": "Los últimos días del año suelen invitar al recuento sereno, pero la agenda global rara vez se toma vacaciones. Entre tensiones diplomáticas, brechas digitales y mercados de fichajes que no duermen, la clave sigue siendo distinguir entre el ruido pasajero y las tendencias que realmente definirán el próximo calendario.",
       "autor": "Kragor"
     },
     "relacionado": {
       "etiqueta": "En este número",
-      "texto": "Revisa el desarrollo completo en nuestra sección de noticias.",
+      "texto": "Revisa el análisis completo en nuestra sección de noticias",
       "seccion": "#noticias"
     }
   },
@@ -33,106 +33,106 @@
       "seccion": "#limites"
     },
     {
-      "nota": "Seguimiento:",
-      "titulo": "Tensión entre EE.UU. y Cuba",
+      "nota": "Geopolítica:",
+      "titulo": "El margen de maniobra de Cuba",
       "seccion": "#noticias"
     },
     {
-      "nota": "Deportes:",
-      "titulo": "Cierre de año en Liga MX",
+      "nota": "Liga MX:",
+      "titulo": "Rumores y fichajes del Clausura 2027",
       "seccion": "#deportes"
     }
   ],
   "clima": {
     "ciudad": "Los Mochis, Sinaloa",
     "autor": "Plorba",
-    "resumen": "Despejado, mínima de 12 °C y máxima de 27 °C.",
-    "minima": "12 °C",
-    "maxima": "27 °C",
+    "resumen": "Despejado, mínima de 14 °C y máxima de 28 °C (referencia para mañana).",
+    "minima": "14 °C",
+    "maxima": "28 °C",
     "tramos": [
-      {
-        "nombre": "Mañana",
-        "horario": "07:00 – 11:00",
-        "temperatura": "17 °C",
-        "condicion": "Despejado",
-        "lluvia": "0 %",
-        "viento": "6 km/h",
-        "humedad": "82 %"
-      },
-      {
-        "nombre": "Mediodía",
-        "horario": "11:00 – 15:00",
-        "temperatura": "26 °C",
-        "condicion": "Mayormente despejado",
-        "lluvia": "0 %",
-        "viento": "6 km/h",
-        "humedad": "51 %"
-      },
-      {
-        "nombre": "Tarde",
-        "horario": "15:00 – 19:00",
-        "temperatura": "25 °C",
-        "condicion": "Despejado",
-        "lluvia": "0 %",
-        "viento": "12 km/h",
-        "humedad": "52 %"
-      },
       {
         "nombre": "Noche",
         "horario": "19:00 – 23:00",
+        "temperatura": "19 °C",
+        "condicion": "Despejado",
+        "lluvia": "0 %",
+        "viento": "7 km/h",
+        "humedad": "83 %"
+      },
+      {
+        "nombre": "Mañana sig.",
+        "horario": "07:00 – 11:00",
         "temperatura": "18 °C",
         "condicion": "Despejado",
         "lluvia": "0 %",
-        "viento": "6 km/h",
-        "humedad": "81 %"
+        "viento": "5 km/h",
+        "humedad": "79 %"
+      },
+      {
+        "nombre": "Mediodía sig.",
+        "horario": "11:00 – 15:00",
+        "temperatura": "27 °C",
+        "condicion": "Despejado",
+        "lluvia": "0 %",
+        "viento": "3 km/h",
+        "humedad": "44 %"
+      },
+      {
+        "nombre": "Tarde sig.",
+        "horario": "15:00 – 19:00",
+        "temperatura": "26 °C",
+        "condicion": "Despejado",
+        "lluvia": "0 %",
+        "viento": "11 km/h",
+        "humedad": "42 %"
       }
     ],
-    "nota": "En Los Mochis, este martes se presenta con cielo despejado y condiciones muy estables para las actividades al aire libre. La mañana (07:00 – 11:00) arranca fresca alrededor de los 17 °C, con humedad alta de 82 %, viento ligero de 6 km/h y probabilidad de lluvia de 0 %. Hacia el mediodía (11:00 – 15:00), la temperatura subirá hasta los 26 °C con cielo mayormente despejado y una humedad más cómoda de 51 %. Durante la tarde (15:00 – 19:00), el termómetro marcará 25 °C bajo cielo despejado y el viento aumentará a 12 km/h. Para la noche (19:00 – 23:00), volverá el ambiente fresco de 18 °C con cielo despejado y humedad de 81 %."
+    "nota": "En Los Mochis se prevé una noche despejada y fresca, con temperatura cercana a los 19 °C entre las 19:00 y las 23:00 horas, viento ligero de 7 km/h y humedad elevada del 83 %. Para mañana miércoles persistirá el cielo completamente despejado y sin probabilidad de lluvia, con una mínima de 14 °C y máxima de 28 °C. Durante la mañana se esperan 18 °C con 79 % de humedad y brisa suave de 5 km/h. Hacia el mediodía el termómetro subirá hasta los 27 °C con ambiente más seco de 44 %, cerrando la tarde en 26 °C y rachas de 11 km/h."
   },
   "noticias": {
     "titulo": "Noticias y artículos",
-    "introduccion": "Cuatro temas para leer con calma este martes: geopolítica en el Caribe, privacidad en el espacio público, regulación médica y el rumbo de la inteligencia artificial.",
+    "introduccion": "Cuatro lecturas de fondo sobre geopolítica en el Caribe, ciberseguridad en inteligencia artificial, energía solar doméstica y regulación de medicamentos.",
     "articulos": [
       {
         "destacado": true,
         "categoria": "Sociedad",
         "autor": "Kragor",
-        "titulo": "La tensión en el puerto de La Habana y el peso histórico de un golpe limitado",
-        "resumen": "El ataque de precisión estadounidense contra una instalación militar en el puerto de La Habana abre una etapa de incertidumbre diplomática en el Caribe. Mientras Washington deja abierta la puerta a nuevas acciones y Cuba descarta negociar bajo presión, los analistas subrayan el significado político del operativo más allá del daño material.",
+        "titulo": "El estrecho margen de Cuba ante Washington y los límites de replicar el modelo venezolano",
+        "resumen": "Especialistas consultados por BBC Mundo coinciden en que La Habana cuenta con escasas opciones para responder a los bombardeos estadounidenses. A pesar de las similitudes retóricas, las diferencias políticas, militares e institucionales impiden trasladar de forma automática la fórmula aplicada en Venezuela hacia la isla caribeña.",
         "secciones": [
           {
-            "subtitulo": "Un episodio que trasciende lo militar",
+            "subtitulo": "Opciones limitadas en un tablero desigual",
             "parrafos": [
-              "Cuando una potencia anuncia un ataque de precisión contra una instalación militar en un país vecino, el impacto inmediato rara vez se agota en la evaluación de los escombros. En el caso del operativo estadounidense en el puerto de La Habana durante la madrugada del lunes, el peso simbólico y político supera con creces la dimensión táctica descrita por las partes. La relación entre ambos países arrastra décadas de desconfianza acumulada, bloqueos y negociaciones intermitentes que moldearon la política exterior de todo el hemisferio occidental.",
-              "La respuesta del gobierno cubano, calificando el hecho como un golpe limitado pero injustificado y rechazando negociar bajo presión, coloca la crisis en una encrucijada clásica de las relaciones internacionales. Cuando ambas capitales endurecen su retórica ante sus respectivas audiencias internas, el espacio para los acuerdos silenciosos se reduce drásticamente. A ello se suman las reacciones de distintos gobiernos de la región y del mundo, que observan con cautela si este episodio será un hecho aislado o el inicio de una escalada mayor."
+              "Tras el ataque estadounidense contra territorio cubano, la pregunta central en las cancillerías y centros de análisis radica en qué capacidad real de respuesta conserva el gobierno de La Habana. La asimetría militar y económica entre ambas naciones reduce drásticamente el abanico de reacciones viables. Una escalada armada directa resultaría insostenible para la isla, por lo que los escenarios más probables apuntan a medidas diplomáticas, contención interna y búsqueda de respaldo en foros multilaterales donde el rechazo al uso unilateral de la fuerza suele encontrar eco.",
+              "A lo largo de décadas, la política exterior cubana ha construido una red de alianzas pragmáticas para compensar su aislamiento regional. El desgaste económico acumulado en los últimos años y las carencias estructurales limitan el margen para absorber nuevas presiones sin agravar la situación cotidiana de la población. Cada paso que dé la dirigencia en las próximas semanas deberá equilibrar la necesidad de proyectar firmeza política hacia su base interna con la urgencia de evitar un conflicto prolongado cuyas consecuencias sociales serían sumamente costosas."
             ]
           },
           {
-            "subtitulo": "Dudas sobre el alcance real de la amenaza",
+            "subtitulo": "Por qué Venezuela no es un molde intercambiable",
             "parrafos": [
-              "En paralelo al debate diplomático, los especialistas en defensa han puesto la lupa sobre el argumento central utilizado para justificar la acción. Estados Unidos sostiene que destruyó un programa de armamento ofensivo cubano vinculado a drones, pero diversos expertos cuestionan el alcance real de esa supuesta amenaza frente a la capacidad militar de la potencia norteamericana. La discusión técnica no pretende minimizar ningún riesgo de seguridad, sino contextualizar el deterioro sostenido que han sufrido las Fuerzas Armadas de la isla en los últimos años.",
-              "Evaluar con serenidad la capacidad operativa de un Estado requiere separar la retórica política de los recursos materiales disponibles. En economías sometidas a severas restricciones financieras y energéticas, sostener programas militares de gran escala resulta sumamente complejo. Por eso, la comunidad internacional debate si el episodio responde principalmente a una amenaza inminente o a una señal política dirigida tanto a La Habana como a otros actores globales que siguen de cerca la postura estratégica de Washington."
+              "En el debate público de Washington ha ganado fuerza la idea de que la presión ejercida sobre Venezuela —marcada por la captura de Nicolás Maduro— podría replicarse con éxito en Cuba. Quienes conocen a fondo la estructura estatal de ambos países advierten contra esa simplificación. Aunque ambos gobiernos han mantenido una estrecha alianza política y energética, sus instituciones, el control territorial de sus fuerzas armadas y la cohesión histórica de sus élites responden a dinámicas muy distintas que no admiten soluciones en serie.",
+              "En el caso cubano, el aparato estatal y militar fue moldeado durante más de medio siglo bajo una lógica de supervivencia frente a la hostilidad externa. Esa arquitectura institucional dificulta que un golpe táctico o una campaña de presión focalizada produzcan fracturas rápidas en la cúpula de mando. Tratar ambos contextos como problemas idénticos corre el riesgo de subestimar la capacidad de resistencia administrativa de la isla y de prolongar una crisis regional sin salidas diplomáticas claras a la vista."
             ]
           },
           {
-            "subtitulo": "El costo regional de la incertidumbre",
+            "subtitulo": "El costo regional de una nueva escalada",
             "parrafos": [
-              "Más allá de las dos capitales involucradas, el efecto dominó de una crisis de este tipo suele sentirse en toda América Latina y el Caribe. El comercio marítimo, los flujos migratorios y la estabilidad energética dependen de un entorno regional predecible donde las diferencias se tramiten mediante canales diplomáticos. Cuando la posibilidad de nuevos ataques permanece abierta, los países vecinos se ven obligados a recalcular sus posiciones y a reforzar sus llamados a la contención para evitar un deterioro prolongado.",
-              "El cierre de 2026 deja así una lección conocida pero frecuentemente olvidada: en política exterior, las acciones rápidas suelen tener consecuencias lentas y difíciles de revertir. Si el objetivo de fondo era presionar una salida negociada, la historia reciente sugiere que los golpes militares suelen fortalecer las posturas más rígidas en lugar de debilitarlas. Los próximos días serán decisivos para comprobar si prevalece la prudencia o si la tensión en el Caribe se convierte en la constante de 2027."
+              "Más allá de la disputa bilateral entre Washington y La Habana, un escenario de inestabilidad sostenida en Cuba tiene repercusiones directas sobre todo el Caribe y América Latina. Los flujos migratorios, el comercio marítimo y la seguridad regional suelen resentir cualquier alteración abrupta en el equilibrio político de la isla. Para los gobiernos vecinos, mantener canales de comunicación abiertos se vuelve una prioridad práctica, incluso cuando existen profundas discrepancias ideológicas respecto al modelo político cubano.",
+              "El desenlace de este episodio dependerá en buena medida de si ambas partes logran contener la retórica y encontrar algún espacio de negociación indirecta. La historia diplomática del hemisferio muestra que las crisis agudas rara vez se resuelven únicamente mediante la fuerza o el aislamiento absoluto. En ausencia de puentes de diálogo, la incertidumbre seguirá marcando la agenda política y económica de la región al inicio del próximo año."
             ]
           }
         ],
-        "remate": "En el Caribe, cada gesto militar tiene un eco que dura mucho más que el humo del primer día. La verdadera prueba comenzará cuando el silencio de las armas obligue a decidir quién se sienta primero a la mesa.",
+        "remate": "La política exterior suele castigar las analogías fáciles, y el caso cubano promete poner a prueba esa lección durante los próximos meses.",
         "fuente": "BBC Mundo",
         "imagen": null,
-        "numeroEdicion": "Ed. 013",
+        "numeroEdicion": "Ed. 014",
         "apunteEditorial": {
           "etiqueta": "Opinión",
-          "texto": "La historia entre Washington y La Habana demuestra que las demostraciones de fuerza rara vez producen soluciones duraderas. Cuando la diplomacia cede el paso a las operaciones de precisión, el margen de error se reduce al mínimo para toda la región.",
+          "texto": "Aplicar recetas pensadas para un país distinto suele ser más atractivo en el discurso que eficaz en la práctica. En geopolítica, ignorar las particularidades institucionales de un adversario acostumbra salir caro.",
           "autor": "Kragor"
         },
         "relacionado": {
-          "texto": "Volver al resumen principal de esta edición.",
+          "texto": "Volver a la portada principal",
           "seccion": "#portada"
         }
       },
@@ -140,126 +140,126 @@
         "destacado": false,
         "categoria": "Tecnología",
         "autor": "Zibix",
-        "titulo": "Países Bajos frena las gafas de Meta y reabre el debate sobre el espacio público",
-        "resumen": "Un tribunal neerlandés prohibió la venta de las gafas de Meta al considerar que vulneran la privacidad y facilitan grabaciones ocultas. El fallo señala la escasa eficacia de la luz LED de aviso y advierte que el dispositivo obliga a las personas a desconfiar de cualquier gafa aparentemente normal.",
+        "titulo": "El robo de código en Google expone la fragilidad de la carrera por la inteligencia artificial",
+        "resumen": "Google confirmó que intrusos lograron sustraer código de sus modelos más recientes de inteligencia artificial, Gemini 4 Hydrogen y Carbon, durante Navidad. El incidente reaviva el debate sobre la ciberseguridad en el desarrollo tecnológico de frontera y el ritmo vertiginoso con el que las compañías lanzan nuevas herramientas.",
         "secciones": [
           {
-            "subtitulo": "La frontera invisible entre ver y grabar",
+            "subtitulo": "Un golpe en plena temporada festiva",
             "parrafos": [
-              "Durante años, la tecnología de consumo ha intentado integrarse en objetos cotidianos para resultar menos intrusiva. Sin embargo, cuando esa discreción se aplica a una cámara capaz de registrar video y audio en plena calle, el diseño deja de ser una virtud estética para convertirse en un problema jurídico y social. El fallo del tribunal en Países Bajos subraya precisamente ese punto: un dispositivo que pasa por un par de anteojos comunes elimina la señal social que permite a las personas saber que están siendo grabadas.",
-              "A diferencia de un teléfono inteligente, que suele levantarse frente al rostro en un gesto reconocible para cualquiera, unas gafas integradas operan desde la línea natural de la mirada. El tribunal determinó que la luz LED de aviso resulta insuficientemente eficaz para alertar a terceros en entornos cotidianos. De este modo, el consentimiento implícito que rige la convivencia en cafés, transportes públicos o parques queda seriamente erosionado por una tecnología pensada para no llamar la atención."
+              "La noticia de que atacantes informáticos obtuvieron material correspondiente a Gemini 4 Hydrogen y Carbon, presentados apenas en noviembre, subraya un problema clásico de la seguridad digital: los periodos de baja actividad laboral suelen ser aprovechados para explotar vulnerabilidades. Que una de las empresas tecnológicas más grandes del mundo, con equipos dedicados exclusivamente a la defensa cibernética, sufra una brecha de este calibre demuestra que el perímetro de protección sigue siendo frágil frente a adversarios pacientes y bien organizados.",
+              "A diferencia de un robo convencional de datos personales, la sustracción de código de modelos avanzados de inteligencia artificial afecta directamente la ventaja competitiva y la arquitectura interna de una plataforma. Aunque no se han detallado públicamente todos los alcances técnicos de la intrusión, el hecho de que el material pertenezca a versiones recién estrenadas incrementa la preocupación sobre cómo podría ser analizado, replicado o utilizado para encontrar debilidades en servicios que millones de personas emplean a diario."
             ]
           },
           {
-            "subtitulo": "El costo de la sospecha cotidiana",
+            "subtitulo": "La tensión entre velocidad y resguardo",
             "parrafos": [
-              "Uno de los argumentos más interesantes de la resolución judicial tiene que ver con el impacto psicológico y comunitario de estos productos. La sentencia advierte que la proliferación de gafas inteligentes con apariencia convencional obliga a la ciudadanía a desconfiar de cualquier gafa aparentemente normal. Dicho de otro modo, el problema no afecta únicamente a quienes aparecen en un video sin permiso, sino que altera la confianza básica que hace habitable el espacio compartido.",
-              "En Europa, donde la protección de datos y el derecho a la propia imagen cuentan con marcos normativos particularmente estrictos, esta decisión podría sentar un precedente relevante para otros reguladores. Las empresas tecnológicas suelen defender sus innovaciones bajo la promesa de la utilidad práctica y la comodidad manos libres, pero los tribunales empiezan a exigir que esa comodidad no se construya a costa de la privacidad de quienes no compraron ni desean utilizar el dispositivo."
+              "En el sector tecnológico actual existe una presión constante por publicar actualizaciones cada vez más rápidas para no ceder terreno frente a la competencia. Esa dinámica acelera los ciclos de ingeniería y multiplica la cantidad de servidores, repositorios y colaboradores involucrados en el entrenamiento y despliegue de cada modelo. En términos de seguridad, cada nueva capa de complejidad añade posibles puntos de entrada que resultan cada vez más difíciles de auditar de manera exhaustiva antes de salir al mercado.",
+              "Durante años se asumió que los modelos cerrados ofrecían una barrera natural contra la copia no autorizada y el espionaje industrial. La intrusión sufrida por Google matiza esa confianza y obliga a replantear los protocolos de acceso interno, segmentación de código y monitoreo en tiempo real. La protección de la propiedad intelectual en la era de la inteligencia artificial exige tratar estos sistemas como infraestructura crítica, no solo como productos comerciales sujetos a calendarios agresivos."
             ]
           },
           {
-            "subtitulo": "Innovación bajo escrutinio público",
+            "subtitulo": "Implicaciones para todo el ecosistema digital",
             "parrafos": [
-              "El caso neerlandés ilustra una tensión creciente entre la velocidad del mercado tecnológico y la capacidad de las sociedades para establecer reglas claras. Cada vez que aparece una nueva categoría de hardware portátil, el diseño suele adelantarse a la conversación ética sobre dónde y cómo debe utilizarse. La prohibición de venta no frena el desarrollo de la industria en su conjunto, pero envía un mensaje inequívoco sobre los límites que ciertas jurisdicciones están dispuestas a tolerar.",
-              "De cara a los próximos años, el reto para los fabricantes consistirá en demostrar que es posible crear herramientas útiles sin convertir a cada usuario en una cámara discreta en movimiento. Mientras tanto, la decisión de Países Bajos recuerda que el espacio público no es simplemente el escenario donde se prueban los gadgets del futuro, sino un bien común cuya privacidad merece protección activa."
+              "Cuando una brecha de esta magnitud ocurre en un actor dominante, las consecuencias se extienden rápidamente a todo el sector. Empresas, desarrolladores y clientes que integran estos modelos en sus propios flujos de trabajo comienzan a cuestionar si sus integraciones están suficientemente protegidas. La confianza es un activo lento de construir y sumamente frágil ante anuncios de robos de código, en especial cuando involucran herramientas que gestionan grandes volúmenes de información sensible.",
+              "De cara al próximo año, es previsible que tanto las grandes compañías como los reguladores pongan mayor énfasis en la seguridad operativa de los sistemas de inteligencia artificial. No bastará con demostrar que un modelo es más rápido o preciso que su predecesor; la industria tendrá que acreditar que es capaz de resguardar sus propios cimientos frente a ataques externos cada vez más sofisticados."
             ]
           }
         ],
-        "remate": "No toda innovación fracasa por un defecto de ingeniería; algunas se estrellan contra algo más simple: el derecho de los demás a no ser grabados sin saberlo.",
-        "fuente": "El País - Tecnología",
+        "remate": "Ni siquiera las fortalezas digitales mejor financiadas son inmunes cuando la prisa comercial se adelanta a las cerraduras.",
+        "fuente": "El País",
         "imagen": null,
         "apunteEditorial": {
           "etiqueta": "Opinión",
-          "texto": "La frase del tribunal sobre desconfiar de cualquier gafa normal resume mejor que cualquier manual el problema de la vigilancia cotidiana. La tecnología debe adaptarse a la convivencia humana, y no obligar a la convivencia a vivir a la defensiva.",
+          "texto": "A menudo se discute qué tan inteligentes se volverán estas herramientas, pero rara vez se pregunta qué tan bien guardadas están las llaves de su cocina. Este incidente recuerda que la seguridad sigue siendo el eslabón más humano de la tecnología.",
           "autor": "Zibix"
         },
         "relacionado": {
-          "texto": "Consulta también nuestra reflexión sobre sistemas complejos.",
+          "texto": "Explorar la columna de límites del conocimiento",
           "seccion": "#limites"
+        }
+      },
+      {
+        "destacado": false,
+        "categoria": "Consumo",
+        "autor": "Kragor",
+        "titulo": "El auge solar en Pakistán que está transformando la demanda eléctrica desde los tejados",
+        "resumen": "Ante una red eléctrica costosa y poco confiable, hogares y empresas en Pakistán han instalado tantos paneles solares que la demanda de electricidad nacional cayó por debajo de los niveles de 2021. El fenómeno no refleja un menor consumo, sino un cambio estructural impulsado por la autogeneración ciudadana.",
+        "secciones": [
+          {
+            "subtitulo": "Cuando la necesidad acelera la transición",
+            "parrafos": [
+              "En muchos países desarrollados, la adopción de energía solar doméstica suele depender de subsidios estatales, campañas ambientales o incentivos fiscales cuidadosamente diseñados. En Pakistán, el motor ha sido mucho más inmediato y pragmático: las tarifas eléctricas elevadas y las interrupciones frecuentes del servicio empujaron a familias y negocios a buscar alternativas propias en sus tejados. El resultado ha sido un desplazamiento masivo hacia la autogeneración que tomó por sorpresa a la planificación tradicional del sector.",
+              "La caída de la demanda sobre la red nacional no significa que los ciudadanos estén utilizando menos aire acondicionado o deteniendo su actividad productiva. Por el contrario, refleja que una porción creciente del consumo cotidiano ha dejado de depender de las plantas centralizadas. Esta transición silenciosa demuestra que, cuando la tecnología fotovoltaica alcanza costos accesibles, la respuesta económica individual puede alterar en pocos años equilibrios que parecían inamovibles durante décadas."
+            ]
+          },
+          {
+            "subtitulo": "El dilema de las redes tradicionales",
+            "parrafos": [
+              "Este cambio acelerado también plantea un desafío financiero complejo para las compañías eléctricas y los gobiernos. Las redes centralizadas requieren inversiones constantes para mantenerse operativas, pero si los consumidores con mayores recursos económicos generan su propia electricidad durante el día, la base de usuarios que sostiene los costos fijos de la infraestructura se reduce. Eso puede generar presiones para aumentar las tarifas a quienes no cuentan con capital suficiente para instalar paneles en sus viviendas.",
+              "Además, la intermitencia propia de la energía solar obliga a gestionar con cuidado los picos de demanda nocturnos, cuando los tejados dejan de producir y el consumo regresa de golpe a la red convencional. Sin sistemas adecuados de almacenamiento o reglas claras de compensación energética, el éxito de la autogeneración puede generar nuevos desajustes técnicos que exigen una modernización urgente de las líneas de transmisión."
+            ]
+          },
+          {
+            "subtitulo": "Una lección para otros mercados en desarrollo",
+            "parrafos": [
+              "Lo que ocurre en Pakistán es observado con atención por otros países emergentes que enfrentan problemas similares de infraestructura eléctrica y alzas en los recibos de luz. El fenómeno confirma que el consumidor moderno ya no es únicamente un receptor pasivo de servicios públicos, sino que puede convertirse en productor activo en cuanto las condiciones económicas lo permiten. Ignorar esa tendencia suele resultar contraproducente para las autoridades energéticas.",
+              "La clave hacia adelante estará en diseñar marcos regulatorios equilibrados que integren la energía solar doméstica en lugar de obstaculizarla. Si se logra combinar la iniciativa ciudadana con inversiones inteligentes en almacenamiento y modernización de la red, el caso pakistaní podría convertirse en un referente práctico de cómo descentralizar el suministro eléctrico desde abajo."
+            ]
+          }
+        ],
+        "remate": "A veces la revolución energética no llega por decreto, sino cuando la gente simplemente se cansa de pagar caro por un servicio intermitente.",
+        "fuente": "Xataka",
+        "imagen": null,
+        "apunteEditorial": {
+          "etiqueta": "Opinión",
+          "texto": "Los mercados de servicios públicos suelen subestimar la velocidad con la que los hogares se adaptan cuando existe una alternativa asequible. Una vez que el usuario descubre que puede producir su propia energía, difícilmente vuelve a depender por completo de la red.",
+          "autor": "Kragor"
+        },
+        "relacionado": {
+          "texto": "Leer la crónica deportiva de hoy",
+          "seccion": "#deportes"
         }
       },
       {
         "destacado": false,
         "categoria": "Ciencia",
         "autor": "Zibix",
-        "titulo": "Por qué Estados Unidos y Europa no ven igual el camino de los psicofármacos",
-        "resumen": "La brecha en la aprobación de psicofármacos entre Estados Unidos y Europa responde a criterios regulatorios más estrictos y a factores económicos. Esta diferencia podría ampliarse aún más ante el posible desembarco de compuestos psicodélicos en el mercado farmacéutico durante los próximos años.",
+        "titulo": "Por qué Estados Unidos aprueba más psicofármacos que Europa y qué hay detrás de la brecha",
+        "resumen": "Criterios regulatorios más estrictos y factores económicos explican por qué Estados Unidos autoriza una mayor cantidad de medicamentos psiquiátricos que Europa. Esta diferencia entre ambos lados del Atlántico podría ampliarse aún más ante el posible desembarco de compuestos psicodélicos en las farmacias.",
         "secciones": [
           {
-            "subtitulo": "Dos culturas frente al riesgo médico",
+            "subtitulo": "Dos filosofías de evaluación sanitaria",
             "parrafos": [
-              "Aunque la ciencia médica comparte revistas, congresos y estándares internacionales, la decisión final sobre qué medicamentos llegan a las farmacias sigue siendo profundamente local. En el terreno de la salud mental, la diferencia entre la cantidad de psicofármacos aprobados en Estados Unidos y en Europa refleja dos filosofías regulatorias distintas. Mientras el modelo estadounidense suele mostrarse más ágil para autorizar nuevas opciones terapéuticas cuando percibe una necesidad clínica urgente, el entorno europeo tiende a exigir evidencias más prolongadas sobre beneficios y riesgos.",
-              "Esta divergencia no implica necesariamente que una agencia sea negligente y la otra infalible, sino que ambas ponderan de manera distinta el equilibrio entre acceso rápido y precaución. Para los pacientes que no responden a los tratamientos convencionales, una aprobación ágil representa una esperanza tangible. Para los sistemas públicos de salud europeos, en cambio, autorizar un fármaco supone evaluar no solo su eficacia en ensayos clínicos, sino también su costo real a largo plazo frente a las alternativas ya existentes."
+              "A primera vista podría pensarse que la evidencia científica debería conducir siempre a las mismas conclusiones regulatorias en cualquier región del mundo. La realidad en el ámbito de los psicofármacos muestra un panorama distinto. Mientras las autoridades estadounidenses suelen privilegiar el acceso temprano a tratamientos innovadores cuando se demuestra un beneficio clínico inicial, los organismos europeos tienden a aplicar filtros más exigentes respecto al balance entre eficacia real a largo plazo y posibles efectos adversos.",
+              "Estas divergencias no responden únicamente a posturas técnicas aisladas, sino también a la estructura de sus sistemas de salud. En Europa, la financiación pública dominante obliga a los reguladores y pagadores a evaluar con rigor si un medicamento nuevo aporta una mejora sustancial frente a las opciones ya disponibles antes de incorporarlo de forma masiva. En Estados Unidos, la fragmentación del mercado y el peso de los seguros privados generan incentivos distintos para la rápida comercialización."
             ]
           },
           {
-            "subtitulo": "El peso silencioso de la economía",
+            "subtitulo": "El factor económico detrás de las aprobaciones",
             "parrafos": [
-              "Detrás de cada expediente regulatorio operan también incentivos económicos muy distintos. En un sistema de salud altamente comercializado como el estadounidense, el retorno de inversión para las farmacéuticas es significativamente mayor, lo que estimula la presentación de más compuestos y campañas más intensas de posicionamiento clínico. En Europa, la negociación centralizada de precios y los presupuestos públicos actúan como un filtro adicional que obliga a las compañías a demostrar un valor terapéutico añadido con mayor contundencia.",
-              "Por esa razón, la brecha no puede explicarse únicamente a partir de la farmacología. La manera en que cada sociedad financia sus hospitales, remunera a sus investigadores y concibe el tratamiento del sufrimiento psíquico determina cuántos medicamentos circulan y con qué rapidez se adoptan en la práctica diaria. La medicina, incluso en sus ramas más técnicas, nunca opera al margen de la economía política."
+              "El desarrollo de un fármaco psiquiátrico requiere años de ensayos y una inversión considerable que las compañías farmacéuticas buscan recuperar con rapidez. La posibilidad de obtener una autorización ágil en un mercado de gran poder adquisitivo convierte a Estados Unidos en el destino prioritario para los lanzamientos. Cuando un producto se aprueba allí, la presión comercial y mediática para replicar la decisión en otras jurisdicciones aumenta de forma considerable.",
+              "Sin embargo, una mayor oferta de medicamentos no siempre se traduce en mejores resultados de salud pública para la población. Especialistas en salud mental señalan que la medicalización excesiva puede desplazar otras intervenciones necesarias, como la psicoterapia, el acompañamiento comunitario y la atención a los factores sociales que detonan el malestar emocional. Equilibrar la innovación farmacológica con una atención integral sigue siendo una tarea pendiente en ambas regiones."
             ]
           },
           {
-            "subtitulo": "El desafío de los compuestos psicodélicos",
+            "subtitulo": "El horizonte de los compuestos psicodélicos",
             "parrafos": [
-              "El horizonte inmediato promete poner a prueba ambas culturas regulatorias con una intensidad inédita. El posible desembarco de compuestos psicodélicos en las farmacias plantea preguntas metodológicas complejas para los evaluadores. A diferencia de una píldora tradicional, muchos de estos tratamientos se acompañan de sesiones terapéuticas guiadas, lo que complica aislar el efecto exacto del fármaco en los ensayos clínicos y exige protocolos de seguridad más rigurosos.",
-              "Si Estados Unidos y Europa ya mantienen ritmos diferentes con los psicofármacos clásicos, la llegada de estos nuevos compuestos podría ensanchar todavía más la distancia. El debate científico de los próximos años girará en torno a cómo aprovechar posibles avances contra trastornos difíciles de tratar sin ceder al entusiasmo prematuro ni ignorar los riesgos de una regulación apresurada."
+              "El debate regulatorio está por entrar en una nueva etapa con la investigación en torno a sustancias psicodélicas aplicadas al tratamiento de trastornos resistentes a las terapias convencionales. El interés clínico y comercial ha crecido con fuerza en los últimos años, pero las dudas sobre su estandarización, seguridad y supervisión terapéutica siguen abiertas. Es probable que Estados Unidos y Europa vuelvan a discrepar en el ritmo y las condiciones para permitir su uso médico.",
+              "Observar cómo ambos bloques gestionan esta frontera servirá para entender qué prioridades guían realmente la medicina contemporánea. Entre la promesa de aliviar padecimientos complejos y el deber de proteger a los pacientes frente a modas terapéuticas prematuras, la cautela científica sigue siendo el contrapeso más valioso."
             ]
           }
         ],
-        "remate": "Aprobar un medicamento es tanto un acto científico como una decisión social sobre cuánta incertidumbre estamos dispuestos a tolerar.",
-        "fuente": "El País - Ciencia",
+        "remate": "En medicina, aprobar más rápido no siempre equivale a curar mejor, y la cautela regulatoria también es una forma de innovación.",
+        "fuente": "El País",
         "imagen": null,
         "apunteEditorial": {
           "etiqueta": "Opinión",
-          "texto": "La diferencia entre Washington y Bruselas en materia de psicofármacos recuerda que la evidencia científica rara vez habla sola. Entre la urgencia de los pacientes y el deber de prudencia, el equilibrio sigue siendo una obra en construcción.",
+          "texto": "La diferencia entre dos agencias sanitarias nos recuerda que la ciencia aporta datos, pero las sociedades deciden qué riesgos están dispuestas a asumir. En salud mental, las prisas rara vez son buenas consejeras.",
           "autor": "Zibix"
         },
         "relacionado": {
-          "texto": "Explora la portada de esta edición matutina.",
+          "texto": "Volver al inicio de la edición",
           "seccion": "#portada"
-        }
-      },
-      {
-        "destacado": false,
-        "categoria": "Tecnología",
-        "autor": "Kragor",
-        "titulo": "La inquietud de los propios arquitectos de la inteligencia artificial",
-        "resumen": "Mientras la académica Kate Crawford advierte sobre los riesgos de que la inteligencia artificial empiece a desarrollar nueva inteligencia artificial, el director ejecutivo de Microsoft, Satya Nadella, reflexiona sobre si todo este despliegue realmente hará que las personas vivan mejor.",
-        "secciones": [
-          {
-            "subtitulo": "Cuando la herramienta diseña la siguiente herramienta",
-            "parrafos": [
-              "Durante los últimos años, el debate sobre la inteligencia artificial se concentró en sus aplicaciones visibles: asistentes conversacionales, generación de imágenes y automatización de tareas rutinarias. Sin embargo, las voces más críticas dentro de la academia empiezan a señalar un punto de inflexión menos evidente pero más delicado. La investigadora Kate Crawford expresa su preocupación por el momento en que los sistemas de inteligencia artificial comienzan a participar directamente en la creación de nuevos sistemas, lo que podría acelerar procesos difíciles de auditar por completo.",
-              "Más allá del rendimiento técnico, Crawford subraya el impacto en la construcción del yo y del mundo social. Cuando las mediaciones algorítmicas dejan de ser simples herramientas y pasan a moldear cómo aprendemos, escribimos o tomamos decisiones, la frontera entre autonomía humana y asistencia automática se vuelve difusa. La pregunta de fondo no es únicamente qué tan potentes serán estos modelos, sino qué tipo de sociedad estamos configurando al delegarles capas cada vez más profundas de criterio."
-            ]
-          },
-          {
-            "subtitulo": "La duda desde la cima de la industria",
-            "parrafos": [
-              "Lo llamativo del momento actual es que el escepticismo ya no proviene únicamente de los críticos externos. Satya Nadella, director ejecutivo de Microsoft, ha compartido recientemente reflexiones que oscilan entre el optimismo histórico y la duda sincera. Tras advertir que la barrera para lanzar ciberataques mediante inteligencia artificial se ha desplomado, el directivo reconoció que en ocasiones se pregunta si todo este esfuerzo tecnológico hará realmente que la gente viva mejor.",
-              "Que uno de los principales impulsores comerciales de esta ola compare el fenómeno con el Renacimiento y al mismo tiempo exprese esa incertidumbre revela el tamaño de la encrucijada. La historia de la tecnología está llena de innovaciones extraordinarias que aumentaron la productividad y la escala de las empresas, pero cuya distribución de beneficios resultó desigual y acompañada de nuevas formas de vulnerabilidad."
-            ]
-          },
-          {
-            "subtitulo": "Separar el progreso de la inercia",
-            "parrafos": [
-              "En el cierre de 2026, la conversación sobre la inteligencia artificial parece estar madurando a la fuerza. El deslumbramiento inicial cede terreno a preguntas más sobrias sobre seguridad informática, impacto laboral, salud mental y gobernanza. Escuchar tanto las advertencias académicas como las dudas de los propios ejecutivos ayuda a evitar los dos extremos más improductivos: el entusiasmo ciego y el rechazo automático.",
-              "Para que la tecnología sirva verdaderamente a la vida cotidiana, la velocidad de despliegue no puede ser el único criterio de éxito. Medir si vivimos mejor requiere observar el tiempo que recuperamos, la calidad de nuestras relaciones y la solidez de las instituciones frente a riesgos como los ciberataques. Solo cuando esas métricas pesen tanto como el avance técnico tendrá sentido hablar de un progreso real."
-            ]
-          }
-        ],
-        "remate": "Que hasta quienes construyen el futuro se detengan a preguntar si nos hará vivir mejor es, quizá, la señal más honesta que ha dado la industria en todo el año.",
-        "fuente": "Xataka",
-        "imagen": null,
-        "apunteEditorial": {
-          "etiqueta": "Opinión",
-          "texto": "La comparación con el Renacimiento suena ambiciosa, pero el bienestar cotidiano suele decidirse en terrenos mucho más concretos. Preguntar para qué sirve una herramienta debería ser siempre el primer paso, no la reflexión de un domingo por la tarde.",
-          "autor": "Kragor"
-        },
-        "relacionado": {
-          "texto": "Revisa el panorama deportivo de este martes.",
-          "seccion": "#deportes"
         }
       }
     ]
@@ -268,23 +268,23 @@
     "titulo": "Deportes",
     "autor": "Vrak",
     "cronica": {
-      "titulo": "El América afina la última prueba y el futbol europeo mira el mercado",
+      "titulo": "Entre el rumor de Fidalgo a Tigres y la sacudida en la portería del Manchester City",
       "parrafos": [
-        "El calendario deportivo de 2026 entra en sus últimos suspiros con la mirada dividida entre la preparación en México y el balance de media temporada en Europa. En Coapa, el América se dispone a cerrar el año con un duelo de preparación rumbo al Clausura 2027, una última prueba pensada para ajustar ritmo y variantes antes de que el torneo oficial reclame protagonismo. Al mismo tiempo, la Liga MX dejó en las últimas horas una señal de unidad fuera de la cancha, luego de que varios clubes expresaran su solidaridad con Julián Quiñones.",
-        "El recuento anual del futbol mexicano también deja una huella clara en el reparto de trofeos. La temporada 2026 quedará marcada por los bicampeonatos, con Cruz Azul y el América Femenil consolidándose como las dos fuerzas dominantes del año. En particular, el paso firme del conjunto femenil azulcrema confirma la solidez de un proyecto que ha sabido sostener la exigencia competitiva torneo tras torneo, manteniendo a la institución en la parte más alta de la conversación futbolística nacional.",
-        "Al otro lado del Atlántico, la Premier League atraviesa su evaluación de medio curso. El análisis de temporada realizado por la prensa británica repasa cómo ha rendido cada equipo en una liga donde la regularidad sigue siendo el bien más escaso, mientras los pronósticos para la jornada de entre semana alimentan la expectativa habitual de fin de año. En ese contexto de balances y calendarios apretados, los clubes empiezan también a mirar de reojo el mercado de fichajes.",
-        "Uno de los rumores que más ruido genera en Inglaterra involucra directamente al Real Madrid. De acuerdo con el repaso de prensa de este martes, tanto Chelsea como Liverpool siguen de cerca al lateral izquierdo Álvaro Carreras, mientras otros nombres como Amad Diallo despiertan interés en Italia y España. Por supuesto, en diciembre los rumores corren más rápido que los contratos, y cualquier movimiento real tendrá que esperar a que las negociaciones salgan del terreno de la especulación."
+        "El mercado de invierno en la Liga MX vuelve a mezclar realidades concretas con versiones que sacuden a las aficiones rumbo al Clausura 2027. La noticia que acapara las conversaciones es el supuesto interés serio de Tigres por hacerse con los servicios de Álvaro Fidalgo, mediocampista español con pasado destacado en el América. Aunque en esta época suelen abundar las cifras espectaculares y las llamadas bombas que nunca terminan de concretarse, un movimiento de ese calibre alteraría de forma evidente el equilibrio en el mediocampo del futbol mexicano.",
+        "En Coapa siguen de cerca cualquier noticia vinculada a sus antiguos referentes, mientras los clubes regios continúan apostando por plantillas profundas para sostener su protagonismo en liguillas consecutivas. Más allá de si la negociación por Fidalgo prospera o se queda en un intento más de oficina, el episodio refleja la dinámica actual del torneo local: los equipos con mayor músculo financiero buscan jugadores ya probados en la liga para reducir el margen de adaptación antes del arranque del próximo campeonato.",
+        "Al otro lado del Atlántico, la jornada de mitad de semana en la Premier League deja una decisión llamativa en el banquillo del Manchester City. El guardameta Gianluigi Donnarumma fue relegado de la titularidad para el compromiso ante el Everton tras una racha de errores recientes. En el futbol inglés de máxima exigencia, la jerarquía bajo los tres palos rara vez garantiza inmunidad cuando la confianza del cuerpo técnico se resiente, especialmente en clubes acostumbrados a pelear en la parte alta de la tabla.",
+        "El resto del panorama europeo mantiene la tensión habitual de cierre de año, con equipos del Championship y de la propia Premier League ajustando piezas en sus banquillos y evaluando delanteros disponibles en el mercado de enero. Para las aficiones que siguen de cerca tanto la Liga MX como las ligas europeas, el calendario no ofrece tregua: entre rumores de fichajes, decisiones tácticas drásticas y la urgencia por sumar puntos, el cierre de diciembre ya empieza a perfilar las historias que dominarán la primavera."
       ]
     },
     "resultados": [],
     "proximos": [],
     "apunteCronista": {
       "etiqueta": "Apunte del cronista",
-      "texto": "El futbol nunca se detiene por completo: cuando un torneo se cierra con bicampeonatos celebrados, el siguiente ya toca la puerta con partidos de preparación y rumores de mercado. Entre Coapa, la Premier League y los despachos europeos, la pausa de fin de año es apenas un parpadeo.",
+      "texto": "En diciembre hay dos cosas que conviene tomar con pinzas: las promesas de fichajes bomba y la paciencia de los técnicos con sus porteros. Cuando un guardameta pierde la titularidad en la Premier, el regreso suele ser cuesta arriba.",
       "autor": "Vrak"
     },
     "relacionado": {
-      "texto": "Regresa a la portada de El remate.",
+      "texto": "Regresar a la portada de El remate",
       "seccion": "#portada"
     }
   },
@@ -292,59 +292,59 @@
     "serie": "Serie semanal · Límites del Conocimiento",
     "entrega": "Entrega 53",
     "titulo": "Clima y sistemas complejos",
-    "subtitulo": "Por qué podemos anticipar tendencias generales pero los fenómenos caóticos siguen teniendo un horizonte corto de predicción.",
+    "subtitulo": "Por qué podemos anticipar tendencias generales pero los fenómenos caóticos siguen teniendo un horizonte corto de predicción",
     "autor": "Zibix",
     "imagen": null,
     "parrafos": [
-      "Una de las confusiones más frecuentes de la vida moderna ocurre cuando comparamos dos promesas científicas aparentemente contradictorias: la capacidad de anticipar tendencias climáticas a escala de décadas y la dificultad de acertar si lloverá dentro de quince días a la hora de la comida. La aparente paradoja desaparece cuando entendemos que el tiempo atmosférico y el clima no se comportan como problemas idénticos, aunque ambos ocurran en la misma atmósfera. El primero depende de detalles minúsculos del presente; el segundo responde a las grandes reglas físicas que gobiernan el sistema en su conjunto.",
-      "En los sistemas complejos y caóticos, una variación casi imperceptible en las condiciones iniciales —la temperatura de una franja oceánica, la humedad en una montaña o la velocidad de una corriente de viento— se amplifica con rapidez conforme pasan los días. Por eso, incluso con satélites, estaciones meteorológicas y supercomputadoras capaces de procesar millones de ecuaciones por segundo, el horizonte de predicción detallada del tiempo diario sigue siendo limitado. No se trata simplemente de falta de potencia de cálculo, sino de una propiedad intrínseca de la naturaleza caótica de la atmósfera.",
-      "Sin embargo, esa misma complejidad no impide identificar tendencias generales con notable solidez. Si pensamos en una metáfora cotidiana, no podemos predecir el instante exacto en que reventará cada burbuja en una olla de agua puesta al fuego, pero sí sabemos con certeza qué ocurrirá con la temperatura promedio si mantenemos la hornilla encendida. De forma semejante, la física atmosférica permite proyectar cómo responderá el sistema ante cambios sostenidos en la energía disponible, aunque el recorrido exacto de una tormenta individual conserve un margen irreducible de incertidumbre.",
-      "Aceptar este límite del conocimiento no debilita a la ciencia, sino que la vuelve más honesta y útil. Comprender qué es predecible y qué no lo es permite diseñar mejores alertas tempranas, planificar infraestructuras con márgenes de seguridad realistas y evitar la falsa expectativa de que un modelo matemático debe funcionar como una bola de cristal. En un mundo dominado por sistemas complejos, el verdadero saber consiste en distinguir la tendencia firme del ruido pasajero."
+      "A primera vista parece contradictorio que los meteorólogos puedan anticipar con notable solidez cómo se comportará el clima general de una región a lo largo de las décadas y, sin embargo, tengan dificultades para precisar si lloverá sobre una calle específica dentro de quince días. Esta aparente paradoja no responde a una falta de instrumentos ni a un descuido en los cálculos, sino a la naturaleza misma de la atmósfera terrestre. Estamos frente a un sistema complejo gobernado por interacciones no lineales donde el calor, la humedad, la presión y la rotación del planeta se retroalimentan de manera constante.",
+      "Cuando hablamos de predicción meteorológica a corto plazo, intentamos resolver una fotografía sumamente detallada del presente para proyectar su evolución hora por hora. El problema es que cualquier variación mínima en las mediciones iniciales —una ligera diferencia de temperatura en el océano o una corriente de aire no registrada— tiende a amplificarse con el paso de los días. A este comportamiento se le conoce como sensibilidad a las condiciones iniciales, una característica propia de los sistemas caóticos que impone un límite fundamental a qué tan lejos podemos prever un evento puntual con exactitud.",
+      "Por el contrario, cuando se analizan tendencias climáticas generales, el objetivo no es adivinar la fecha exacta de una tormenta, sino calcular el promedio estadístico de energía que entra y sale del sistema a lo largo de estaciones o décadas. Es una diferencia similar a la que existe entre intentar predecir el número exacto que saldrá en una tirada de dados dentro de una hora y saber con certeza que, tras miles de lanzamientos, la distribución general responderá a leyes matemáticas estables. El ruido diario se diluye y emergen las grandes tendencias físicas.",
+      "Aceptar este horizonte limitado de predicción resulta esencial para evitar falsas expectativas frente a la ciencia. Los modelos actuales y la capacidad de cómputo han mejorado de forma extraordinaria el seguimiento de huracanes, frentes fríos y olas de calor con varios días de anticipación, salvando innumerables vidas. Aun así, reconocer dónde termina el cálculo exacto y dónde comienza la incertidumbre probabilística nos permite tomar mejores decisiones cotidianas, en lugar de exigir certezas absolutas a un sistema que por definición es inquieto y cambiante."
     ],
-    "cita": "En un sistema complejo, conocer las leyes que gobiernan el conjunto no equivale a conocer con exactitud el destino de cada detalle.",
+    "cita": "Predecir el clima general consiste en entender las reglas del juego; predecir el tiempo de mañana consiste en adivinar el rebote exacto de la pelota.",
     "puntos": [
       {
         "titulo": "Sensibilidad a las condiciones iniciales",
-        "descripcion": "En la atmósfera, pequeños errores de medición en el presente crecen de manera acelerada con el paso de los días. Ese efecto limita el alcance práctico de los pronósticos detallados de largo plazo."
+        "descripcion": "En un sistema caótico, pequeñas imprecisiones en los datos del presente crecen de forma exponencial conforme avanza el cálculo. Por ello, incluso con millones de sensores alrededor del mundo, los pronósticos detallados pierden precisión rápidamente más allá de dos semanas."
       },
       {
         "titulo": "Diferencia entre tiempo y clima",
-        "descripcion": "El tiempo describe el estado concreto de la atmósfera en un momento y lugar determinados. El clima resume el comportamiento promedio y las tendencias estadísticas a lo largo de periodos extensos."
+        "descripcion": "El tiempo atmosférico describe el estado inmediato del cielo y el viento en un lugar específico. El clima, en cambio, representa el promedio estadístico de esos comportamientos a lo largo de periodos prolongados, lo que permite identificar tendencias sólidas sin depender de cada fluctuación diaria."
       },
       {
-        "titulo": "La utilidad de los escenarios probabilísticos",
-        "descripcion": "Ante la incertidumbre caótica, los especialistas no ofrecen una única ruta rígida, sino abanicos de escenarios probables. Ese enfoque permite tomar mejores decisiones frente a riesgos cambiantes."
+        "titulo": "El valor de los pronósticos por probabilidad",
+        "descripcion": "Para lidiar con la incertidumbre, los centros meteorológicos ejecutan múltiples simulaciones con ligeras variaciones en los datos de partida. Cuando la mayoría de los escenarios coinciden en un resultado, la confianza aumenta; cuando divergen, se informa con porcentajes en lugar de certezas cerradas."
       }
     ],
     "preguntasAbiertas": {
       "titulo": "Preguntas abiertas",
-      "texto": "¿Hasta qué punto las nuevas redes de sensores y la inteligencia artificial podrán extender el horizonte de predicción meteorológica sin chocar con el límite teórico del caos? ¿Cómo podemos mejorar la comunicación pública para que la ciudadanía interprete correctamente los porcentajes de probabilidad en lugar de exigir certezas absolutas? ¿Qué decisiones de urbanismo y agricultura deberían adaptarse hoy mismo a un mundo donde las tendencias son claras pero los eventos extremos conservan un alto grado de sorpresa?"
+      "texto": "¿Hasta qué punto las nuevas redes de sensores y los modelos de aprendizaje automático podrán extender el horizonte útil de los pronósticos meteorológicos locales sin chocar con la barrera teórica del caos atmosférico? ¿Cómo pueden las ciudades diseñar infraestructuras más resilientes para absorber eventos extremos repentinos cuando la exactitud del aviso tiene un límite temporal inevitable? ¿Por qué resulta tan difícil para la conversación pública distinguir entre la fiabilidad de una tendencia climática a largo plazo y el margen de error natural de un pronóstico de fin de semana?"
     },
     "relacionado": {
-      "texto": "Revisa también los temas tecnológicos en la sección de noticias.",
+      "texto": "Volver a las noticias del día",
       "seccion": "#noticias"
     }
   },
   "notaLigera": {
     "categoria": "Columna cultural",
-    "titulo": "El arte silencioso de escribir listas que nunca terminamos",
+    "titulo": "El pequeño ritual de guardar las libretas llenas",
     "autor": "Kragor",
     "imagen": null,
     "parrafos": [
-      "Hay un pequeño ritual doméstico que suele multiplicarse en los últimos días de diciembre y que rara vez falla en producir un alivio inmediato, aunque sea ilusorio: escribir una lista en papel. No importa si se trata de libros pendientes, reparaciones mínimas en la casa o propósitos ambiguos para los próximos doce meses. El simple acto de ordenar el caos en renglones numerados ofrece la sensación pasajera de que la vida cabe en una hoja de cuaderno.",
-      "Conviene observar con humor seco el destino real de esas listas. A mediados de enero, los primeros dos puntos suelen aparecer tachados con una tinta triunfal y ligeramente presumida; los siguientes tres sobreviven en un limbo de postergaciones cordiales; y los últimos se convierten en fósiles editoriales que reaparecen intactos cada fin de año, como viejos conocidos a los que nadie se atreve a saludar demasiado rápido.",
-      "A pesar de esa tasa de incumplimiento, el hábito merece una defensa honesta. Una lista no funciona únicamente como un contrato rígido de productividad, sino como una fotografía de lo que nos importaba en una mañana cualquiera. Releer apuntes antiguos permite descubrir qué urgencias eran en realidad pasajeras y qué deseos discretos siguieron tocando la puerta con paciencia hasta hacerse un lugar.",
-      "Quizá el secreto consista en escribir listas más breves, más humanas y menos solemnes. En lugar de llenar la libreta con promesas heroicas destinadas a agotarse en dos semanas, basta anotar un par de cosas que realmente valga la pena recordar cuando el ruido de la rutina regrese. Y si algún renglón queda pendiente, siempre nos quedará el consuelo elegante de pasarlo en limpio el próximo diciembre."
+      "Durante los últimos días de diciembre suele aparecer una tentación silenciosa: vaciar los cajones del escritorio y decidir qué merece acompañarnos al siguiente año. Entre recibos olvidados, cables sin dueño y bolígrafos que ya se niegan a pintar, las libretas usadas ocupan un lugar curioso. No sirven exactamente para planear el futuro, pero tampoco resulta sencillo tirarlas a la basura. En sus páginas sobreviven listas de pendientes tachadas con prisa, teléfonos que ya nadie recuerda y anotaciones sueltas que en su momento parecían urgentes.",
+      "Releer una agenda vieja es como visitar una ciudad en la que se vivió apenas unos meses y descubrir que las calles ya cambiaron de nombre. Muchas preocupaciones que ocuparon un martes entero ahora se ven diminutas, y algunos proyectos improvisados en la esquina de una hoja terminaron marcando el ritmo del semestre. La escritura a mano tiene esa cualidad honesta: conserva los tachones, la letra apurada cuando había prisa y la caligrafía pausada de las tardes tranquilas en las que sobraba un poco de café.",
+      "Algunas personas prefieren deshacerse de todo para estrenar enero con la mesa impecable; otras apilan los cuadernos en un estante alto como si fueran tomos de una enciclopedia doméstica que rara vez volverán a abrir. Ninguna de las dos costumbres está del todo equivocada. Lo valioso del ritual no reside en el archivo físico, sino en el instante breve en que uno se detiene a reconocer el paso del tiempo sin la presión de redactar un balance solemne.",
+      "Al cerrar la última página útil y buscar una libreta en blanco para el año que empieza, siempre surge la misma ilusión ingenua: esta vez la letra será más ordenada y las metas estarán mejor organizadas. Bastará la segunda semana de enero para que regresen los garabatos al margen y las notas cruzadas, pero en ese pequeño desorden reside buena parte de la vida real."
     ],
     "apunteEditorial": {
       "etiqueta": "Dato al margen",
-      "texto": "Nada genera una sensación de orden más rápida —ni más breve— que comprar una libreta nueva. El verdadero mérito no está en estrenarla con buena letra, sino en seguir escribiendo en ella cuando la portada ya tiene marcas de café.",
+      "texto": "Una agenda completamente limpia en diciembre puede ser señal de buena memoria digital o de que el año se fue en puras pestañas abiertas del navegador. En cualquier caso, un lápiz con buena punta sigue siendo una herramienta sorprendentemente fiel.",
       "autor": "Kragor"
     }
   },
   "trivia": {
-    "pregunta": "¿Qué científico introdujo en la década de 1960 la idea popularizada como el 'efecto mariposa' al estudiar modelos matemáticos de la atmósfera?",
-    "respuesta": "Edward Lorenz",
-    "nota": "Al repetir una simulación meteorológica con valores ligeramente redondeados, Lorenz observó que el resultado final cambiaba por completo. Su hallazgo ayudó a consolidar la teoría moderna del caos y explicó por qué los pronósticos detallados del tiempo tienen un horizonte limitado."
+    "pregunta": "¿Qué río atraviesa un mayor número de países en el mundo?",
+    "respuesta": "El río Danubio.",
+    "nota": "El Danubio nace en la Selva Negra alemana y desemboca en el mar Negro, recorriendo o sirviendo de frontera a diez países europeos. Entre las capitales que baña su curso se encuentran Viena, Bratislava, Budapest y Belgrado."
   }
 }

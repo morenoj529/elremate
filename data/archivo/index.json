@@ -1,11 +1,19 @@
 [
   {
+    "id": "2026-12-29-vespertina",
+    "numeroEdicion": "Ed. 014",
+    "fecha": "29 de diciembre de 2026",
+    "tipoEdicion": "Vespertina",
+    "titulo": "Entre el tablero caribeño, la seguridad de la inteligencia artificial y los cierres de mercado",
+    "archivo": "./data/latest.json"
+  },
+  {
     "id": "2026-12-29-matutina",
     "numeroEdicion": "Ed. 013",
     "fecha": "29 de diciembre de 2026",
     "tipoEdicion": "Matutina",
     "titulo": "Entre el puerto en tensión, las gafas prohibidas y la pausa del fin de año",
-    "archivo": "./data/latest.json"
+    "archivo": "./data/archivo/2026-12-29-matutina.json"
   },
   {
     "id": "2026-12-28-vespertina",
